@@ -38,7 +38,7 @@ for(const l of ['sv','en','de']){
   if(r==='home'||r==='partners') assert(h.includes('https://www.science-on-stage.eu/supporters'));
   if(r==='resources')assert(h.includes('https://creativecommons.org/licenses/by-sa/4.0/'));
   if(r==='home'){assert.equal(photos,4);assert(h.includes('assets/images/festival-protein-model.webp'));assert(h.includes('© Anders Blomqvist'));}
-  if(r==='about') {assert.equal(photos,1);for(const id of ['anders','emma','dan']) assert(h.includes('person-'+id+' person-profile'));}
+  if(r==='about') {assert.equal(photos,0); assert(h.includes('class="about-policy"'));assert.equal((h.match(/id="about-policy-title"/g)||[]).length,1);const section=h.match(/<section class="about-policy"[\s\S]*?<\/section>/)[0];assert.equal((section.match(/<li>/g)||[]).length,7);assert(!section.includes('<img'));assert(!h.includes('class="policyblock"'));for(const id of ['anders','emma','dan']) assert(h.includes('person-'+id+' person-profile'));}
   if(r==='registration'){
    assert(h.includes('id="load-registration"'));
    assert(!h.includes('<iframe'));
@@ -52,16 +52,16 @@ for(const l of ['sv','en','de']){
   assert(!/ESERO|astronaut|vetenskapenshus\.se\/science-on-stage\/|Dialog och oberoende|An initial contact does not constitute/i.test(h),r+' excluded content');
   if(['home','partners','about'].includes(r))assert(h.includes('ws26275_SonSEU_PositionPaper%20FIN3.pdf'),r+' missing direct paper link');
   if(['home','partners'].includes(r))assert(h.includes('class="policy-spotlight"'),r+' missing visible position paper');
-  if(r==='festivals'){assert(h.includes({sv:'Festivaler och aktiviteter',en:'Festivals and activities',de:'Festivals und Aktivitäten'}[l]+'</h2>'));assert.equal(photos,3); assert.equal((h.match(/class="card-photo"/g)||[]).length,3);assert(!h.includes('data-detail='));for(const id of ['4471595833108315','4473140936287138','4473390599595505','4474265302841368','4475496839384881'])assert(h.includes(id));}
+  if(r==='festivals'||r==='join'){assert(h.indexOf('class="nationaldetail"')<h.indexOf('class="festival-participation"'));assert(h.indexOf('class="festival-participation"')<h.indexOf('class="indexgrid festivalgrid"'));assert(h.includes('teacher-exchange-and-joint-projects'));assert(h.includes({sv:'Festivaler och aktiviteter',en:'Festivals and activities',de:'Festivals und Aktivitäten'}[l]+'</h2>'));assert.equal(photos,3); assert.equal((h.match(/class="card-photo"/g)||[]).length,3);assert(!h.includes('data-detail='));for(const id of ['4471595833108315','4473140936287138','4473390599595505','4474265302841368','4475496839384881'])assert(h.includes(id));}
   if(r==='projects'){assert.equal((h.match(/class="indexcard documented-project"/g)||[]).length,10); for(const id of ['4361593537441879','4361602567440976','4361599680774598','4361605420774024','4361692894098610','4363602600574306','4365807287020504','4372057083062191','4372928159641750']) assert(h.includes(id),l+' missing project source '+id);assert(h.includes('Sustainable Snack'));assert(h.includes('4372928159641750'));assert(!h.includes('data-detail='));assert(!h.includes('projectarchive'));assert(!h.includes('Crime Scene Investigation'));}
-  assert(get('nav').innerHTML.includes(`href="#${r==='registration'?'festivals':r}" aria-current="page"`));
+  assert.equal((get('nav').innerHTML.match(/<a /g)||[]).length,7);assert(!get('nav').innerHTML.includes('href="#join"'));assert(get('nav').innerHTML.includes(`href="#${['registration','join'].includes(r)?'festivals':r}" aria-current="page"`));
  }
  for(const i of [0,1,2,3,4,5,6,7,8,9,10]){
   vm.runInContext(`openDetail('news',${i})`,ctx);assert(get('detaildialog').open);checkMarkup(get('detailbody').innerHTML,`${l}/news-detail-${i}`);if(i===0||i===6)assert(get('detailbody').innerHTML.includes('person-'+(i===0?'emma':'dan')+' person-detail'));
  }
  for(const i of [0,1,2]){vm.runInContext(`openDetail('festival',${i})`,ctx);assert(get('detaildialog').open);checkMarkup(get('detailbody').innerHTML,`${l}/festival-detail-${i}`)}
  
- console.log('OK: '+l+', 9 views, news dialogs, documented project links, navigation and assets');
+ console.log('OK: '+l+', 8 views and legacy #join alias, news dialogs, documented project links, navigation and assets');
 }
 vm.runInContext("lang='sv';location.hash='#registration';route()",ctx);
 get('main').listeners.click({target:{closest(selector){return selector==='#load-registration'?{}:null}}});

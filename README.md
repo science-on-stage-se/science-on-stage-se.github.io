@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.31
+# Science on Stage Sweden | v0.32
 
 **Av lärare, för lärare.**
 
@@ -47,6 +47,8 @@ För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `pyt
 - Lägg till minst en ytterligare individuellt inloggad organisationsägare och tilldela övriga NSC-medlemmar lämpliga behörigheter. Stäm av gemensam kontaktmejl och eventuella verksamhetsspecifika avtal.
 
 ## Granskningsstatus
+
+V0.32: Delta och Festivaler sammanförs under Festivaler, med Växjö först och deltagandevägar före festivalarkivet. Äldre länkar till #join leder till festivalsidan. Om oss får positionspapperets sju huvudpunkter med källänkar i högerkolumnen i stället för introduktionsbilden. Den utförliga enkätredovisningen finns kvar i nyhetsartikeln.
 
 V0.31: NSC-profilerna för Emma och Dan får individuellt anpassade porträttutsnitt, med Anders porträtt som referens för huvudstorlek. Originalfotografier och övriga bildutsnitt behålls. Anders bekräftade även att bilderna i SoNS Swedens Facebookgrupp tillhör SonS_SE och får användas på webbplatsen.
 

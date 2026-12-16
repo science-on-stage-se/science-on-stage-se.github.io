@@ -302,3 +302,26 @@ html[data-reading-contrast] :focus-visible{outline:3px solid #00498c;outline-off
 /* v0.31: match head size and headroom in the NSC portraits without altering originals. */
 .person-profile.person-emma .person-crop img{transform:scale(2.12);transform-origin:50% 17.5%}
 .person-profile.person-dan .person-crop img{transform:scale(2.48);transform-origin:71% 50.5%;object-position:center 100%}
+
+
+/* v0.32: participation belongs with festivals; position paper alongside the introduction. */
+.festival-participation{margin:28px 0 34px}
+.festival-participation h2{margin-bottom:10px}
+.festival-participation .participation-intro{max-width:76ch;margin:0 0 20px}
+.festival-participation .join-ways{margin:0;gap:20px}
+.festival-participation .join-ways article{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
+.festival-participation .join-ways h3{margin:0}
+.festival-participation .join-ways p{margin:0 0 4px}
+.festival-participation .join-ways a{margin-top:auto;font-size:14px}
+.aboutintro{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
+.aboutintro .textblock{min-width:0}
+.aboutintro .textblock>p:first-child{margin-top:0}
+.about-policy{min-width:0;background:var(--sky);border-left:3px solid var(--yellow);padding:19px 22px}
+.about-policy h2{font-size:clamp(22px,2.4vw,27px);line-height:1.26;margin:6px 0 12px}
+.about-policy p{margin:0 0 10px}
+.about-policy ul{margin:10px 0 0;padding-left:19px}
+.about-policy li+li{margin-top:4px}
+.about-policy .policy-links{gap:7px;flex-direction:column;align-items:flex-start}
+@media(max-width:850px){.festival-participation .join-ways{gap:15px}.aboutintro{gap:22px}}
+@media(max-width:680px){.aboutintro{grid-template-columns:1fr;gap:22px}.about-policy{padding:16px 18px}.festival-participation .join-ways{grid-template-columns:1fr;gap:12px}}
+html[data-reading-contrast] .about-policy{background:#fff!important;color:#101010!important}

@@ -22,7 +22,6 @@ const D = {
     "nav": [
       "Hem",
       "Aktuellt",
-      "Delta",
       "Festivaler",
       "Lärarprojekt",
       "Material",
@@ -40,7 +39,7 @@ const D = {
       [
         "Delta i nätverket",
         "Dela en undervisningsidé och hitta kollegor att utveckla den tillsammans med.",
-        "join",
+        "festivals",
         "people"
       ],
       [
@@ -192,7 +191,7 @@ const D = {
         "Vill du visa något från din undervisning, eller är du nyfiken på vad andra lärare gör? Du behöver inte ha ett färdigt projekt för att höra av dig."
       ],
       "festivals": [
-        "Festivaler",
+        "Festivaler och deltagande",
         "På våra festivaler träffas lärare för att visa varandra hur de arbetar, prova experiment och prata om undervisning. Den svenska festivalen är också en möjlighet att gå vidare till den europeiska festivalen."
       ],
       "projects": [
@@ -325,7 +324,6 @@ const D = {
     "nav": [
       "Home",
       "News",
-      "Get involved",
       "Festivals",
       "Teacher projects",
       "Resources",
@@ -343,7 +341,7 @@ const D = {
       [
         "Get involved",
         "Share a classroom idea and find colleagues to develop it with.",
-        "join",
+        "festivals",
         "people"
       ],
       [
@@ -495,7 +493,7 @@ const D = {
         "Would you like to share something from your teaching, or are you curious about what colleagues do? You do not need a finished project to get in touch."
       ],
       "festivals": [
-        "Festivals",
+        "Festivals and participation",
         "At our festivals teachers meet to show one another how they work, try experiments and talk about teaching. The Swedish festival also offers a route to the European festival."
       ],
       "projects": [
@@ -628,7 +626,6 @@ const D = {
     "nav": [
       "Start",
       "Aktuelles",
-      "Mitmachen",
       "Festivals",
       "Lehrkräfteprojekte",
       "Materialien",
@@ -641,7 +638,7 @@ const D = {
       [
         "Mitmachen",
         "Eine Unterrichtsidee teilen und gemeinsam mit anderen Lehrkräften weiterentwickeln.",
-        "join",
+        "festivals",
         "people"
       ],
       [
@@ -793,7 +790,7 @@ const D = {
         "Möchten Sie etwas aus Ihrem Unterricht zeigen oder sind Sie neugierig auf die Ideen anderer Lehrkräfte? Ein fertiges Projekt brauchen Sie nicht, um Kontakt aufzunehmen."
       ],
       "festivals": [
-        "Festivals",
+        "Festivals und Teilnahme",
         "Auf unseren Festivals zeigen sich Lehrkräfte gegenseitig, wie sie arbeiten, probieren Experimente aus und sprechen über Unterricht. Das schwedische Festival eröffnet auch die Möglichkeit zur Teilnahme am europäischen Festival."
       ],
       "projects": [

@@ -1,6 +1,6 @@
 # Källor, bildrättigheter och redaktionell granskning
 
-Publik granskningsversion v0.31. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+Publik granskningsversion v0.32. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
 
 ## Tillstånd och villkor från Science on Stage Europe
 
@@ -45,7 +45,7 @@ Samtliga nedanstående festivalfotografier är hämtade från den av SoNS Europe
 | `klaipeda-2026-exhibition.webp` | `GS903206.jpg` | Lärarsamtal vid utställning, startsidan. |
 | `klaipeda-2026-experiment.webp` | `GS903910.jpg` | Praktiskt experiment, startsidan. |
 | `klaipeda-2026-technology.webp` | `GS903844.jpg` | Teknisk konstruktion på utställningsbord, startsidan. |
-| `klaipeda-2026-swedish-flags.webp` | `GS903602.jpg` | Svenska flaggor, Om oss. |
+| `klaipeda-2026-swedish-flags.webp` | `GS903602.jpg` | Svenska flaggor; kvar i bildarkivet, inte längre introduktionsbild på Om oss. |
 | `klaipeda-2026-network.webp` | `GS903573.jpg` | Festivaldeltagare, europeisk festivalhistorik och festivalnyhet. |
 
 | `klaipeda-2026-digital-workshop.webp` | `GS904027.jpg` | Deltagare arbetar vid en bärbar dator; illustrationsfoto, märkt Klaipėda 2026. |
