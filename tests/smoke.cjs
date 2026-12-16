@@ -52,8 +52,8 @@ for(const l of ['sv','en','de']){
   assert(!/ESERO|astronaut|vetenskapenshus\.se\/science-on-stage\/|Dialog och oberoende|An initial contact does not constitute/i.test(h),r+' excluded content');
   if(['home','partners','about'].includes(r))assert(h.includes('ws26275_SonSEU_PositionPaper%20FIN3.pdf'),r+' missing direct paper link');
   if(['home','partners'].includes(r))assert(h.includes('class="policy-spotlight"'),r+' missing visible position paper');
-  if(r==='festivals'){assert(h.includes({sv:'Festivaler och aktiviteter',en:'Festivals and activities',de:'Festivals und Aktivitäten'}[l]+'</h2>'));assert.equal(photos,3); assert.equal((h.match(/class="card-photo"/g)||[]).length,3);assert(!h.includes('data-detail='));}
-  if(r==='projects'){assert.equal((h.match(/class="indexcard documented-project"/g)||[]).length,3);assert(h.includes('Sustainable Snack'));assert(h.includes('4372928159641750'));assert(!h.includes('data-detail='));assert(!h.includes('projectarchive'));assert(!h.includes('Crime Scene Investigation'));}
+  if(r==='festivals'){assert(h.includes({sv:'Festivaler och aktiviteter',en:'Festivals and activities',de:'Festivals und Aktivitäten'}[l]+'</h2>'));assert.equal(photos,3); assert.equal((h.match(/class="card-photo"/g)||[]).length,3);assert(!h.includes('data-detail='));for(const id of ['4471595833108315','4473140936287138','4473390599595505','4474265302841368','4475496839384881'])assert(h.includes(id));}
+  if(r==='projects'){assert.equal((h.match(/class="indexcard documented-project"/g)||[]).length,10); for(const id of ['4361593537441879','4361602567440976','4361599680774598','4361605420774024','4361692894098610','4363602600574306','4365807287020504','4372057083062191','4372928159641750']) assert(h.includes(id),l+' missing project source '+id);assert(h.includes('Sustainable Snack'));assert(h.includes('4372928159641750'));assert(!h.includes('data-detail='));assert(!h.includes('projectarchive'));assert(!h.includes('Crime Scene Investigation'));}
   assert(get('nav').innerHTML.includes(`href="#${r==='registration'?'festivals':r}" aria-current="page"`));
  }
  for(const i of [0,1,2,3,4,5,6,7,8,9,10]){

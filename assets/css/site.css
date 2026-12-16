@@ -283,3 +283,18 @@ html[data-reading-contrast] :focus-visible{outline:3px solid #00498c;outline-off
 .documented-project .project-by{font-size:13px;color:var(--blue2);line-height:1.55;margin-bottom:4px}
 .documented-project .card-actions{padding-top:14px}
 .documented-project .cardlink{font-weight:500;overflow-wrap:anywhere}
+
+/* v0.30 — equal-height, source-linked project cards and festival reporting. */
+.documented-project .indexbody h3{margin:0;font-size:19px;line-height:1.35;font-weight:500;overflow-wrap:anywhere}
+.earlier-projects{margin-top:38px}
+.earlier-project{display:flow-root;max-width:760px}
+.earlier-project .person-story{margin-top:0;width:36%;max-width:260px}
+.earlier-project .documented-project{display:block;border-top:0}
+.festival-report{margin:38px 0 24px;padding-top:22px;border-top:2px solid var(--yellow)}
+.festival-report .reportgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.festival-report .reportgrid article{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
+.festival-report .reportgrid h3{font-weight:500;font-size:19px}
+.festival-report .reportgrid p{line-height:1.58;margin:0 0 4px}
+.festival-report .reportgrid a{font-size:13px;overflow-wrap:anywhere}
+@media(max-width:850px){.festival-report .reportgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media(max-width:620px){.festival-report .reportgrid{grid-template-columns:1fr;gap:20px}.earlier-project .person-story{width:100%;max-width:280px}}
