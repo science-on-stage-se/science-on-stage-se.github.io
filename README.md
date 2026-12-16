@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.24
+# Science on Stage Sweden | v0.25
 
 **Av lärare, för lärare.**
 
@@ -25,15 +25,17 @@ assets/
   css/site.css            Grafisk profil, responsiv layout och komponenter
   js/content.js           Nyheter, översättningar, NSC, källänkar och formulärlänk
   js/site.js              Sidrendering, meny, språkväxling och detaljvyer
+  js/access.js            Lokalt tillgänglighetsstöd och uppläsning
   images/                 Webboptimerade officiellt tillhandahållna festivalfoton och identitetslogotyper
 KALLOR-OCH-BILDER.md       Redaktionell käll- och bildrättighetsförteckning
 tests/smoke.cjs           Funktionstest med Node.js
+tests/access.cjs          Logiktest av lokalt läs- och visningsstöd
 README.md                 Denna publiceringsinstruktion
 ```
 
 Ändra innehåll i `assets/js/content.js` och vid behov korta gränssnittstexter i `assets/js/site.js`. Håll språkversionerna synkroniserade. Nyhetsurvalen i `site.js` använder index: kontrollera dem om nyhetsordningen ändras. Källhänvisningar finns vid nyheter, resurser och NSC-profiler.
 
-För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `python -m http.server 8000` i roten och öppna `http://localhost:8000`. Ingen extern resurs behövs för att visa själva sidan. Systemtypsnitt används om det lokala Barlow-typsnittet inte finns, vilket kan ge mindre typografiska skillnader. ESmaker-formuläret laddas först när besökaren väljer det. För en enkel automatiserad kontroll, kör `node tests/smoke.cjs` utan externa paket.
+För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `python -m http.server 8000` i roten och öppna `http://localhost:8000`. Ingen extern resurs behövs för att visa själva sidan. Systemtypsnitt används om det lokala Barlow-typsnittet inte finns, vilket kan ge mindre typografiska skillnader. ESmaker-formuläret laddas först när besökaren väljer det. För en enkel automatiserad kontroll, kör `node tests/smoke.cjs` och `node tests/access.cjs` utan externa paket.
 
 ## Före den officiella lanseringen
 
@@ -46,6 +48,10 @@ För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `pyt
 
 ## Granskningsstatus
 
-Layouten, dispositionen, bilderna och länkarna från v0.23 är bevarade. V0.24 är en redaktionell bearbetning med en varmare, mer kollegial och saklig ton på svenska, engelska och tyska. Sex fotografier ur det av SoNS Europe särskilt tillhandahållna festivalarkivet har ersatt de tillfälliga grafiska illustrationerna på relevanta ytor. Alla krediteras © Klaipėda University och märks Klaipėda 2026. De tidigare svenska fotografierna återinförs inte före separat verifiering. Inga sponsorlogotyper eller enskilda europeiska sponsornamn publiceras; vi länkar direkt till den officiella partnerlistan. Artiklar från SoNS Europe förses med originalkällor och licensen CC BY-SA 4.0 för europeiskt undervisningsmaterial anges. Direktlänkar till andra länders webbsidor görs utan att längre sammanfattningar återpubliceras. Detaljerade NSC-profiler är fortfarande märkta som redaktionella utkast. Källor och AI-användning beskrivs under Om oss. Inga externa webbtypsnitt eller egna analys-/spårningsskript laddas.
+Sajten bygger vidare på v0.24:s luftiga grafiska profil och disposition. V0.25 jämnar ut bildkort, tar bort externa aktiviteter som inte är SonS, lyfter positionspapperet och lägger till lokalt läs- och visningsstöd. Femton fotografier ur det av SoNS Europe särskilt tillhandahållna festivalarkivet används på relevanta ytor. Alla krediteras © Klaipėda University och märks Klaipėda 2026. De tidigare svenska fotografierna återinförs inte före separat verifiering. Inga sponsorlogotyper eller enskilda europeiska sponsornamn publiceras; vi länkar direkt till den officiella partnerlistan. Artiklar från SoNS Europe förses med originalkällor och licensen CC BY-SA 4.0 för europeiskt undervisningsmaterial anges. Direktlänkar till andra länders webbsidor görs utan att längre sammanfattningar återpubliceras. Detaljerade NSC-profiler är fortfarande märkta som redaktionella utkast. Källor och AI-användning beskrivs under Om oss. Inga externa webbtypsnitt eller egna analys-/spårningsskript laddas.
 
-Automatiska JavaScript- och markupkontroller har körts för samtliga språk och sidvyer; faktisk visuell kontroll i webbläsare och liveinbäddning på GitHub Pages återstår. Inga GitHub-, DNS- eller ESmaker-inställningar har ändrats av leveransen.
+Automatiska JavaScript- och markupkontroller har körts för samtliga språk och sidvyer. Bildutsnitten har inspekterats. Tillgänglighetsstödets logik har provats med simulerad webbläsare och talsyntes; faktisk visuell kontroll, test med lokala röster och hjälpmedel samt liveinbäddning på GitHub Pages återstår. Inga GitHub-, DNS- eller ESmaker-inställningar har ändrats av leveransen.
+
+## Läs- och visningsstöd
+
+Besökaren kan ändra textstorlek, radavstånd, kontrast och länkunderstrykning, samt läsa upp sidans synliga text med en lokal röst i webbläsaren om en sådan finns på det valda språket. Ingen tredjepartstjänst laddas. Välj återställ för standardvisning. Testa uppläsning med installerade röster och genomför separat tillgänglighetsgranskning.

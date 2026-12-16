@@ -13,7 +13,6 @@ const U = {
   "festival": "https://www.science-on-stage.eu/science-stage-festivals",
   "festivalMaterial": "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
   "join": "https://www.science-on-stage.eu/how-to-join",
-  "vh": "https://www.vetenskapenshus.se/science-on-stage/",
   "sweden": "https://www.science-on-stage.eu/science-stage-sweden",
   "mail": "mailto:sons@vetenskapenshus.se",
   "old": "https://scienceonstage.se/"
@@ -36,7 +35,7 @@ const D = {
     "cta": "Så kan du delta",
     "cta2": "Hitta undervisningsmaterial",
     "start": "Av lärare, för lärare.",
-    "startp": "Ett experiment som du har prövat i ditt klassrum kan bli en idé för en kollega i en annan del av Sverige eller Europa. Vi delar erfarenheter, lär av varandra och tar med oss nya idéer till våra elever.",
+    "startp": "Ett experiment som du har prövat i ditt klassrum kan bli en idé för en kollega i en annan del av Sverige eller Europa. När lärare får tid att mötas, prova varandras idéer och utveckla material tillsammans stärks undervisningen.",
     "cards": [
       [
         "Delta i nätverket",
@@ -96,13 +95,13 @@ const D = {
         "Se filmen"
       ],
       [
-        "Spring tillsammans med astronauter 2027",
-        "ESERO Sverige bjuder in skolor till tre utmaningar under februari, mars och april med temat jorden från ovan. Nordisk final 27 maj. Anmälan är öppen.",
-        "https://www.esero.se/run-together-with-astronauts/",
-        "27 maj 2027",
-        "27 MAJ",
-        "Skolprojekt",
-        "Anmälan och information hos ESERO"
+        "Klaipėda 2026",
+        "Den 28–31 maj möttes lärare från 34 länder i Litauen. De visade sina undervisningsprojekt, provade experiment och delade erfarenheter på mässan och i workshoppar.",
+        "https://www.science-on-stage.eu/news/european-science-stage-festival-2026",
+        "1 juni 2026",
+        "2026",
+        "Europeisk festival",
+        "Läs om festivalen"
       ],
       [
         "Dan Englundh på scen i Nynäshamn",
@@ -182,7 +181,7 @@ const D = {
     "brand": "Det europeiska nätverket för STEM-lärare",
     "foot": "Science on Stage Sweden drivs i Vetenskapens Hus regi (KTH och Stockholms universitet).",
     "links": "Nätverket",
-    "note": "Granskningsversion v0.24 · Science on Stage Sweden · Redaktionellt utkast.",
+    "note": "Granskningsversion v0.25 · Science on Stage Sweden · Redaktionellt utkast.",
     "pages": {
       "news": [
         "Aktuellt",
@@ -209,8 +208,8 @@ const D = {
         "Vi är en del av ett europeiskt lärarnätverk där vi delar erfarenheter och utvecklar undervisning tillsammans."
       ],
       "partners": [
-        "Samarbeten för undervisningen",
-        "Vi vill gärna komma i kontakt med företag, stiftelser och organisationer som vill ge lärare fler möjligheter att mötas, utbyta erfarenheter och utveckla sin undervisning i Sverige och Europa."
+        "Sponsring och samarbeten",
+        "Vill ni bidra till att fler lärare får mötas, utbyta idéer och utveckla sin undervisning? Vi välkomnar företag, stiftelser och organisationer som vill stödja Science on Stage i Sverige och Europa."
       ]
     },
     "jointext": [
@@ -230,18 +229,18 @@ const D = {
     "festtext": [
       [
         "Nynäshamn 2025",
-        "Den 8 april 2025 arrangerade SoNS Sweden och Nynäshamns kommun en festival med närmare 80 utställande lärare, från förskola till gymnasium, och omkring 600 besökare. Ämnena sträckte sig från AI och rymden till miljö, matematik och kemi. Två franska lärare deltog genom Erasmusutbyte.",
+        "Den 8 april 2025 visade närmare 80 lärare sina undervisningsidéer för omkring 600 besökare. Festivalen arrangerades tillsammans med Nynäshamns kommun.",
         "https://www.science-on-stage.eu/news/science-stage-sweden-hosts-national-festival-nynashamn"
       ],
       [
-        "Europeiska festivaler",
-        "Se festivalhistorik och information hos Science on Stage Europe.",
-        "https://www.science-on-stage.eu/science-stage-festivals"
+        "Klaipėda 2026",
+        "Den 28–31 maj möttes lärare från 34 länder i Litauen. De visade sina undervisningsprojekt, provade experiment och delade erfarenheter på mässan och i workshoppar.",
+        "https://www.science-on-stage.eu/news/european-science-stage-festival-2026"
       ],
       [
-        "Svenska aktiviteter",
-        "Information om svenska arrangemang och urval finns hos Vetenskapens Hus.",
-        "https://www.vetenskapenshus.se/science-on-stage/"
+        "Europeiska festivaler",
+        "Europeiska festivaler ger lärare möjlighet att pröva experiment och utbyta erfarenheter över landsgränserna. Här finns festivalhistoriken och information om kommande möten.",
+        "https://www.science-on-stage.eu/science-stage-festivals"
       ]
     ],
     "projecttitle": "Ett öppet projektarkiv",
@@ -273,19 +272,19 @@ const D = {
         "SoNS Europe"
       ],
       [
-        "Science on Stage Ireland",
-        "Här kan du hitta undervisningsmaterial direkt hos våra kollegor i Irland.",
-        "https://scienceonstage.ie/resources/",
-        "Extern webbplats",
-        "Irland",
-        "SoNS Ireland"
-      ],
-      [
         "STEM för yngre elever",
         "Praktiska aktiviteter, programmering och experiment för grundskolans yngre år. En samlad ingång till nätverkets resurser.",
         "https://www.science-on-stage.eu/primary-school",
         "Yngre elever",
         "STEM",
+        "SoNS Europe"
+      ],
+      [
+        "Material från festivalerna",
+        "Undervisningsidéer som utvecklats av kollegor och delats vid de europeiska festivalerna.",
+        "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
+        "Alla skolstadier",
+        "Festival",
         "SoNS Europe"
       ],
       [
@@ -297,12 +296,12 @@ const D = {
         "SoNS Europe"
       ],
       [
-        "Material från festivalerna",
-        "Undervisningsidéer som utvecklats av kollegor och delats vid de europeiska festivalerna.",
-        "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
-        "Alla skolstadier",
-        "Festival",
-        "SoNS Europe"
+        "Science on Stage Ireland",
+        "Här kan du hitta undervisningsmaterial direkt hos våra kollegor i Irland.",
+        "https://scienceonstage.ie/resources/",
+        "Extern webbplats",
+        "Irland",
+        "SoNS Ireland"
       ],
       [
         "Svenska lärarprojekt",
@@ -315,7 +314,8 @@ const D = {
     ],
     "abouttext": [
       "Science on Stage Sweden är ett nätverk där lärare utvecklar sin undervisning tillsammans. Det kan börja med ett enkelt experiment, en modell, ett nytt sätt att förklara ett svårt begrepp eller ett större ämnesövergripande projekt. Det viktiga är att erfarenheten kan delas med kollegor och komma fler elever till nytta.",
-      "Science on Stage har funnits i Sverige sedan 2005 och drivs i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Den svenska verksamheten är en del av Science on Stage Europe och förbinder svenska lärare med kollegor i över 30 länder."
+      "Science on Stage har funnits i Sverige sedan 2005 och drivs i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Den svenska verksamheten är en del av Science on Stage Europe och förbinder svenska lärare med kollegor i över 30 länder.",
+      "Vi utgår från lärarnas erfarenheter. Vi vill ge lärare bättre möjligheter till kollegial fortbildning, praktiska undervisningsmaterial och ämnesövergripande projekt som knyter an till elevernas vardag. Det är också centrala tankar i Science on Stage Europes positionspapper från 2026."
     ],
     "back": "Till startsidan",
     "menu": "Meny",
@@ -338,7 +338,7 @@ const D = {
     "cta": "Get involved",
     "cta2": "Find teaching materials",
     "start": "From teachers, for teachers.",
-    "startp": "An experiment you have tried in your classroom may inspire a colleague elsewhere in Sweden or Europe. We share experiences, learn from one another and bring new ideas back to our pupils.",
+    "startp": "An experiment you have tried in your classroom may inspire a colleague elsewhere in Sweden or Europe. Giving teachers time to meet, try each other’s ideas and develop resources together strengthens classroom practice.",
     "cards": [
       [
         "Get involved",
@@ -398,13 +398,13 @@ const D = {
         "Watch the film"
       ],
       [
-        "Run Together With Astronauts 2027",
-        "ESERO Sweden invites schools to three challenges in February, March and April on observing Earth from above. Nordic finale on 27 May. Registration is open.",
-        "https://www.esero.se/run-together-with-astronauts/",
-        "27 May 2027",
-        "27 MAY",
-        "School project",
-        "Registration and details at ESERO"
+        "Klaipėda 2026",
+        "From 28 to 31 May, teachers from 34 countries met in Lithuania. They presented classroom projects, tried experiments and exchanged ideas at the fair and in workshops.",
+        "https://www.science-on-stage.eu/news/european-science-stage-festival-2026",
+        "1 June 2026",
+        "2026",
+        "European festival",
+        "Read about the festival"
       ],
       [
         "Dan Englundh on stage in Nynäshamn",
@@ -484,7 +484,7 @@ const D = {
     "brand": "The European network for science teachers",
     "foot": "Science on Stage Sweden is organised within Vetenskapens Hus (KTH and Stockholm University).",
     "links": "The network",
-    "note": "Review version v0.24 · Science on Stage Sweden · Editorial draft.",
+    "note": "Review version v0.25 · Science on Stage Sweden · Editorial draft.",
     "pages": {
       "news": [
         "News",
@@ -511,8 +511,8 @@ const D = {
         "We are part of a European network of teachers who share experiences and develop their teaching together."
       ],
       "partners": [
-        "Supporting teaching through collaboration",
-        "We welcome contact from companies, foundations and organisations interested in helping teachers in Sweden and across Europe meet, exchange experiences and develop their teaching."
+        "Sponsorship and partnerships",
+        "Would you like to help more teachers meet, exchange ideas and develop their teaching? We welcome companies, foundations and organisations interested in supporting Science on Stage in Sweden and Europe."
       ]
     },
     "jointext": [
@@ -532,18 +532,18 @@ const D = {
     "festtext": [
       [
         "Nynäshamn 2025",
-        "On 8 April 2025, SoNS Sweden and Nynäshamn municipality hosted a festival with nearly 80 exhibiting teachers, from preschool to upper secondary level, and around 600 visitors. Topics ranged from AI and space to environmental science, mathematics and chemistry. Two French teachers joined through an Erasmus exchange.",
+        "On 8 April 2025, nearly 80 teachers shared classroom ideas with some 600 visitors. The festival was organised with Nynäshamn municipality.",
         "https://www.science-on-stage.eu/news/science-stage-sweden-hosts-national-festival-nynashamn"
       ],
       [
-        "European festivals",
-        "Find festival history and information at Science on Stage Europe.",
-        "https://www.science-on-stage.eu/science-stage-festivals"
+        "Klaipėda 2026",
+        "From 28 to 31 May, teachers from 34 countries met in Lithuania. They presented classroom projects, tried experiments and exchanged ideas at the fair and in workshops.",
+        "https://www.science-on-stage.eu/news/european-science-stage-festival-2026"
       ],
       [
-        "Swedish activities",
-        "Information about Swedish events and selection is available from Vetenskapens Hus.",
-        "https://www.vetenskapenshus.se/science-on-stage/"
+        "European festivals",
+        "European festivals give teachers a chance to try experiments and exchange experiences across borders. Discover previous festivals and information about upcoming meetings.",
+        "https://www.science-on-stage.eu/science-stage-festivals"
       ]
     ],
     "projecttitle": "An open project archive",
@@ -575,19 +575,19 @@ const D = {
         "SoNS Europe"
       ],
       [
-        "Science on Stage Ireland",
-        "Find teaching resources directly from our colleagues in Ireland.",
-        "https://scienceonstage.ie/resources/",
-        "External website",
-        "Ireland",
-        "SoNS Ireland"
-      ],
-      [
         "STEM for younger learners",
         "Hands-on activities, coding and experiments for younger pupils, with more resources from across the network.",
         "https://www.science-on-stage.eu/primary-school",
         "Younger learners",
         "STEM",
+        "SoNS Europe"
+      ],
+      [
+        "Festival materials",
+        "Teaching ideas developed by colleagues and shared at European Science on Stage festivals.",
+        "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
+        "All school levels",
+        "Festival",
         "SoNS Europe"
       ],
       [
@@ -599,12 +599,12 @@ const D = {
         "SoNS Europe"
       ],
       [
-        "Festival materials",
-        "Teaching ideas developed by colleagues and shared at European Science on Stage festivals.",
-        "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
-        "All school levels",
-        "Festival",
-        "SoNS Europe"
+        "Science on Stage Ireland",
+        "Find teaching resources directly from our colleagues in Ireland.",
+        "https://scienceonstage.ie/resources/",
+        "External website",
+        "Ireland",
+        "SoNS Ireland"
       ],
       [
         "Swedish teacher projects",
@@ -617,7 +617,8 @@ const D = {
     ],
     "abouttext": [
       "Science on Stage Sweden is a network where teachers develop their practice together. It may start with a simple experiment, a model, a new way to explain a difficult concept or a larger interdisciplinary project. What matters is that colleagues can share the experience and more pupils can benefit.",
-      "Science on Stage has been active in Sweden since 2005 and is organised within Vetenskapens Hus, a partnership between KTH Royal Institute of Technology and Stockholm University. The Swedish initiative is part of Science on Stage Europe and connects Swedish teachers with colleagues in more than 30 countries."
+      "Science on Stage has been active in Sweden since 2005 and is organised within Vetenskapens Hus, a partnership between KTH Royal Institute of Technology and Stockholm University. The Swedish initiative is part of Science on Stage Europe and connects Swedish teachers with colleagues in more than 30 countries.",
+      "We start with teachers’ classroom experience. We want teachers to have more opportunities for peer learning, practical classroom resources and cross-disciplinary projects connected to pupils’ everyday lives. These are also central ideas in Science on Stage Europe’s 2026 position paper."
     ],
     "back": "Back to home",
     "menu": "Menu",
@@ -635,7 +636,7 @@ const D = {
       "Über uns"
     ],
     "start": "Von Lehrkräften für Lehrkräfte.",
-    "startp": "Ein Experiment aus Ihrem Unterricht kann eine Anregung für andere Lehrkräfte in Schweden oder Europa sein. Wir teilen Erfahrungen, lernen voneinander und bringen neue Ideen in unsere Klassen zurück.",
+    "startp": "Ein Experiment aus Ihrem Unterricht kann andere Lehrkräfte in Schweden oder Europa anregen. Zeit für Begegnungen, gemeinsames Ausprobieren und die Entwicklung von Materialien stärkt den Unterricht.",
     "cards": [
       [
         "Mitmachen",
@@ -695,13 +696,13 @@ const D = {
         "Film ansehen"
       ],
       [
-        "Run Together With Astronauts 2027",
-        "ESERO Schweden lädt Schulen zu drei Aufgaben im Februar, März und April zum Thema Erde von oben ein. Nordisches Finale am 27. Mai. Die Anmeldung ist geöffnet.",
-        "https://www.esero.se/run-together-with-astronauts/",
-        "27. Mai 2027",
-        "27 MAI",
-        "Schulprojekt",
-        "Anmeldung und Informationen bei ESERO"
+        "Klaipėda 2026",
+        "Vom 28. bis 31. Mai trafen sich Lehrkräfte aus 34 Ländern in Litauen. Auf der Messe und in Workshops stellten sie Unterrichtsprojekte vor, erprobten Experimente und tauschten Erfahrungen aus.",
+        "https://www.science-on-stage.eu/news/european-science-stage-festival-2026",
+        "1. Juni 2026",
+        "2026",
+        "Europäisches Festival",
+        "Über das Festival lesen"
       ],
       [
         "Dan Englundh auf der Bühne in Nynäshamn",
@@ -781,7 +782,7 @@ const D = {
     "brand": "Das europäische Netzwerk für MINT-Lehrkräfte",
     "foot": "Science on Stage Sweden wird im Rahmen von Vetenskapens Hus (KTH und Universität Stockholm) organisiert.",
     "links": "Das Netzwerk",
-    "note": "Prüffassung v0.24 · Science on Stage Sweden · Redaktioneller Entwurf.",
+    "note": "Prüffassung v0.25 · Science on Stage Sweden · Redaktioneller Entwurf.",
     "pages": {
       "news": [
         "Aktuelles",
@@ -808,8 +809,8 @@ const D = {
         "Wir gehören zu einem europäischen Netzwerk von Lehrkräften, die Erfahrungen teilen und ihren Unterricht gemeinsam weiterentwickeln."
       ],
       "partners": [
-        "Zusammenarbeit für den Unterricht",
-        "Wir freuen uns über den Kontakt zu Unternehmen, Stiftungen und Organisationen, die Lehrkräften in Schweden und Europa Begegnungen, Erfahrungsaustausch und die Weiterentwicklung ihres Unterrichts ermöglichen möchten."
+        "Förderung und Zusammenarbeit",
+        "Möchten Sie dazu beitragen, dass mehr Lehrkräfte zusammenkommen, Ideen austauschen und ihren Unterricht weiterentwickeln können? Wir freuen uns über Unternehmen, Stiftungen und Organisationen, die Science on Stage in Schweden und Europa unterstützen möchten."
       ]
     },
     "jointext": [
@@ -829,18 +830,18 @@ const D = {
     "festtext": [
       [
         "Nynäshamn 2025",
-        "Am 8. April 2025 veranstalteten SoNS Sweden und die Gemeinde Nynäshamn ein Festival mit knapp 80 ausstellenden Lehrkräften vom Vorschulbereich bis zur Sekundarstufe II und rund 600 Gästen. Die Themen reichten von KI und Weltraum bis zu Umwelt, Mathematik und Chemie. Zwei französische Lehrkräfte nahmen im Rahmen eines Erasmus-Austauschs teil.",
+        "Am 8. April 2025 zeigten knapp 80 Lehrkräfte rund 600 Gästen ihre Unterrichtsideen. Das Festival wurde gemeinsam mit der Gemeinde Nynäshamn organisiert.",
         "https://www.science-on-stage.eu/news/science-stage-sweden-hosts-national-festival-nynashamn"
       ],
       [
-        "Europäische Festivals",
-        "Festivalgeschichte und Informationen bei Science on Stage Europe.",
-        "https://www.science-on-stage.eu/science-stage-festivals"
+        "Klaipėda 2026",
+        "Vom 28. bis 31. Mai trafen sich Lehrkräfte aus 34 Ländern in Litauen. Auf der Messe und in Workshops stellten sie Unterrichtsprojekte vor, erprobten Experimente und tauschten Erfahrungen aus.",
+        "https://www.science-on-stage.eu/news/european-science-stage-festival-2026"
       ],
       [
-        "Schwedische Aktivitäten",
-        "Informationen zu Veranstaltungen und Auswahl bei Vetenskapens Hus.",
-        "https://www.vetenskapenshus.se/science-on-stage/"
+        "Europäische Festivals",
+        "Europäische Festivals bieten Lehrkräften Gelegenheit, Experimente auszuprobieren und Erfahrungen über Ländergrenzen hinweg auszutauschen. Hier finden Sie die Festivalgeschichte und kommende Termine.",
+        "https://www.science-on-stage.eu/science-stage-festivals"
       ]
     ],
     "projecttitle": "Ein offenes Projektarchiv",
@@ -872,19 +873,19 @@ const D = {
         "SoNS Europe"
       ],
       [
-        "Science on Stage Ireland",
-        "Hier finden Sie Unterrichtsmaterialien direkt von unseren Kolleginnen und Kollegen in Irland.",
-        "https://scienceonstage.ie/resources/",
-        "Externe Website",
-        "Irland",
-        "SoNS Ireland"
-      ],
-      [
         "MINT für jüngere Kinder",
         "Praktische Aktivitäten, Programmieren und Experimente für die Primarstufe. Ein Einstieg zu Materialien aus dem Netzwerk.",
         "https://www.science-on-stage.eu/primary-school",
         "Primarstufe",
         "MINT",
+        "SoNS Europe"
+      ],
+      [
+        "Festivalmaterialien",
+        "Unterrichtsideen, die von Lehrkräften entwickelt und auf europäischen Festivals geteilt wurden.",
+        "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
+        "Alle Schulstufen",
+        "Festival",
         "SoNS Europe"
       ],
       [
@@ -896,12 +897,12 @@ const D = {
         "SoNS Europe"
       ],
       [
-        "Festivalmaterialien",
-        "Unterrichtsideen, die von Lehrkräften entwickelt und auf europäischen Festivals geteilt wurden.",
-        "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
-        "Alle Schulstufen",
-        "Festival",
-        "SoNS Europe"
+        "Science on Stage Ireland",
+        "Hier finden Sie Unterrichtsmaterialien direkt von unseren Kolleginnen und Kollegen in Irland.",
+        "https://scienceonstage.ie/resources/",
+        "Externe Website",
+        "Irland",
+        "SoNS Ireland"
       ],
       [
         "Schwedische Lehrkräfteprojekte",
@@ -914,7 +915,8 @@ const D = {
     ],
     "abouttext": [
       "Science on Stage Sweden ist ein Netzwerk, in dem Lehrkräfte ihren Unterricht gemeinsam weiterentwickeln. Ausgangspunkt kann ein einfaches Experiment, ein Modell, eine neue Erklärung für ein schwieriges Konzept oder ein größeres fächerübergreifendes Projekt sein. Entscheidend ist, dass Kolleginnen und Kollegen von der Erfahrung lernen und mehr Schülerinnen und Schüler davon profitieren können.",
-      "Science on Stage ist seit 2005 in Schweden aktiv und bei Vetenskapens Hus angesiedelt, einer Kooperation der KTH und der Universität Stockholm. Die schwedische Initiative ist Teil von Science on Stage Europe und vernetzt Lehrkräfte aus Schweden mit Kolleginnen und Kollegen in über 30 Ländern."
+      "Science on Stage ist seit 2005 in Schweden aktiv und bei Vetenskapens Hus angesiedelt, einer Kooperation der KTH und der Universität Stockholm. Die schwedische Initiative ist Teil von Science on Stage Europe und vernetzt Lehrkräfte aus Schweden mit Kolleginnen und Kollegen in über 30 Ländern.",
+      "Wir gehen von den Erfahrungen der Lehrkräfte aus. Wir möchten mehr Möglichkeiten für kollegiale Fortbildung, praxisnahe Materialien und fächerübergreifende Projekte mit Bezug zur Lebenswelt der Lernenden schaffen. Diese Gedanken stehen auch im Positionspapier von Science on Stage Europe aus dem Jahr 2026."
     ],
     "back": "Zur Startseite",
     "menu": "Menü",
@@ -926,12 +928,10 @@ const IURL = "https://www.science-on-stage.eu/impact";
 const PC = {
   "sv": {
     "nav": "Partnerskap",
-    "title": "Samarbeten för undervisningen",
-    "intro": "Vi vill gärna komma i kontakt med företag, stiftelser och organisationer som vill ge lärare fler möjligheter att mötas, utbyta erfarenheter och utveckla sin undervisning i Sverige och Europa.",
+    "title": "Sponsring och samarbeten",
+    "intro": "Vill ni bidra till att fler lärare får mötas, utbyta idéer och utveckla sin undervisning? Vi välkomnar företag, stiftelser och organisationer som vill stödja Science on Stage i Sverige och Europa.",
     "why": "Vad stödet kan bidra till",
-    "whytext": "Stöd kan göra det möjligt för fler lärare att delta i festivaler, fortbildning och internationella utbyten. Det kan också hjälpa oss att ta fram undervisningsmaterial som är fritt tillgängligt för andra lärare. På så sätt kommer arbetet även eleverna till del.",
-    "principle": "Så kan ett samarbete börja",
-    "principletext": "Vi tar gärna ett första samtal om hur ni skulle kunna bidra. Eventuella beslut om sponsring följer Science on Stages gemensamma riktlinjer och beslutsprocesser. Lärarnas frihet att utforma sin undervisning är viktig för oss.",
+    "whytext": "Ert stöd kan ge fler lärare möjlighet att delta i festivaler, workshoppar och internationella utbyten. Det kan också bidra till att lärare utvecklar öppna, praktiska undervisningsmaterial som kan användas av kollegor och elever. Genom att ge lärarna tid och utrymme för samarbete kan idéer från ett klassrum få betydelse för många fler.",
     "impact": "Lärare i hela Europa",
     "metrics": [
       "Lärare som nätverket når",
@@ -940,7 +940,7 @@ const PC = {
       "Deltagare som genomfört minst en fortbildningsaktivitet"
     ],
     "source": "Källa: SoNS Europe och deltagarutvärderingen från festivalen 2024.",
-    "contacts": "Hör gärna av er",
+    "contacts": "Låt oss prata om möjligheterna",
     "sw": "Sverige",
     "swt": "Vill ni veta mer om verksamheten i Sverige eller festivalen i Växjö 2027? Hör av er till den svenska kommittén via Vetenskapens Hus.",
     "eu": "Europa",
@@ -953,19 +953,17 @@ const PC = {
     "other": "Övriga europeiska samarbetspartner",
     "past": "EPCA: projektsamarbete 2025.",
     "link": "Alla europeiska sponsorer och partner",
-    "invite": "Möjligheter att bidra",
-    "invitext": "Vill ni veta mer om vad ett stöd skulle kunna betyda för lärare i Sverige och Europa? Vi berättar gärna.",
+    "invite": "Vill ni stödja Science on Stage?",
+    "invitext": "Vi berättar gärna mer om våra aktiviteter, vad ett stöd kan betyda och vilka möjligheter som finns att samarbeta. Hör av er till oss.",
     "host": "I regi av",
     "more": "Om partnerskap"
   },
   "en": {
     "nav": "Partnerships",
-    "title": "Supporting teaching through collaboration",
-    "intro": "We welcome contact from companies, foundations and organisations interested in helping teachers in Sweden and across Europe meet, exchange experiences and develop their teaching.",
+    "title": "Sponsorship and partnerships",
+    "intro": "Would you like to help more teachers meet, exchange ideas and develop their teaching? We welcome companies, foundations and organisations interested in supporting Science on Stage in Sweden and Europe.",
     "why": "What support can help make possible",
-    "whytext": "Support can help more teachers take part in festivals, professional development and international exchanges. It can also help us develop teaching resources that are freely available to colleagues. In turn, pupils benefit from this work.",
-    "principle": "How a collaboration can begin",
-    "principletext": "We are happy to have an initial conversation about how you might contribute. Any sponsorship decisions follow Science on Stage’s shared guidelines and decision-making processes. It is important to us that teachers remain free to shape their own teaching.",
+    "whytext": "Your support can help more teachers take part in festivals, workshops and international exchanges. It can also help teachers develop open, practical resources that colleagues and pupils can use. Giving teachers time and space to collaborate helps ideas from one classroom reach many more.",
     "impact": "Teachers across Europe",
     "metrics": [
       "Teachers reached by the network",
@@ -974,7 +972,7 @@ const PC = {
       "Participants who conducted at least one teacher training activity"
     ],
     "source": "Source: SoNS Europe and the 2024 festival participant survey.",
-    "contacts": "Get in touch",
+    "contacts": "Let’s talk about the possibilities",
     "sw": "Sweden",
     "swt": "Would you like to know more about our activities in Sweden or the 2027 festival in Växjö? Get in touch with the Swedish committee through Vetenskapens Hus.",
     "eu": "Europe",
@@ -987,19 +985,17 @@ const PC = {
     "other": "Further European partners",
     "past": "EPCA: project cooperation in 2025.",
     "link": "All European supporters and partners",
-    "invite": "Ways to contribute",
-    "invitext": "Would you like to know what support could mean for teachers in Sweden and across Europe? We would be happy to tell you more.",
+    "invite": "Would you like to support Science on Stage?",
+    "invitext": "We are happy to tell you more about our activities, what support could make possible and opportunities to work together. Please get in touch.",
     "host": "Organised within",
     "more": "About partnerships"
   },
   "de": {
     "nav": "Partnerschaften",
-    "title": "Zusammenarbeit für den Unterricht",
-    "intro": "Wir freuen uns über den Kontakt zu Unternehmen, Stiftungen und Organisationen, die Lehrkräften in Schweden und Europa Begegnungen, Erfahrungsaustausch und die Weiterentwicklung ihres Unterrichts ermöglichen möchten.",
+    "title": "Förderung und Zusammenarbeit",
+    "intro": "Möchten Sie dazu beitragen, dass mehr Lehrkräfte zusammenkommen, Ideen austauschen und ihren Unterricht weiterentwickeln können? Wir freuen uns über Unternehmen, Stiftungen und Organisationen, die Science on Stage in Schweden und Europa unterstützen möchten.",
     "why": "Was Unterstützung ermöglichen kann",
-    "whytext": "Unterstützung kann mehr Lehrkräften die Teilnahme an Festivals, Fortbildungen und internationalen Austauschprojekten ermöglichen. Sie kann auch helfen, frei zugängliche Unterrichtsmaterialien für andere Lehrkräfte zu entwickeln. Davon profitieren wiederum die Schülerinnen und Schüler.",
-    "principle": "Wie eine Zusammenarbeit beginnen kann",
-    "principletext": "Wir sprechen gerne zunächst darüber, wie Sie sich einbringen könnten. Entscheidungen über eine mögliche Förderung folgen den gemeinsamen Richtlinien und Entscheidungswegen von Science on Stage. Uns ist wichtig, dass Lehrkräfte ihren Unterricht eigenständig gestalten können.",
+    "whytext": "Ihre Unterstützung kann mehr Lehrkräften die Teilnahme an Festivals, Workshops und internationalen Austauschprojekten ermöglichen. Sie kann auch helfen, offene, praxisnahe Materialien für Kolleginnen, Kollegen und Lernende zu entwickeln. Zeit und Raum für Zusammenarbeit lassen Ideen aus einem Klassenzimmer viele weitere erreichen.",
     "impact": "Lehrkräfte in ganz Europa",
     "metrics": [
       "Erreichte Lehrkräfte",
@@ -1008,7 +1004,7 @@ const PC = {
       "Teilnehmende, die mindestens eine Fortbildung durchgeführt haben"
     ],
     "source": "Quelle: SoNS Europe und die Teilnehmerbefragung zum Festival 2024.",
-    "contacts": "Nehmen Sie gerne Kontakt auf",
+    "contacts": "Sprechen wir über die Möglichkeiten",
     "sw": "Schweden",
     "swt": "Möchten Sie mehr über unsere Aktivitäten in Schweden oder das Festival in Växjö 2027 erfahren? Wenden Sie sich gerne über Vetenskapens Hus an das schwedische Komitee.",
     "eu": "Europa",
@@ -1021,8 +1017,8 @@ const PC = {
     "other": "Weitere europäische Partner",
     "past": "EPCA: Projektkooperation 2025.",
     "link": "Alle europäischen Förderer und Partner",
-    "invite": "Möglichkeiten zur Unterstützung",
-    "invitext": "Möchten Sie erfahren, was eine Unterstützung für Lehrkräfte in Schweden und Europa bedeuten könnte? Wir erzählen Ihnen gerne mehr.",
+    "invite": "Möchten Sie Science on Stage unterstützen?",
+    "invitext": "Wir erzählen Ihnen gerne mehr über unsere Aktivitäten, was Ihre Unterstützung ermöglichen kann und über Möglichkeiten der Zusammenarbeit. Nehmen Sie gerne Kontakt auf.",
     "host": "Organisiert bei",
     "more": "Über Partnerschaften"
   }
@@ -1033,8 +1029,18 @@ const PHOTOS = [
   "assets/images/klaipeda-2026-experiment.webp",
   "assets/images/klaipeda-2026-technology.webp",
   "assets/images/klaipeda-2026-swedish-flags.webp",
-  "assets/images/klaipeda-2026-network.webp"
+  "assets/images/klaipeda-2026-network.webp",
+  "assets/images/klaipeda-2026-digital-workshop.webp",
+  "assets/images/klaipeda-2026-materials-table.webp",
+  "assets/images/klaipeda-2026-blackboard.webp",
+  "assets/images/klaipeda-2026-models.webp",
+  "assets/images/klaipeda-2026-hands-on.webp",
+  "assets/images/klaipeda-2026-colour-materials.webp",
+  "assets/images/klaipeda-2026-collaboration.webp",
+  "assets/images/klaipeda-2026-festival-group.webp",
+  "assets/images/klaipeda-2026-activity.webp"
 ];
+const POLICY_PDF = "https://www.science-on-stage.eu/sites/sons-eu/files/2026-09/ws26275_SonSEU_PositionPaper%20FIN3.pdf";
 const POLICY = "https://www.science-on-stage.eu/news/survey-results-position-paper";
 const PD = {
   "sv": {
@@ -1055,7 +1061,10 @@ const PD = {
       "Efterfrågar fler fortbildningsmöjligheter"
     ],
     "method": "Källa: SoNS Europe, enkät maj till juli 2026. 165 svar från nätverket; upp till tre alternativ kunde väljas. Inte en representativ undersökning av alla STEM-lärare.",
-    "link": "Läs positionspapperet och enkätresultaten"
+    "link": "Läs positionspapperet och enkätresultaten",
+    "summary": "Lärare behöver inflytande över undervisningens utveckling, avsatt arbetstid för samarbete och stöd för kollegial fortbildning. Nätverket efterfrågar öppna undervisningsresurser som fungerar i klassrummet, utrymme att pröva ämnesövergripande projekt och långsiktig finansiering av lärarledda nätverk. Vi vill omsätta de idéerna i möten, material och samarbeten som gör skillnad för lärare och elever.",
+    "pdfLabel": "Läs positionspapperet (PDF, engelska)",
+    "surveyLabel": "Enkätresultat och bakgrund"
   },
   "en": {
     "heading": "Teachers’ voices in STEM policy",
@@ -1075,7 +1084,10 @@ const PD = {
       "Call for more training opportunities"
     ],
     "method": "Source: SoNS Europe, survey May to July 2026. 165 responses from the network; up to three options could be selected. Not a representative survey of all STEM teachers.",
-    "link": "Read the position paper and survey results"
+    "link": "Read the position paper and survey results",
+    "summary": "Teachers need a say in how education develops, dedicated working time for collaboration and support for peer-led professional learning. The paper calls for open classroom-ready resources, room for interdisciplinary projects and long-term funding for teacher-led networks. We seek to put these ideas into practice through meetings, resources and collaborative projects that benefit teachers and pupils.",
+    "pdfLabel": "Read the position paper (PDF, English)",
+    "surveyLabel": "Survey results and background"
   },
   "de": {
     "heading": "Die Stimme der Lehrkräfte in der MINT-Politik",
@@ -1095,7 +1107,10 @@ const PD = {
       "Wünschen mehr Fortbildungsmöglichkeiten"
     ],
     "method": "Quelle: SoNS Europe, Umfrage Mai bis Juli 2026. 165 Antworten aus dem Netzwerk; bis zu drei Optionen waren möglich. Keine repräsentative Befragung aller MINT-Lehrkräfte.",
-    "link": "Positionspapier und Umfrageergebnisse lesen"
+    "link": "Positionspapier und Umfrageergebnisse lesen",
+    "summary": "Lehrkräfte brauchen Mitsprache bei der Entwicklung des Unterrichts, fest eingeplante Arbeitszeit für Zusammenarbeit und Unterstützung für kollegiale Fortbildung. Das Papier fordert offene, praxistaugliche Materialien, Raum für fächerübergreifende Projekte und langfristige Förderung lehrkraftgeleiteter Netzwerke. Mit Begegnungen, Materialien und gemeinsamen Projekten möchten wir diese Ideen für Lehrkräfte und Lernende umsetzen.",
+    "pdfLabel": "Positionspapier lesen (PDF, Englisch)",
+    "surveyLabel": "Umfrageergebnisse und Hintergrund"
   }
 };
 const NYN = "https://www.science-on-stage.eu/news/science-stage-sweden-hosts-national-festival-nynashamn";
@@ -1171,14 +1186,6 @@ const FBNEWS = {
       "Se filmen"
     ],
     [
-      "Spring tillsammans med astronauter",
-      "Jenny Jansson och Fredric Liljebjörn presenterade Run Together With Astronauts på scen i Klaipėda. Nästa tillfälle att springa med astronauter är planerat till den 27 maj 2027. Följ ESERO Sverige för information om deltagande.",
-      "31 maj 2026",
-      "27 MAJ",
-      "Skolprojekt 2027",
-      "Till ESERO Sverige"
-    ],
-    [
       "Dan Englundh på scen i Nynäshamn",
       "Inför festivalen i Nynäshamn den 8 april 2025 presenterade vi Dan Englundh som en av dem som skulle medverka på scen. Här finns det ursprungliga videoklippet från inför festivalen.",
       "26 februari 2025",
@@ -1203,14 +1210,6 @@ const FBNEWS = {
       "2026",
       "Festival film",
       "Watch the film"
-    ],
-    [
-      "Run Together With Astronauts",
-      "Jenny Jansson and Fredric Liljebjörn presented Run Together With Astronauts on stage in Klaipėda. The next run with astronauts is planned for 27 May 2027. Follow ESERO Sweden for participation information.",
-      "31 May 2026",
-      "27 MAY",
-      "School project 2027",
-      "Visit ESERO Sweden"
     ],
     [
       "Dan Englundh on stage in Nynäshamn",
@@ -1239,14 +1238,6 @@ const FBNEWS = {
       "Film ansehen"
     ],
     [
-      "Run Together With Astronauts",
-      "Jenny Jansson und Fredric Liljebjörn präsentierten Run Together With Astronauts auf der Bühne in Klaipėda. Der nächste Lauf mit Astronauten ist für den 27. Mai 2027 geplant. Informationen zur Teilnahme gibt es bei ESERO Schweden.",
-      "31. Mai 2026",
-      "27 MAI",
-      "Schulprojekt 2027",
-      "Zu ESERO Schweden"
-    ],
-    [
       "Dan Englundh auf der Bühne in Nynäshamn",
       "Vor dem Festival in Nynäshamn am 8. April 2025 stellten wir Dan Englundh als einen der angekündigten Bühnenreferenten vor. Hier ist der damalige Videoclip.",
       "26. Februar 2025",
@@ -1259,7 +1250,6 @@ const FBNEWS = {
 const FBLINKS = [
   "https://www.science-on-stage.eu/news/what-happens-next-festive-stem-experiments-curious-minds",
   "https://www.youtube.com/watch?v=FEOA9gx0gnU",
-  "https://www.esero.se/run-together-with-astronauts/",
   "https://www.facebook.com/share/r/1Ep1ehhGF6/"
 ];
 const EURL = {
@@ -1781,7 +1771,6 @@ const ED = {
 const NSC_SOURCE = {
   "kth": "https://www.kth.se/profile/anblomq/",
   "board": "https://www.science-on-stage.eu/executive-board",
-  "vh": "https://www.vetenskapenshus.se/science-on-stage/",
   "emma": "https://avmedia.kronoberg.se/digitala-kompetensdagen/skolsparet-2026/steam-fran-hela-europa/",
   "space": "https://www.science-on-stage.eu/news/space-through-light-light-through-space",
   "dan": "https://www.vilarare.se/amneslararen-matte-no/ny-kategori/prisad-larare-gor-fysik-av-gammalt-skrot",

@@ -1,6 +1,6 @@
 # Källor, bildrättigheter och redaktionell granskning
 
-Publik granskningsversion v0.23. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+Publik granskningsversion v0.25. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
 
 ## Tillstånd och villkor från Science on Stage Europe
 
@@ -24,13 +24,14 @@ Fullständiga originallänkar finns i `assets/js/content.js` och på webbplatsen
 - [SoNS Europe: undervisningsmaterial](https://www.science-on-stage.eu/teachingmaterials)
 - [SoNS Europe: presentation av irländska resurser](https://www.science-on-stage.eu/material/resources-science-stage-ireland)
 - [SoNS Ireland: direktlänk till resurser](https://scienceonstage.ie/resources/)
+- [SoNS Europe: Position Paper 2026 (PDF)](https://www.science-on-stage.eu/sites/sons-eu/files/2026-09/ws26275_SonSEU_PositionPaper%20FIN3.pdf)
+- [Enkätresultat](https://www.science-on-stage.eu/news/survey-results-position-paper)
+- [Klaipėda 2026](https://www.science-on-stage.eu/news/european-science-stage-festival-2026)
 - [SoNS Europe: lärarutbyte](https://www.science-on-stage.eu/teacher-exchange-and-joint-projects)
-- [Vetenskapens Hus](https://www.vetenskapenshus.se/science-on-stage/)
-- [ESERO Sverige](https://www.esero.se/run-together-with-astronauts/)
 
 NSC-profilerna bygger på publicerad yrkesrelaterad information, redaktionell bearbetning och verksamhetens underlag. Under varje profil finns specifika källänkar. Respektive person granskar sin presentation. Undervisningsteman utan färdiga projektbeskrivningar presenteras som förslag, medan dokumenterade lärarprojekt har egna länkar. Inga fotografier från Klaipėda påstås visa enskilda svenska projekt eller den kommande festivalen i Växjö utan verifiering.
 
-## Bilder och logotyper i v0.23
+## Bilder och logotyper i v0.25
 
 Samtliga nedanstående festivalfotografier är hämtade från den av SoNS Europe särskilt tillhandahållna samlingen `Copyright_Klaipėda University.zip`. De webboptimerade kopiorna har endast skalats ned och konverterats till WebP. Synlig upphovsrättskredit vid varje användning: **© Klaipėda University**. Originalarkivet sparas separat och ska inte läggas i det publika repositoryt.
 
@@ -42,6 +43,18 @@ Samtliga nedanstående festivalfotografier är hämtade från den av SoNS Europe
 | `klaipeda-2026-technology.webp` | `GS903844.jpg` | Teknisk konstruktion på utställningsbord, startsidan. |
 | `klaipeda-2026-swedish-flags.webp` | `GS903602.jpg` | Svenska flaggor, Om oss. |
 | `klaipeda-2026-network.webp` | `GS903573.jpg` | Festivaldeltagare, europeisk festivalhistorik och festivalnyhet. |
+
+| `klaipeda-2026-digital-workshop.webp` | `GS904027.jpg` | Deltagare arbetar vid en bärbar dator; illustrationsfoto, märkt Klaipėda 2026. |
+| `klaipeda-2026-materials-table.webp` | `GS904134.jpg` | Material och modeller på ett arbetsbord; illustrationsfoto, märkt Klaipėda 2026. |
+| `klaipeda-2026-blackboard.webp` | `GS903987.jpg` | En lärare förklarar vid en tavla; illustrationsfoto, märkt Klaipėda 2026. |
+| `klaipeda-2026-models.webp` | `GS903479.jpg` | Modeller på ett utställningsbord; illustrationsfoto, märkt Klaipėda 2026. |
+| `klaipeda-2026-hands-on.webp` | `GS903906.jpg` | Händer arbetar med en konstruktion; illustrationsfoto, märkt Klaipėda 2026. |
+| `klaipeda-2026-colour-materials.webp` | `GS904137.jpg` | Färgade undervisningsmaterial på ett bord; illustrationsfoto, märkt Klaipėda 2026. |
+| `klaipeda-2026-collaboration.webp` | `GS904123.jpg` | Lärare undersöker något tillsammans vid ett bord; illustrationsfoto, märkt Klaipėda 2026. |
+| `klaipeda-2026-festival-group.webp` | `GS903422.jpg` | Deltagare samlas framför festivalens skylt; illustrationsfoto, märkt Klaipėda 2026. |
+| `klaipeda-2026-activity.webp` | `GS904142.jpg` | Lärare arbetar med praktiska material; illustrationsfoto, märkt Klaipėda 2026. |
+
+Nynäshamn 2025 och resurskort använder uttryckligen märkta illustrationsbilder från Klaipėda, inte fotografier från de specifika aktiviteterna. Fotografierna i originalartikeln om Nynäshamn är krediterade Emma Lindahl och används inte utan separat tillstånd.
 
 Identitetslogotyper är inte sponsorlogotyper:
 
@@ -59,3 +72,7 @@ De fyra tidigare svenska festivalfotografierna väntar fortfarande på separat r
 - [KTH:s rekommendationer vid användning av AI](https://intra.kth.se/it/natverk/regler-policys/rekommendationer-vid-anvandning-av-ai-1.1446862)
 - [KTH:s bildrättigheter och avtal](https://intra.kth.se/administration/kommunikation/varumarke/bilder/bildrattigheter-och-avtal-1.474463)
 - Innehållet måste fortfarande slutgranskas av NSC och relevanta ansvariga före officiell lansering. Godkännande av publiceringsplattformen ersätter inte innehållsgranskningen.
+
+## Tillgänglighetsstöd
+
+Lokalt visningsstöd och uppläsning via webbläsarens Web Speech API med lokalt tillgängliga röster. Inga externa hjälpskript eller AI-genererade bilder. Funktionen är ett komplement till skärmläsare, inte en fullständig tillgänglighetscertifiering. Uppläsningens tillgänglighet beror på språk och installerade röster. Kontrollera med verklig hjälpmedelsanvändning före lansering.
