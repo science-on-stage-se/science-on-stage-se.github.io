@@ -36,7 +36,7 @@ const D = {
     "cta": "Så kan du delta",
     "cta2": "Hitta undervisningsmaterial",
     "start": "Av lärare, för lärare.",
-    "startp": "En undervisningsidé kan börja i ett klassrum och växa genom möten med andra lärare. Vi delar det vi har prövat, lär av varandra och tar med oss nya idéer tillbaka till våra elever.",
+    "startp": "Ett experiment som du har prövat i ditt klassrum kan bli en idé för en kollega i en annan del av Sverige eller Europa. Vi delar erfarenheter, lär av varandra och tar med oss nya idéer till våra elever.",
     "cards": [
       [
         "Delta i nätverket",
@@ -58,7 +58,7 @@ const D = {
       ]
     ],
     "news": "Aktuellt",
-    "newsp": "Evenemang och möjligheter i Sverige.",
+    "newsp": "Det som är på gång för lärare i Sverige.",
     "newsitems": [
       [
         "Inför Växjö 2027",
@@ -151,7 +151,7 @@ const D = {
       ]
     ],
     "eutitle": "Från Europa",
-    "eup": "Utvalda undervisningsresurser och möjligheter för svenska lärare. Följ länkarna till originalmaterial och aktuella villkor.",
+    "eup": "Här samlar vi aktuellt material och möjligheter från det europeiska nätverket som kan vara intressanta för dig som lärare i Sverige.",
     "eulinks": [
       [
         "Lärarutbyte och resebidrag",
@@ -174,43 +174,43 @@ const D = {
         "https://www.science-on-stage.eu/events"
       ]
     ],
-    "band": "Vad skulle du vilja dela med andra lärare?",
-    "bandp": "En idé, ett experiment eller en fråga. Kontakta oss.",
+    "band": "Vad händer i ditt klassrum?",
+    "bandp": "Har du en idé att dela, eller vill du veta mer om nätverket? Du är välkommen att höra av dig.",
     "contact": "Kontakta oss",
     "more": "Läs mer",
     "external": "Till originalkällan",
     "brand": "Det europeiska nätverket för STEM-lärare",
     "foot": "Science on Stage Sweden drivs i Vetenskapens Hus regi (KTH och Stockholms universitet).",
     "links": "Nätverket",
-    "note": "Granskningsversion v0.23 · Science on Stage Sweden · Redaktionellt utkast.",
+    "note": "Granskningsversion v0.24 · Science on Stage Sweden · Redaktionellt utkast.",
     "pages": {
       "news": [
         "Aktuellt",
-        "Kommande svenska evenemang först, följt av ett urval av möjligheter, material och nyheter från det europeiska nätverket."
+        "Här hittar du vad som händer i Sverige och ett urval av nyheter och undervisningsmaterial från våra europeiska kollegor."
       ],
       "join": [
         "Delta",
-        "Du behöver inte ha ett stort eller färdigt projekt. Utgå från din egen undervisning och det du vill dela eller utveckla."
+        "Vill du visa något från din undervisning, eller är du nyfiken på vad andra lärare gör? Du behöver inte ha ett färdigt projekt för att höra av dig."
       ],
       "festivals": [
         "Festivaler",
-        "Här möts lärare för att själva visa, pröva och diskutera undervisningsidéer. Den nationella festivalen är också en väg vidare till europeiska kollegor."
+        "På våra festivaler träffas lärare för att visa varandra hur de arbetar, prova experiment och prata om undervisning. Den svenska festivalen är också en möjlighet att gå vidare till den europeiska festivalen."
       ],
       "projects": [
         "Lärarprojekt",
-        "Läs om lärarnas dokumenterade projekt och upptäck undervisningsteman att utveckla."
+        "Här finns exempel på vad lärare gör tillsammans med sina elever, och undervisningsidéer som du kan utveckla vidare i ditt eget klassrum."
       ],
       "resources": [
         "Undervisningsmaterial",
-        "Undervisningsmaterial utvecklat och delat av lärare inom nätverket. Hitta experiment, lektionsidéer och filmer som du själv kan pröva."
+        "Experiment, lektionsidéer och filmer som kollegor i nätverket har tagit fram och delar med andra lärare. Kanske finns det något du vill prova i din undervisning."
       ],
       "about": [
         "Om oss",
-        "Ett nätverk för lärare som vill dela, utveckla och inspireras av varandras undervisning."
+        "Vi är en del av ett europeiskt lärarnätverk där vi delar erfarenheter och utvecklar undervisning tillsammans."
       ],
       "partners": [
-        "Stöd lärarna. Stärk framtidens STEM-utbildning.",
-        "Vi välkomnar dialog med företag, stiftelser och organisationer som vill bidra till lärarnas professionella utveckling i Sverige och Europa."
+        "Samarbeten för undervisningen",
+        "Vi vill gärna komma i kontakt med företag, stiftelser och organisationer som vill ge lärare fler möjligheter att mötas, utbyta erfarenheter och utveckla sin undervisning i Sverige och Europa."
       ]
     },
     "jointext": [
@@ -245,8 +245,8 @@ const D = {
       ]
     ],
     "projecttitle": "Ett öppet projektarkiv",
-    "projecttext": "Vi vill göra det lätt att dela undervisningsmaterial, bilder, kod, modeller och handledningar. Berätta hur du arbetat och vad andra lärare behöver för att kunna pröva idén.",
-    "projectempty": "Fullständiga projektfiler publiceras efter granskning och med upphovspersonernas godkännande.",
+    "projecttext": "Vi vill samla idéer som andra lärare kan ha nytta av. Har du material, bilder, kod, modeller eller en handledning att dela? Berätta gärna hur du har arbetat och vad en kollega behöver för att prova idén.",
+    "projectempty": "Vi håller på att bygga upp arkivet. Vi delar projektmaterial när det har granskats och upphovspersonerna har gett sitt medgivande.",
     "res": [
       [
         "AI i STEM-undervisningen",
@@ -274,7 +274,7 @@ const D = {
       ],
       [
         "Science on Stage Ireland",
-        "Besök det irländska nätverkets egen resurssida.",
+        "Här kan du hitta undervisningsmaterial direkt hos våra kollegor i Irland.",
         "https://scienceonstage.ie/resources/",
         "Extern webbplats",
         "Irland",
@@ -338,7 +338,7 @@ const D = {
     "cta": "Get involved",
     "cta2": "Find teaching materials",
     "start": "From teachers, for teachers.",
-    "startp": "A classroom idea can grow through encounters with colleagues. We share what we have tried, learn from one another and bring new ideas back to our pupils.",
+    "startp": "An experiment you have tried in your classroom may inspire a colleague elsewhere in Sweden or Europe. We share experiences, learn from one another and bring new ideas back to our pupils.",
     "cards": [
       [
         "Get involved",
@@ -360,7 +360,7 @@ const D = {
       ]
     ],
     "news": "News",
-    "newsp": "Events and opportunities in Sweden.",
+    "newsp": "What’s happening for teachers in Sweden.",
     "newsitems": [
       [
         "Preparing for Växjö 2027",
@@ -453,7 +453,7 @@ const D = {
       ]
     ],
     "eutitle": "From Europe",
-    "eup": "Selected classroom resources and opportunities for Swedish teachers. Follow the links for original materials and current conditions.",
+    "eup": "Here we share resources and opportunities from the European network that may be useful to teachers in Sweden.",
     "eulinks": [
       [
         "Teacher exchange and travel support",
@@ -476,43 +476,43 @@ const D = {
         "https://www.science-on-stage.eu/events"
       ]
     ],
-    "band": "What would you like to share with other teachers?",
-    "bandp": "An idea, an experiment or a question. Get in touch.",
+    "band": "What’s happening in your classroom?",
+    "bandp": "Have an idea to share, or want to learn more about the network? We would be happy to hear from you.",
     "contact": "Contact us",
     "more": "Read more",
     "external": "Visit original source",
     "brand": "The European network for science teachers",
     "foot": "Science on Stage Sweden is organised within Vetenskapens Hus (KTH and Stockholm University).",
     "links": "The network",
-    "note": "Review version v0.23 · Science on Stage Sweden · Editorial draft.",
+    "note": "Review version v0.24 · Science on Stage Sweden · Editorial draft.",
     "pages": {
       "news": [
         "News",
-        "Upcoming Swedish events first, followed by selected opportunities, resources and news from the European network."
+        "Find out what is happening in Sweden, along with selected news and teaching resources from our European colleagues."
       ],
       "join": [
         "Get involved",
-        "You do not need a large or finished project. Start with your own teaching and what you would like to share or develop."
+        "Would you like to share something from your teaching, or are you curious about what colleagues do? You do not need a finished project to get in touch."
       ],
       "festivals": [
         "Festivals",
-        "Teachers meet to demonstrate, try and discuss teaching ideas. The national festival also connects you to colleagues across Europe."
+        "At our festivals teachers meet to show one another how they work, try experiments and talk about teaching. The Swedish festival also offers a route to the European festival."
       ],
       "projects": [
         "Teacher projects",
-        "Explore documented teacher projects and ideas for classroom activities. Build on what works for colleagues and adapt it to your pupils."
+        "Find examples of what teachers do with their pupils, alongside ideas you can develop in your own classroom."
       ],
       "resources": [
         "Teaching materials",
-        "Classroom materials developed and shared by teachers across the network. Find experiments, lesson ideas and videos to try yourself."
+        "Experiments, lesson ideas and videos developed by colleagues in the network and shared with other teachers. You may find something to try in your classroom."
       ],
       "about": [
         "About us",
-        "A network for teachers who want to share, develop and be inspired by one another’s teaching."
+        "We are part of a European network of teachers who share experiences and develop their teaching together."
       ],
       "partners": [
-        "Support teachers. Strengthen the future of STEM education.",
-        "We welcome dialogue with companies, foundations and organisations interested in supporting teachers’ professional development in Sweden and Europe."
+        "Supporting teaching through collaboration",
+        "We welcome contact from companies, foundations and organisations interested in helping teachers in Sweden and across Europe meet, exchange experiences and develop their teaching."
       ]
     },
     "jointext": [
@@ -547,8 +547,8 @@ const D = {
       ]
     ],
     "projecttitle": "An open project archive",
-    "projecttext": "We want to make it easy to share classroom resources, photographs, code, models and guides. Tell us how you worked and what other teachers need to try the idea.",
-    "projectempty": "Complete project files will be shared after review and with the creators’ permission.",
+    "projecttext": "We want to collect ideas that other teachers can use. Do you have materials, photographs, code, models or a guide to share? Tell us how you worked and what a colleague would need to try the idea.",
+    "projectempty": "We are building up the archive. We will share project materials once they have been reviewed and the creators have given their permission.",
     "res": [
       [
         "AI in STEM education",
@@ -576,7 +576,7 @@ const D = {
       ],
       [
         "Science on Stage Ireland",
-        "Visit the Irish network’s own resource page.",
+        "Find teaching resources directly from our colleagues in Ireland.",
         "https://scienceonstage.ie/resources/",
         "External website",
         "Ireland",
@@ -635,7 +635,7 @@ const D = {
       "Über uns"
     ],
     "start": "Von Lehrkräften für Lehrkräfte.",
-    "startp": "Eine Unterrichtsidee kann durch Begegnungen mit anderen Lehrkräften wachsen. Wir teilen erprobte Ideen, lernen voneinander und bringen Neues zurück in den Unterricht.",
+    "startp": "Ein Experiment aus Ihrem Unterricht kann eine Anregung für andere Lehrkräfte in Schweden oder Europa sein. Wir teilen Erfahrungen, lernen voneinander und bringen neue Ideen in unsere Klassen zurück.",
     "cards": [
       [
         "Mitmachen",
@@ -657,7 +657,7 @@ const D = {
       ]
     ],
     "news": "Aktuelles",
-    "newsp": "Veranstaltungen und Angebote in Schweden.",
+    "newsp": "Was Lehrkräfte in Schweden aktuell erwartet.",
     "newsitems": [
       [
         "Auf dem Weg nach Växjö 2027",
@@ -750,7 +750,7 @@ const D = {
       ]
     ],
     "eutitle": "Aus Europa",
-    "eup": "Ausgewählte Materialien und Angebote für Lehrkräfte in Schweden. Die Links führen zu Originalmaterialien und aktuellen Bedingungen.",
+    "eup": "Hier stellen wir aktuelle Materialien und Angebote aus dem europäischen Netzwerk vor, die für Lehrkräfte in Schweden interessant sein können.",
     "eulinks": [
       [
         "Lehrkräfteaustausch und Reisekostenförderung",
@@ -773,43 +773,43 @@ const D = {
         "https://www.science-on-stage.eu/events"
       ]
     ],
-    "band": "Was möchten Sie mit anderen Lehrkräften teilen?",
-    "bandp": "Eine Idee, ein Experiment oder eine Frage. Nehmen Sie Kontakt auf.",
+    "band": "Was gibt es Neues in Ihrem Unterricht?",
+    "bandp": "Möchten Sie eine Idee teilen oder mehr über das Netzwerk erfahren? Wir freuen uns, von Ihnen zu hören.",
     "contact": "Kontakt aufnehmen",
     "more": "Mehr erfahren",
     "external": "Zur Originalquelle",
     "brand": "Das europäische Netzwerk für MINT-Lehrkräfte",
     "foot": "Science on Stage Sweden wird im Rahmen von Vetenskapens Hus (KTH und Universität Stockholm) organisiert.",
     "links": "Das Netzwerk",
-    "note": "Prüffassung v0.23 · Science on Stage Sweden · Redaktioneller Entwurf.",
+    "note": "Prüffassung v0.24 · Science on Stage Sweden · Redaktioneller Entwurf.",
     "pages": {
       "news": [
         "Aktuelles",
-        "Zuerst kommende schwedische Veranstaltungen, danach ausgewählte Angebote, Materialien und Nachrichten aus dem europäischen Netzwerk."
+        "Hier finden Sie Aktuelles aus Schweden sowie ausgewählte Nachrichten und Unterrichtsmaterialien unserer europäischen Kolleginnen und Kollegen."
       ],
       "join": [
         "Mitmachen",
-        "Sie brauchen kein großes oder fertiges Projekt. Beginnen Sie mit Ihrem eigenen Unterricht und dem, was Sie teilen oder weiterentwickeln möchten."
+        "Möchten Sie etwas aus Ihrem Unterricht zeigen oder sind Sie neugierig auf die Ideen anderer Lehrkräfte? Ein fertiges Projekt brauchen Sie nicht, um Kontakt aufzunehmen."
       ],
       "festivals": [
         "Festivals",
-        "Lehrkräfte treffen sich, um Unterrichtsideen zu zeigen, auszuprobieren und zu diskutieren. Das nationale Festival verbindet Sie auch mit Lehrkräften in ganz Europa."
+        "Auf unseren Festivals zeigen sich Lehrkräfte gegenseitig, wie sie arbeiten, probieren Experimente aus und sprechen über Unterricht. Das schwedische Festival eröffnet auch die Möglichkeit zur Teilnahme am europäischen Festival."
       ],
       "projects": [
         "Lehrkräfteprojekte",
-        "Ideen aus dem Unterricht, geteilt von Lehrkräften. Nutzen Sie erprobte Anregungen und passen Sie sie an Ihre Lerngruppe an."
+        "Hier finden Sie Beispiele aus der Arbeit von Lehrkräften mit ihren Schülerinnen und Schülern sowie Ideen für Ihren eigenen Unterricht."
       ],
       "resources": [
         "Unterrichtsmaterialien",
-        "Unterrichtsmaterialien, die Lehrkräfte im Netzwerk entwickelt und geteilt haben. Finden Sie Experimente, Unterrichtsideen und Filme zum Ausprobieren."
+        "Experimente, Unterrichtsideen und Videos, die Lehrkräfte im Netzwerk für andere entwickelt haben. Vielleicht finden Sie etwas, das Sie in Ihrem Unterricht ausprobieren möchten."
       ],
       "about": [
         "Über uns",
-        "Ein Netzwerk für Lehrkräfte, die Unterrichtsideen teilen, weiterentwickeln und sich gegenseitig inspirieren möchten."
+        "Wir gehören zu einem europäischen Netzwerk von Lehrkräften, die Erfahrungen teilen und ihren Unterricht gemeinsam weiterentwickeln."
       ],
       "partners": [
-        "Lehrkräfte fördern. Die Zukunft der MINT-Bildung stärken.",
-        "Wir freuen uns auf den Dialog mit Unternehmen, Stiftungen und Organisationen, die die berufliche Weiterentwicklung von Lehrkräften in Schweden und Europa unterstützen möchten."
+        "Zusammenarbeit für den Unterricht",
+        "Wir freuen uns über den Kontakt zu Unternehmen, Stiftungen und Organisationen, die Lehrkräften in Schweden und Europa Begegnungen, Erfahrungsaustausch und die Weiterentwicklung ihres Unterrichts ermöglichen möchten."
       ]
     },
     "jointext": [
@@ -844,8 +844,8 @@ const D = {
       ]
     ],
     "projecttitle": "Ein offenes Projektarchiv",
-    "projecttext": "Wir möchten das Teilen von Unterrichtsmaterialien, Fotos, Code, Modellen und Anleitungen erleichtern. Beschreiben Sie Ihren Ansatz und was andere Lehrkräfte zum Ausprobieren benötigen.",
-    "projectempty": "Vollständige Projektdateien werden nach Prüfung und mit Zustimmung der Verfassenden veröffentlicht.",
+    "projecttext": "Wir möchten Ideen sammeln, die anderen Lehrkräften helfen können. Haben Sie Materialien, Fotos, Code, Modelle oder eine Anleitung, die Sie teilen möchten? Erzählen Sie uns gerne, wie Sie gearbeitet haben und was andere zum Ausprobieren benötigen.",
+    "projectempty": "Das Archiv befindet sich im Aufbau. Wir veröffentlichen Projektmaterialien nach Prüfung und mit Zustimmung der Urheberinnen und Urheber.",
     "res": [
       [
         "KI im MINT-Unterricht",
@@ -873,7 +873,7 @@ const D = {
       ],
       [
         "Science on Stage Ireland",
-        "Besuchen Sie die Ressourcenseite des irischen Netzwerks.",
+        "Hier finden Sie Unterrichtsmaterialien direkt von unseren Kolleginnen und Kollegen in Irland.",
         "https://scienceonstage.ie/resources/",
         "Externe Website",
         "Irland",
@@ -926,13 +926,13 @@ const IURL = "https://www.science-on-stage.eu/impact";
 const PC = {
   "sv": {
     "nav": "Partnerskap",
-    "title": "Stöd lärarna. Stärk framtidens STEM-utbildning.",
-    "intro": "Vi välkomnar dialog med företag, stiftelser och organisationer som vill bidra till lärarnas professionella utveckling i Sverige och Europa.",
-    "why": "Vad ert stöd kan möjliggöra",
-    "whytext": "Nationella festivaler, lärarfortbildning, svenska lärares internationella deltagande och öppna undervisningsresurser. När lärare delar sina kunskaper når idéerna vidare till elever och kollegor.",
-    "principle": "Dialog och oberoende",
-    "principletext": "En kontakt är inte ett godkännande av ett partnerskap. Sponsring prövas enligt Science on Stages beslutsprocesser och riktlinjer. Undervisningens oberoende är en utgångspunkt.",
-    "impact": "Ett nätverk med dokumenterad räckvidd",
+    "title": "Samarbeten för undervisningen",
+    "intro": "Vi vill gärna komma i kontakt med företag, stiftelser och organisationer som vill ge lärare fler möjligheter att mötas, utbyta erfarenheter och utveckla sin undervisning i Sverige och Europa.",
+    "why": "Vad stödet kan bidra till",
+    "whytext": "Stöd kan göra det möjligt för fler lärare att delta i festivaler, fortbildning och internationella utbyten. Det kan också hjälpa oss att ta fram undervisningsmaterial som är fritt tillgängligt för andra lärare. På så sätt kommer arbetet även eleverna till del.",
+    "principle": "Så kan ett samarbete börja",
+    "principletext": "Vi tar gärna ett första samtal om hur ni skulle kunna bidra. Eventuella beslut om sponsring följer Science on Stages gemensamma riktlinjer och beslutsprocesser. Lärarnas frihet att utforma sin undervisning är viktig för oss.",
+    "impact": "Lärare i hela Europa",
     "metrics": [
       "Lärare som nätverket når",
       "Medlemsländer",
@@ -940,33 +940,33 @@ const PC = {
       "Deltagare som genomfört minst en fortbildningsaktivitet"
     ],
     "source": "Källa: SoNS Europe och deltagarutvärderingen från festivalen 2024.",
-    "contacts": "Diskutera ett samarbete",
+    "contacts": "Hör gärna av er",
     "sw": "Sverige",
-    "swt": "Nationell verksamhet och Växjö 2027. Kontakta svenska NSC via Vetenskapens Hus.",
+    "swt": "Vill ni veta mer om verksamheten i Sverige eller festivalen i Växjö 2027? Hör av er till den svenska kommittén via Vetenskapens Hus.",
     "eu": "Europa",
-    "eut": "Europeiskt nätverk och internationella projekt. Kontakta Science on Stage Europe.",
+    "eut": "För stöd till europeiska projekt och det internationella nätverket finns mer information hos Science on Stage Europe.",
     "email": "Skicka e-post",
-    "official": "Europeisk sponsringsinformation",
+    "official": "Sponsorer och partner i Europa",
     "support": "Europeiska sponsorer och samarbetspartner",
-    "supporttext": "Science on Stage Europe presenterar sina sponsorer och samarbetspartner på den europeiska webbplatsen. Där finns den aktuella förteckningen.",
+    "supporttext": "Hos Science on Stage Europe kan ni läsa mer om de organisationer som stödjer det europeiska nätverket.",
     "main": "Huvudsponsor · Europa",
     "other": "Övriga europeiska samarbetspartner",
     "past": "EPCA: projektsamarbete 2025.",
     "link": "Alla europeiska sponsorer och partner",
-    "invite": "Vill ni bidra till framtidens undervisning?",
-    "invitext": "Vi välkomnar kontakt om stöd till den svenska och europeiska verksamheten.",
+    "invite": "Möjligheter att bidra",
+    "invitext": "Vill ni veta mer om vad ett stöd skulle kunna betyda för lärare i Sverige och Europa? Vi berättar gärna.",
     "host": "I regi av",
     "more": "Om partnerskap"
   },
   "en": {
     "nav": "Partnerships",
-    "title": "Support teachers. Strengthen the future of STEM education.",
-    "intro": "We welcome dialogue with companies, foundations and organisations interested in supporting teachers’ professional development in Sweden and Europe.",
-    "why": "What your support can enable",
-    "whytext": "National festivals, professional development, international participation by Swedish teachers and open teaching resources. Teachers pass ideas on to students and colleagues.",
-    "principle": "Dialogue and independence",
-    "principletext": "An initial contact does not constitute approval of a partnership. Sponsorship is assessed through Science on Stage’s decision-making processes and guidelines. Educational independence is fundamental.",
-    "impact": "A network with documented reach",
+    "title": "Supporting teaching through collaboration",
+    "intro": "We welcome contact from companies, foundations and organisations interested in helping teachers in Sweden and across Europe meet, exchange experiences and develop their teaching.",
+    "why": "What support can help make possible",
+    "whytext": "Support can help more teachers take part in festivals, professional development and international exchanges. It can also help us develop teaching resources that are freely available to colleagues. In turn, pupils benefit from this work.",
+    "principle": "How a collaboration can begin",
+    "principletext": "We are happy to have an initial conversation about how you might contribute. Any sponsorship decisions follow Science on Stage’s shared guidelines and decision-making processes. It is important to us that teachers remain free to shape their own teaching.",
+    "impact": "Teachers across Europe",
     "metrics": [
       "Teachers reached by the network",
       "Member countries",
@@ -974,33 +974,33 @@ const PC = {
       "Participants who conducted at least one teacher training activity"
     ],
     "source": "Source: SoNS Europe and the 2024 festival participant survey.",
-    "contacts": "Discuss a collaboration",
+    "contacts": "Get in touch",
     "sw": "Sweden",
-    "swt": "National activities and Växjö 2027. Contact the Swedish NSC through Vetenskapens Hus.",
+    "swt": "Would you like to know more about our activities in Sweden or the 2027 festival in Växjö? Get in touch with the Swedish committee through Vetenskapens Hus.",
     "eu": "Europe",
-    "eut": "European network and international projects. Contact Science on Stage Europe.",
+    "eut": "For information about supporting European projects and the international network, visit Science on Stage Europe.",
     "email": "Send an email",
-    "official": "European funding information",
+    "official": "European supporters and partners",
     "support": "European supporters and partners",
-    "supporttext": "Science on Stage Europe presents its supporters and partners on the European website. Follow the link for the current list.",
+    "supporttext": "Visit Science on Stage Europe to find out which organisations support the European network.",
     "main": "Main supporter · Europe",
     "other": "Further European partners",
     "past": "EPCA: project cooperation in 2025.",
     "link": "All European supporters and partners",
-    "invite": "Would you like to support future STEM education?",
-    "invitext": "We welcome enquiries about support for Swedish and European activities.",
+    "invite": "Ways to contribute",
+    "invitext": "Would you like to know what support could mean for teachers in Sweden and across Europe? We would be happy to tell you more.",
     "host": "Organised within",
     "more": "About partnerships"
   },
   "de": {
     "nav": "Partnerschaften",
-    "title": "Lehrkräfte fördern. Die Zukunft der MINT-Bildung stärken.",
-    "intro": "Wir freuen uns auf den Dialog mit Unternehmen, Stiftungen und Organisationen, die die berufliche Weiterentwicklung von Lehrkräften in Schweden und Europa unterstützen möchten.",
-    "why": "Was Ihre Unterstützung ermöglicht",
-    "whytext": "Nationale Festivals, Fortbildungen, internationale Teilnahme schwedischer Lehrkräfte und frei zugängliche Unterrichtsmaterialien. Lehrkräfte geben ihre Ideen an Lernende und Kolleginnen und Kollegen weiter.",
-    "principle": "Dialog und Unabhängigkeit",
-    "principletext": "Eine Kontaktaufnahme bedeutet keine Genehmigung einer Partnerschaft. Sponsoring wird nach den Entscheidungsverfahren und Richtlinien von Science on Stage geprüft. Die pädagogische Unabhängigkeit ist grundlegend.",
-    "impact": "Ein Netzwerk mit belegter Reichweite",
+    "title": "Zusammenarbeit für den Unterricht",
+    "intro": "Wir freuen uns über den Kontakt zu Unternehmen, Stiftungen und Organisationen, die Lehrkräften in Schweden und Europa Begegnungen, Erfahrungsaustausch und die Weiterentwicklung ihres Unterrichts ermöglichen möchten.",
+    "why": "Was Unterstützung ermöglichen kann",
+    "whytext": "Unterstützung kann mehr Lehrkräften die Teilnahme an Festivals, Fortbildungen und internationalen Austauschprojekten ermöglichen. Sie kann auch helfen, frei zugängliche Unterrichtsmaterialien für andere Lehrkräfte zu entwickeln. Davon profitieren wiederum die Schülerinnen und Schüler.",
+    "principle": "Wie eine Zusammenarbeit beginnen kann",
+    "principletext": "Wir sprechen gerne zunächst darüber, wie Sie sich einbringen könnten. Entscheidungen über eine mögliche Förderung folgen den gemeinsamen Richtlinien und Entscheidungswegen von Science on Stage. Uns ist wichtig, dass Lehrkräfte ihren Unterricht eigenständig gestalten können.",
+    "impact": "Lehrkräfte in ganz Europa",
     "metrics": [
       "Erreichte Lehrkräfte",
       "Mitgliedsländer",
@@ -1008,21 +1008,21 @@ const PC = {
       "Teilnehmende, die mindestens eine Fortbildung durchgeführt haben"
     ],
     "source": "Quelle: SoNS Europe und die Teilnehmerbefragung zum Festival 2024.",
-    "contacts": "Über eine Zusammenarbeit sprechen",
+    "contacts": "Nehmen Sie gerne Kontakt auf",
     "sw": "Schweden",
-    "swt": "Nationale Aktivitäten und Växjö 2027. Kontaktieren Sie das schwedische NSC über Vetenskapens Hus.",
+    "swt": "Möchten Sie mehr über unsere Aktivitäten in Schweden oder das Festival in Växjö 2027 erfahren? Wenden Sie sich gerne über Vetenskapens Hus an das schwedische Komitee.",
     "eu": "Europa",
-    "eut": "Europäisches Netzwerk und internationale Projekte. Kontaktieren Sie Science on Stage Europe.",
+    "eut": "Weitere Informationen zur Unterstützung europäischer Projekte und des internationalen Netzwerks finden Sie bei Science on Stage Europe.",
     "email": "E-Mail schreiben",
-    "official": "Informationen zur europäischen Förderung",
+    "official": "Europäische Förderer und Partner",
     "support": "Europäische Förderer und Partner",
-    "supporttext": "Science on Stage Europe stellt seine Förderer und Partner auf der europäischen Website vor. Dort finden Sie die aktuelle Liste.",
+    "supporttext": "Bei Science on Stage Europe erfahren Sie mehr über die Organisationen, die das europäische Netzwerk unterstützen.",
     "main": "Hauptförderer · Europa",
     "other": "Weitere europäische Partner",
     "past": "EPCA: Projektkooperation 2025.",
     "link": "Alle europäischen Förderer und Partner",
-    "invite": "Möchten Sie die MINT-Bildung der Zukunft fördern?",
-    "invitext": "Wir freuen uns über Anfragen zur Förderung der schwedischen und europäischen Aktivitäten.",
+    "invite": "Möglichkeiten zur Unterstützung",
+    "invitext": "Möchten Sie erfahren, was eine Unterstützung für Lehrkräfte in Schweden und Europa bedeuten könnte? Wir erzählen Ihnen gerne mehr.",
     "host": "Organisiert bei",
     "more": "Über Partnerschaften"
   }
@@ -1282,7 +1282,7 @@ const ED = {
     "archive": "Festivalarkiv och bakgrund",
     "resourceTitle": "Utvalt för klassrummet",
     "resourceOther": "Hitta fler resurser",
-    "newsIntro": "Kommande svenska evenemang först, följt av ett urval av möjligheter, material och nyheter från det europeiska nätverket.",
+    "newsIntro": "Här hittar du vad som händer i Sverige och ett urval av nyheter och undervisningsmaterial från våra europeiska kollegor.",
     "news": [
       [
         "Växjö 2027: nästa nationella festival",
@@ -1370,7 +1370,7 @@ const ED = {
       ],
       [
         "Science on Stage Ireland",
-        "Besök det irländska nätverkets egen resurssida.",
+        "Här kan du hitta undervisningsmaterial direkt hos våra kollegor i Irland.",
         "https://scienceonstage.ie/resources/",
         "Extern webbplats",
         "Irland",
@@ -1449,7 +1449,7 @@ const ED = {
     "archive": "Festival archive and background",
     "resourceTitle": "Selected for the classroom",
     "resourceOther": "Find more resources",
-    "newsIntro": "Upcoming Swedish events first, followed by selected opportunities, resources and news from the European network.",
+    "newsIntro": "Find out what is happening in Sweden, along with selected news and teaching resources from our European colleagues.",
     "news": [
       [
         "Växjö 2027: next national festival",
@@ -1537,7 +1537,7 @@ const ED = {
       ],
       [
         "Science on Stage Ireland",
-        "Visit the Irish network’s own resource page.",
+        "Find teaching resources directly from our colleagues in Ireland.",
         "https://scienceonstage.ie/resources/",
         "External website",
         "Ireland",
@@ -1616,7 +1616,7 @@ const ED = {
     "archive": "Festivalarchiv und Hintergrund",
     "resourceTitle": "Auswahl für den Unterricht",
     "resourceOther": "Weitere Materialien finden",
-    "newsIntro": "Zuerst kommende schwedische Veranstaltungen, danach ausgewählte Angebote, Materialien und Nachrichten aus dem europäischen Netzwerk.",
+    "newsIntro": "Hier finden Sie Aktuelles aus Schweden sowie ausgewählte Nachrichten und Unterrichtsmaterialien unserer europäischen Kolleginnen und Kollegen.",
     "news": [
       [
         "Växjö 2027: nächstes nationales Festival",
@@ -1704,7 +1704,7 @@ const ED = {
       ],
       [
         "Science on Stage Ireland",
-        "Besuchen Sie die Ressourcenseite des irischen Netzwerks.",
+        "Hier finden Sie Unterrichtsmaterialien direkt von unseren Kolleginnen und Kollegen in Irland.",
         "https://scienceonstage.ie/resources/",
         "Externe Website",
         "Irland",
@@ -1792,14 +1792,14 @@ const NSC_SOURCE = {
 const NSC = {
   "sv": {
     "headline": "Av lärare, för lärare.",
-    "home": "En undervisningsidé kan börja i ett klassrum och växa genom möten med andra lärare. Vi delar det vi har prövat, lär av varandra och tar med oss nya idéer tillbaka till våra elever.",
+    "home": "Ett experiment som du har prövat i ditt klassrum kan bli en idé för en kollega i en annan del av Sverige eller Europa. Vi delar erfarenheter, lär av varandra och tar med oss nya idéer till våra elever.",
     "about": [
       "Science on Stage Sweden är ett nätverk där lärare utvecklar sin undervisning tillsammans. Det kan börja med ett enkelt experiment, en modell, ett nytt sätt att förklara ett svårt begrepp eller ett större ämnesövergripande projekt. Det viktiga är att erfarenheten kan delas med kollegor och komma fler elever till nytta.",
       "Science on Stage har funnits i Sverige sedan 2005 och drivs i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Den svenska verksamheten är en del av Science on Stage Europe och förbinder svenska lärare med kollegor i över 30 länder."
     ],
-    "aboutSubtitle": "Ett nätverk för lärare som vill dela, utveckla och inspireras av varandras undervisning.",
-    "intro": "Den svenska nationella styrkommittén (National Steering Committee, NSC) består av två lärare från skolan och en pedagogisk utvecklare från Vetenskapens Hus. Vi förenar erfarenheter från grundskola, gymnasium, universitet och forskningsanknuten undervisning. Vi är din ingång till nätverket i Sverige och Europa.",
-    "dutiesTitle": "Vårt uppdrag",
+    "aboutSubtitle": "Vi är en del av ett europeiskt lärarnätverk där vi delar erfarenheter och utvecklar undervisning tillsammans.",
+    "intro": "Vi som arbetar med Science on Stage i Sverige är två lärare och en pedagogisk utvecklare från Vetenskapens Hus. Tillsammans har vi erfarenhet från grundskola, gymnasium, universitet och forskningsanknuten undervisning. Vi utgör den svenska kommittén (National Steering Committee, NSC) och hjälper dig gärna att hitta in i nätverket.",
+    "dutiesTitle": "Det vi arbetar med",
     "duties": [
       "Skapa mötesplatser där lärare delar undervisningsidéer och praktiska erfarenheter.",
       "Samordna nationella festivaler och aktiviteter samt den svenska uttagningen till europeiska festivaler.",
@@ -1861,20 +1861,20 @@ const NSC = {
       }
     ],
     "contactTitle": "Hör av dig till oss",
-    "contact": "Vill du visa något från din undervisning, samarbeta med en kollega eller veta hur du kan delta? Mejla den svenska kommittén. Du behöver inte ha ett färdigt festivalprojekt för att ta kontakt.",
+    "contact": "Vill du dela något från din undervisning, hitta en kollega att samarbeta med eller veta mer om en festival? Skriv gärna till oss. Vi hjälper dig vidare, oavsett om du har en färdig idé eller bara en fråga.",
     "cards": [
       "Dela en undervisningsidé och hitta kollegor att utveckla den tillsammans med.",
       "Hitta experiment, aktiviteter och handledningar som andra lärare har utvecklat.",
       "Se hur kollegor arbetar i klassrummet och anpassa deras idéer till dina egna elever."
     ],
-    "joinSubtitle": "Du behöver inte ha ett stort eller färdigt projekt. Utgå från din egen undervisning och det du vill dela eller utveckla.",
+    "joinSubtitle": "Vill du visa något från din undervisning, eller är du nyfiken på vad andra lärare gör? Du behöver inte ha ett färdigt projekt för att höra av dig.",
     "joinExtra": [
       "Lär av andra lärare",
       "På festivaler och i nätverket kan du pröva andras experiment, delta i workshoppar och ta med dig konkreta idéer tillbaka till din skola."
     ],
-    "festivalSubtitle": "Här möts lärare för att själva visa, pröva och diskutera undervisningsidéer. Den nationella festivalen är också en väg vidare till europeiska kollegor.",
-    "projectsSubtitle": "Läs om lärarnas dokumenterade projekt och upptäck undervisningsteman att utveckla.",
-    "resourcesSubtitle": "Undervisningsmaterial utvecklat och delat av lärare inom nätverket. Hitta experiment, lektionsidéer och filmer som du själv kan pröva.",
+    "festivalSubtitle": "På våra festivaler träffas lärare för att visa varandra hur de arbetar, prova experiment och prata om undervisning. Den svenska festivalen är också en möjlighet att gå vidare till den europeiska festivalen.",
+    "projectsSubtitle": "Här finns exempel på vad lärare gör tillsammans med sina elever, och undervisningsidéer som du kan utveckla vidare i ditt eget klassrum.",
+    "resourcesSubtitle": "Experiment, lektionsidéer och filmer som kollegor i nätverket har tagit fram och delar med andra lärare. Kanske finns det något du vill prova i din undervisning.",
     "storiesTitle": "När lärare delar sitt arbete",
     "stories": [
       [
@@ -1894,21 +1894,21 @@ const NSC = {
     ],
     "shared": "Läs mer om den svenska verksamheten",
     "bannerTitle": "Lärare som utvecklar undervisning tillsammans",
-    "bannerText": "En festival är början på ett utbyte. Det är i klassrummet, i kollegiala samtal och i fortsatta samarbeten som idéerna lever vidare.",
+    "bannerText": "Möten på festivalerna kan ge nya idéer och ibland leda till samarbeten som fortsätter långt efter att lärarna har åkt hem.",
     "bannerLink": "Möt den svenska kommittén",
-    "band": "Vad skulle du vilja dela med andra lärare?",
-    "bandp": "En idé, ett experiment eller en fråga. Kontakta oss."
+    "band": "Vad händer i ditt klassrum?",
+    "bandp": "Har du en idé att dela, eller vill du veta mer om nätverket? Du är välkommen att höra av dig."
   },
   "en": {
     "headline": "From teachers, for teachers.",
-    "home": "A classroom idea can grow through encounters with colleagues. We share what we have tried, learn from one another and bring new ideas back to our pupils.",
+    "home": "An experiment you have tried in your classroom may inspire a colleague elsewhere in Sweden or Europe. We share experiences, learn from one another and bring new ideas back to our pupils.",
     "about": [
       "Science on Stage Sweden is a network where teachers develop their practice together. It may start with a simple experiment, a model, a new way to explain a difficult concept or a larger interdisciplinary project. What matters is that colleagues can share the experience and more pupils can benefit.",
       "Science on Stage has been active in Sweden since 2005 and is organised within Vetenskapens Hus, a partnership between KTH Royal Institute of Technology and Stockholm University. The Swedish initiative is part of Science on Stage Europe and connects Swedish teachers with colleagues in more than 30 countries."
     ],
-    "aboutSubtitle": "A network for teachers who want to share, develop and be inspired by one another’s teaching.",
-    "intro": "The Swedish National Steering Committee (NSC) comprises two school teachers and an educational developer from Vetenskapens Hus. Our experience spans primary education, upper secondary education, higher education and research-informed teaching. We are your point of contact for the network in Sweden and Europe.",
-    "dutiesTitle": "Our role",
+    "aboutSubtitle": "We are part of a European network of teachers who share experiences and develop their teaching together.",
+    "intro": "In Sweden, Science on Stage is organised by two school teachers and an educational developer from Vetenskapens Hus. Together we bring experience from primary and secondary schools, higher education and research-informed teaching. We form the Swedish National Steering Committee (NSC) and are happy to help you find your way into the network.",
+    "dutiesTitle": "What we do",
     "duties": [
       "Create opportunities for teachers to exchange practical classroom ideas and experience.",
       "Coordinate national festivals and activities and the Swedish selection for European festivals.",
@@ -1970,20 +1970,20 @@ const NSC = {
       }
     ],
     "contactTitle": "Get in touch",
-    "contact": "Want to share something from your teaching, collaborate with a colleague or learn how to take part? Email the Swedish committee. You do not need a completed festival project to get in touch.",
+    "contact": "Would you like to share something from your teaching, find a colleague to work with or learn more about a festival? Feel free to write to us, whether you have a finished idea or just a question.",
     "cards": [
       "Share a classroom idea and find colleagues to develop it with.",
       "Find experiments, activities and guides developed by other teachers.",
       "See how colleagues work in their classrooms and adapt their ideas to your own pupils."
     ],
-    "joinSubtitle": "You do not need a large or finished project. Start with your own teaching and what you would like to share or develop.",
+    "joinSubtitle": "Would you like to share something from your teaching, or are you curious about what colleagues do? You do not need a finished project to get in touch.",
     "joinExtra": [
       "Learn from other teachers",
       "At festivals and through the network, try colleagues’ experiments, take part in workshops and bring practical ideas back to your school."
     ],
-    "festivalSubtitle": "Teachers meet to demonstrate, try and discuss teaching ideas. The national festival also connects you to colleagues across Europe.",
-    "projectsSubtitle": "Explore documented teacher projects and ideas for classroom activities. Build on what works for colleagues and adapt it to your pupils.",
-    "resourcesSubtitle": "Classroom materials developed and shared by teachers across the network. Find experiments, lesson ideas and videos to try yourself.",
+    "festivalSubtitle": "At our festivals teachers meet to show one another how they work, try experiments and talk about teaching. The Swedish festival also offers a route to the European festival.",
+    "projectsSubtitle": "Find examples of what teachers do with their pupils, alongside ideas you can develop in your own classroom.",
+    "resourcesSubtitle": "Experiments, lesson ideas and videos developed by colleagues in the network and shared with other teachers. You may find something to try in your classroom.",
     "storiesTitle": "When teachers share their work",
     "stories": [
       [
@@ -2003,21 +2003,21 @@ const NSC = {
     ],
     "shared": "More about Science on Stage Sweden",
     "bannerTitle": "Teachers developing practice together",
-    "bannerText": "A festival begins an exchange. Ideas live on in classrooms, conversations between colleagues and continued collaborations.",
+    "bannerText": "Encounters at festivals can lead to new ideas and sometimes to collaborations that continue long after teachers have returned home.",
     "bannerLink": "Meet the Swedish committee",
-    "band": "What would you like to share with other teachers?",
-    "bandp": "An idea, an experiment or a question. Get in touch."
+    "band": "What’s happening in your classroom?",
+    "bandp": "Have an idea to share, or want to learn more about the network? We would be happy to hear from you."
   },
   "de": {
     "headline": "Von Lehrkräften für Lehrkräfte.",
-    "home": "Eine Unterrichtsidee kann durch Begegnungen mit anderen Lehrkräften wachsen. Wir teilen erprobte Ideen, lernen voneinander und bringen Neues zurück in den Unterricht.",
+    "home": "Ein Experiment aus Ihrem Unterricht kann eine Anregung für andere Lehrkräfte in Schweden oder Europa sein. Wir teilen Erfahrungen, lernen voneinander und bringen neue Ideen in unsere Klassen zurück.",
     "about": [
       "Science on Stage Sweden ist ein Netzwerk, in dem Lehrkräfte ihren Unterricht gemeinsam weiterentwickeln. Ausgangspunkt kann ein einfaches Experiment, ein Modell, eine neue Erklärung für ein schwieriges Konzept oder ein größeres fächerübergreifendes Projekt sein. Entscheidend ist, dass Kolleginnen und Kollegen von der Erfahrung lernen und mehr Schülerinnen und Schüler davon profitieren können.",
       "Science on Stage ist seit 2005 in Schweden aktiv und bei Vetenskapens Hus angesiedelt, einer Kooperation der KTH und der Universität Stockholm. Die schwedische Initiative ist Teil von Science on Stage Europe und vernetzt Lehrkräfte aus Schweden mit Kolleginnen und Kollegen in über 30 Ländern."
     ],
-    "aboutSubtitle": "Ein Netzwerk für Lehrkräfte, die Unterrichtsideen teilen, weiterentwickeln und sich gegenseitig inspirieren möchten.",
-    "intro": "Das schwedische National Steering Committee (NSC) besteht aus zwei Lehrkräften und einem pädagogischen Entwickler von Vetenskapens Hus. Wir verbinden Erfahrungen aus Primar- und Sekundarstufe, Hochschule und forschungsbezogenem Unterricht. Wir sind Ihre Anlaufstelle für das Netzwerk in Schweden und Europa.",
-    "dutiesTitle": "Unsere Aufgaben",
+    "aboutSubtitle": "Wir gehören zu einem europäischen Netzwerk von Lehrkräften, die Erfahrungen teilen und ihren Unterricht gemeinsam weiterentwickeln.",
+    "intro": "In Schweden organisieren zwei Lehrkräfte und ein pädagogischer Entwickler von Vetenskapens Hus Science on Stage. Gemeinsam bringen wir Erfahrungen aus Schule, Hochschule und forschungsbezogenem Unterricht mit. Wir bilden das schwedische National Steering Committee (NSC) und helfen Ihnen gerne, das Netzwerk kennenzulernen.",
+    "dutiesTitle": "Woran wir arbeiten",
     "duties": [
       "Begegnungen schaffen, bei denen Lehrkräfte praktische Unterrichtsideen und Erfahrungen austauschen.",
       "Nationale Festivals, Aktivitäten und die schwedische Auswahl für europäische Festivals koordinieren.",
@@ -2079,20 +2079,20 @@ const NSC = {
       }
     ],
     "contactTitle": "Kontaktieren Sie uns",
-    "contact": "Möchten Sie etwas aus Ihrem Unterricht teilen, mit einer anderen Lehrkraft zusammenarbeiten oder erfahren, wie Sie mitmachen können? Schreiben Sie dem schwedischen NSC. Ein fertiges Festivalprojekt ist dafür nicht nötig.",
+    "contact": "Möchten Sie etwas aus Ihrem Unterricht teilen, jemanden für eine Zusammenarbeit finden oder mehr über ein Festival erfahren? Schreiben Sie uns gerne, ob Sie schon eine ausgearbeitete Idee oder erst eine Frage haben.",
     "cards": [
       "Eine Unterrichtsidee teilen und gemeinsam mit anderen Lehrkräften weiterentwickeln.",
       "Experimente, Aktivitäten und Anleitungen finden, die andere Lehrkräfte entwickelt haben.",
       "Unterrichtsideen von Kolleginnen und Kollegen kennenlernen und für die eigene Lerngruppe anpassen."
     ],
-    "joinSubtitle": "Sie brauchen kein großes oder fertiges Projekt. Beginnen Sie mit Ihrem eigenen Unterricht und dem, was Sie teilen oder weiterentwickeln möchten.",
+    "joinSubtitle": "Möchten Sie etwas aus Ihrem Unterricht zeigen oder sind Sie neugierig auf die Ideen anderer Lehrkräfte? Ein fertiges Projekt brauchen Sie nicht, um Kontakt aufzunehmen.",
     "joinExtra": [
       "Von anderen Lehrkräften lernen",
       "Probieren Sie auf Festivals und im Netzwerk Experimente aus, nehmen Sie an Workshops teil und bringen Sie praktische Ideen zurück an Ihre Schule."
     ],
-    "festivalSubtitle": "Lehrkräfte treffen sich, um Unterrichtsideen zu zeigen, auszuprobieren und zu diskutieren. Das nationale Festival verbindet Sie auch mit Lehrkräften in ganz Europa.",
-    "projectsSubtitle": "Ideen aus dem Unterricht, geteilt von Lehrkräften. Nutzen Sie erprobte Anregungen und passen Sie sie an Ihre Lerngruppe an.",
-    "resourcesSubtitle": "Unterrichtsmaterialien, die Lehrkräfte im Netzwerk entwickelt und geteilt haben. Finden Sie Experimente, Unterrichtsideen und Filme zum Ausprobieren.",
+    "festivalSubtitle": "Auf unseren Festivals zeigen sich Lehrkräfte gegenseitig, wie sie arbeiten, probieren Experimente aus und sprechen über Unterricht. Das schwedische Festival eröffnet auch die Möglichkeit zur Teilnahme am europäischen Festival.",
+    "projectsSubtitle": "Hier finden Sie Beispiele aus der Arbeit von Lehrkräften mit ihren Schülerinnen und Schülern sowie Ideen für Ihren eigenen Unterricht.",
+    "resourcesSubtitle": "Experimente, Unterrichtsideen und Videos, die Lehrkräfte im Netzwerk für andere entwickelt haben. Vielleicht finden Sie etwas, das Sie in Ihrem Unterricht ausprobieren möchten.",
     "storiesTitle": "Wenn Lehrkräfte ihre Arbeit teilen",
     "stories": [
       [
@@ -2112,10 +2112,10 @@ const NSC = {
     ],
     "shared": "Mehr über Science on Stage Sweden",
     "bannerTitle": "Lehrkräfte entwickeln Unterricht gemeinsam",
-    "bannerText": "Ein Festival ist der Anfang eines Austauschs. Ideen leben im Unterricht, im kollegialen Gespräch und in weiteren Kooperationen fort.",
+    "bannerText": "Begegnungen auf Festivals können zu neuen Ideen und manchmal zu Kooperationen führen, die lange nach der Heimreise weitergehen.",
     "bannerLink": "Das schwedische Komitee kennenlernen",
-    "band": "Was möchten Sie mit anderen Lehrkräften teilen?",
-    "bandp": "Eine Idee, ein Experiment oder eine Frage. Nehmen Sie Kontakt auf."
+    "band": "Was gibt es Neues in Ihrem Unterricht?",
+    "bandp": "Möchten Sie eine Idee teilen oder mehr über das Netzwerk erfahren? Wir freuen uns, von Ihnen zu hören."
   }
 };
 const KRONOBERG_FORM = "https://esmaker.net/a/Survey?id=38145269c67e&AspxAutoDetectCookieSupport=1";
@@ -2124,10 +2124,10 @@ const REG = {
     "title": "Intresseanmälan till Kronoberg 2027",
     "cta": "Anmäl intresse (Kronoberg)",
     "back": "Till festivalen",
-    "lead": "Har du en undervisningsidé eller vill du hitta inspiration tillsammans med andra lärare inför festivalen i Växjö den 2 november 2027? Du behöver inte ha ett färdigt projekt.",
-    "scope": "Mot Nya Höjders regionala intresseanmälan. Detta är inte den slutliga nationella festivalanmälan eller uttagningen till den europeiska festivalen.",
+    "lead": "Vill du vara med och dela undervisningsidéer inför festivalen i Växjö den 2 november 2027? Du är välkommen att anmäla ditt intresse, även om du ännu inte har ett färdigt projekt.",
+    "scope": "Här anmäler du intresse via Mot Nya Höjders regionala formulär. Den nationella festivalanmälan och uttagningen till den europeiska festivalen är separata steg.",
     "data": "Formuläret visas från ESmaker och uppgifterna hanteras i arrangörens formulärtjänst. Science on Stage Swedens webbplats sparar inga formulärsvar.",
-    "help": "Om formuläret inte visas eller om du har problem med att skicka in det, använd originallänken.",
+    "help": "Om det inte fungerar att fylla i eller skicka formuläret här kan du i stället öppna det i en egen flik.",
     "open": "Öppna originalformuläret i en ny flik",
     "frame": "Intresseanmälan för Science on Stage Kronoberg 2027 (ESmaker)",
     "lang": "Formuläret är på svenska.",
@@ -2137,10 +2137,10 @@ const REG = {
     "title": "Register your interest in Kronoberg 2027",
     "cta": "Register interest (Kronoberg)",
     "back": "Back to the festival",
-    "lead": "Have a teaching idea, or want to find inspiration with other teachers before the festival in Växjö on 2 November 2027? You do not need a finished project.",
-    "scope": "This is Mot Nya Höjder’s regional expression of interest. It is not the final national festival registration or the selection for the European festival.",
+    "lead": "Would you like to share teaching ideas ahead of the festival in Växjö on 2 November 2027? You are welcome to register your interest, even if your project is not ready yet.",
+    "scope": "Use Mot Nya Höjder’s regional form to register your interest. National festival registration and selection for the European festival are separate steps.",
     "data": "The form is provided by ESmaker and submissions are handled in the organiser’s form service. The Science on Stage Sweden website does not store form responses.",
-    "help": "If the form does not appear or you have trouble submitting it, use the original link.",
+    "help": "If you have trouble filling in or submitting the form here, you can open it in a separate tab instead.",
     "open": "Open the original form in a new tab",
     "frame": "Expression of interest in Science on Stage Kronoberg 2027 (ESmaker)",
     "lang": "The form is in Swedish.",
@@ -2150,10 +2150,10 @@ const REG = {
     "title": "Interesse an Kronoberg 2027 anmelden",
     "cta": "Interesse anmelden (Kronoberg)",
     "back": "Zurück zum Festival",
-    "lead": "Haben Sie eine Unterrichtsidee oder suchen Sie gemeinsam mit anderen Lehrkräften Anregungen für das Festival in Växjö am 2. November 2027? Ein fertiges Projekt ist nicht erforderlich.",
-    "scope": "Dies ist die regionale Interessensbekundung von Mot Nya Höjder. Sie ist weder die endgültige nationale Festivalanmeldung noch die Auswahl für das europäische Festival.",
+    "lead": "Möchten Sie im Vorfeld des Festivals in Växjö am 2. November 2027 Unterrichtsideen austauschen? Sie können Ihr Interesse gerne schon anmelden, auch wenn Ihr Projekt noch nicht fertig ist.",
+    "scope": "Über das regionale Formular von Mot Nya Höjder können Sie Ihr Interesse anmelden. Die Anmeldung zum nationalen Festival und die Auswahl für das europäische Festival erfolgen separat.",
     "data": "Das Formular wird von ESmaker bereitgestellt. Die Angaben werden im Formulardienst des Veranstalters verarbeitet. Die Website von Science on Stage Sweden speichert keine Formularantworten.",
-    "help": "Falls das Formular nicht erscheint oder beim Absenden Probleme auftreten, verwenden Sie den Originallink.",
+    "help": "Falls das Ausfüllen oder Absenden hier nicht funktioniert, können Sie das Formular stattdessen in einem eigenen Tab öffnen.",
     "open": "Originalformular in einem neuen Tab öffnen",
     "frame": "Interessensbekundung für Science on Stage Kronoberg 2027 (ESmaker)",
     "lang": "Das Formular ist auf Schwedisch.",

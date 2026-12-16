@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.23
+# Science on Stage Sweden | v0.24
 
 **Av lärare, för lärare.**
 
@@ -46,6 +46,6 @@ För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `pyt
 
 ## Granskningsstatus
 
-Layouten från v0.22 är bevarad. Sex fotografier ur det av SoNS Europe särskilt tillhandahållna festivalarkivet har ersatt de tillfälliga grafiska illustrationerna på relevanta ytor. Alla krediteras © Klaipėda University och märks Klaipėda 2026. De tidigare svenska fotografierna återinförs inte före separat verifiering. Inga sponsorlogotyper eller enskilda europeiska sponsornamn publiceras; vi länkar direkt till den officiella partnerlistan. Artiklar från SoNS Europe förses med originalkällor och licensen CC BY-SA 4.0 för europeiskt undervisningsmaterial anges. Direktlänkar till andra länders webbsidor görs utan att längre sammanfattningar återpubliceras. Detaljerade NSC-profiler är fortfarande märkta som redaktionella utkast. Källor och AI-användning beskrivs under Om oss. Inga externa webbtypsnitt eller egna analys-/spårningsskript laddas.
+Layouten, dispositionen, bilderna och länkarna från v0.23 är bevarade. V0.24 är en redaktionell bearbetning med en varmare, mer kollegial och saklig ton på svenska, engelska och tyska. Sex fotografier ur det av SoNS Europe särskilt tillhandahållna festivalarkivet har ersatt de tillfälliga grafiska illustrationerna på relevanta ytor. Alla krediteras © Klaipėda University och märks Klaipėda 2026. De tidigare svenska fotografierna återinförs inte före separat verifiering. Inga sponsorlogotyper eller enskilda europeiska sponsornamn publiceras; vi länkar direkt till den officiella partnerlistan. Artiklar från SoNS Europe förses med originalkällor och licensen CC BY-SA 4.0 för europeiskt undervisningsmaterial anges. Direktlänkar till andra länders webbsidor görs utan att längre sammanfattningar återpubliceras. Detaljerade NSC-profiler är fortfarande märkta som redaktionella utkast. Källor och AI-användning beskrivs under Om oss. Inga externa webbtypsnitt eller egna analys-/spårningsskript laddas.
 
 Automatiska JavaScript- och markupkontroller har körts för samtliga språk och sidvyer; faktisk visuell kontroll i webbläsare och liveinbäddning på GitHub Pages återstår. Inga GitHub-, DNS- eller ESmaker-inställningar har ändrats av leveransen.
