@@ -1,0 +1,61 @@
+# Källor, bildrättigheter och redaktionell granskning
+
+Publik granskningsversion v0.23. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+
+## Tillstånd och villkor från Science on Stage Europe
+
+Riktlinjerna nedan bygger på besked från Science on Stage Europe, 16 december 2026:
+
+- Bilder från den europeiska webbplatsen får användas om upphovsrätten anges som Science on Stage Europe eller ett medlemsland. Andra upphovsrättsinnehavare behöver särskild kontroll. Den festivalbildsamling som uttryckligen tillhandahölls för den svenska webbplatsen är märkt `Copyright_Klaipėda University.zip`. Alla utvalda bilder krediteras © Klaipėda University. Fotografens individuella namn har inte angetts i arkivet.
+- Korta redaktionella sammanfattningar av innehåll på science-on-stage.eu är tillåtna med tydlig originalkälla och länk. Detta är inte ett generellt tillstånd att bearbeta artiklar på andra medlemsländers webbplatser. Till deras egna resurssidor länkar vi direkt. En presentation från den europeiska webbplatsen om irländska resurser länkas till sin EU-originalkälla.
+- Undervisningsmaterialet på science-on-stage.eu anges vara licensierat under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Vid återpublicering eller anpassning anges upphovsperson, källan, licensen och eventuella ändringar; en bearbetning delas under förenlig licens. I den här versionen länkar vi till materialet och återpublicerar inte materialfilerna. Bildrättigheter hanteras separat.
+- Europeiska sponsor- och partnerlogotyper ska inte kopieras på grund av individuella avtal. Hänvisa i stället till [SoNS Europes officiella partnerlista](https://www.science-on-stage.eu/supporters).
+- AI har använts som stöd i programmering, struktur, redaktionell bearbetning och översättning. Ansvariga redaktörer granskar sakuppgifter, kvalitet, språk och grafisk profil. Inga AI-genererade fotografier ingår. Om AI-skapade bilder används senare ska de anges tydligt med verktyg och enligt tillämpliga riktlinjer.
+
+## Originalkällor och vidare läsning
+
+Fullständiga originallänkar finns i `assets/js/content.js` och på webbplatsen. Ändringar av datum, villkor och fakta ska kontrolleras mot ursprungskällan. Huvudingångar:
+
+- [SoNS Europe: Sweden](https://www.science-on-stage.eu/science-stage-sweden)
+- [Växjö 2027](https://www.science-on-stage.eu/event/national-science-stage-festival-sweden)
+- [Inför nästa svenska festival](https://www.science-on-stage.eu/news/sweden-promotes-next-national-festival)
+- [Nynäshamn 2025](https://www.science-on-stage.eu/news/science-stage-sweden-hosts-national-festival-nynashamn)
+- [Mot Nya Höjder](https://motnyahojder.com/scienceonstagekronoberg/)
+- [SoNS Europe: undervisningsmaterial](https://www.science-on-stage.eu/teachingmaterials)
+- [SoNS Europe: presentation av irländska resurser](https://www.science-on-stage.eu/material/resources-science-stage-ireland)
+- [SoNS Ireland: direktlänk till resurser](https://scienceonstage.ie/resources/)
+- [SoNS Europe: lärarutbyte](https://www.science-on-stage.eu/teacher-exchange-and-joint-projects)
+- [Vetenskapens Hus](https://www.vetenskapenshus.se/science-on-stage/)
+- [ESERO Sverige](https://www.esero.se/run-together-with-astronauts/)
+
+NSC-profilerna bygger på publicerad yrkesrelaterad information, redaktionell bearbetning och verksamhetens underlag. Under varje profil finns specifika källänkar. Respektive person granskar sin presentation. Undervisningsteman utan färdiga projektbeskrivningar presenteras som förslag, medan dokumenterade lärarprojekt har egna länkar. Inga fotografier från Klaipėda påstås visa enskilda svenska projekt eller den kommande festivalen i Växjö utan verifiering.
+
+## Bilder och logotyper i v0.23
+
+Samtliga nedanstående festivalfotografier är hämtade från den av SoNS Europe särskilt tillhandahållna samlingen `Copyright_Klaipėda University.zip`. De webboptimerade kopiorna har endast skalats ned och konverterats till WebP. Synlig upphovsrättskredit vid varje användning: **© Klaipėda University**. Originalarkivet sparas separat och ska inte läggas i det publika repositoryt.
+
+| Fil | Originalfil | Motiv/placering |
+|---|---|---|
+| `klaipeda-2026-workshop.webp` | `GS904201.jpg` | Workshop på startsidan, uttryckligen märkt Klaipėda 2026. |
+| `klaipeda-2026-exhibition.webp` | `GS903206.jpg` | Lärarsamtal vid utställning, startsidan. |
+| `klaipeda-2026-experiment.webp` | `GS903910.jpg` | Praktiskt experiment, startsidan. |
+| `klaipeda-2026-technology.webp` | `GS903844.jpg` | Teknisk konstruktion på utställningsbord, startsidan. |
+| `klaipeda-2026-swedish-flags.webp` | `GS903602.jpg` | Svenska flaggor, Om oss. |
+| `klaipeda-2026-network.webp` | `GS903573.jpg` | Festivaldeltagare, europeisk festivalhistorik och festivalnyhet. |
+
+Identitetslogotyper är inte sponsorlogotyper:
+
+| Fil | Ursprung |
+|---|---|
+| `sons-sweden-logo.png` | Officiell svensk logotyp från verksamhetens tillhandahållna original. |
+| `vetenskapens-hus-monochrome.webp` | Svartvit identitetslogotyp tillhandahållen av verksamheten. |
+| `sons-europe-logo.png` | Europeisk identitetslogotyp från den tillhandahållna grafiska manualen. |
+
+De fyra tidigare svenska festivalfotografierna väntar fortfarande på separat rättighetsbekräftelse. Europeiska sponsorlogotyper ingår inte. Nya bilder utanför det uttryckligen tillhandahållna arkivet kontrolleras av redaktören; dokumentera upphovsperson och kanalrättigheter. Bekräfta även att personuppgiftshantering och kreditering vid offentlig publicering uppfyller verksamhetens krav. Bilder som föreställer enskilda personer har inte namnidentifierats.
+
+## Integritet och AI
+
+- Webbplatsen använder inga egna analys- eller spårningsskript. ESmaker laddas efter aktivt val, med originalformulärets reservlänk kvar. Registreringsuppgifter sparas inte i webbplatsens repository. Verifiera information om personuppgiftshantering med ansvarig verksamhet.
+- [KTH:s rekommendationer vid användning av AI](https://intra.kth.se/it/natverk/regler-policys/rekommendationer-vid-anvandning-av-ai-1.1446862)
+- [KTH:s bildrättigheter och avtal](https://intra.kth.se/administration/kommunikation/varumarke/bilder/bildrattigheter-och-avtal-1.474463)
+- Innehållet måste fortfarande slutgranskas av NSC och relevanta ansvariga före officiell lansering. Godkännande av publiceringsplattformen ersätter inte innehållsgranskningen.

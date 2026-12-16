@@ -1,0 +1,50 @@
+const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert');
+const root=path.resolve(__dirname,'..'),els=new Map();
+const get=id=>{if(!els.has(id))els.set(id,{innerHTML:'',textContent:'',setAttribute(){},listeners:{},addEventListener(type,fn){this.listeners[type]=fn},replaceChildren(node){this.child=node},classList:{remove(){},toggle(){return false}},showModal(){this.open=true},close(){this.open=false}});return els.get(id)};
+const ctx=vm.createContext({document:{getElementById:get,createElement:tag=>({tagName:tag.toUpperCase()}),documentElement:{},title:''},location:{hash:''},window:{addEventListener(){},scrollTo(){}},console});
+const content=fs.readFileSync(path.join(root,'assets/js/content.js'),'utf8'),site=fs.readFileSync(path.join(root,'assets/js/site.js'),'utf8');
+vm.runInContext(content,ctx);vm.runInContext(site,ctx);
+const routes=['home','news','join','festivals','projects','resources','partners','about','registration'];
+const assetRefs=new Set();
+function checkMarkup(markup,where){
+ assert(!markup.includes('undefined'),where+' undefined');
+ assert(!/<(?:img|script|iframe)\b[^>]*\bsrc="https?:/i.test(markup),where+' unexpected external media');
+ for(const match of markup.matchAll(/(?:src|href)="(assets\/[^"]+)"/g)){assert(fs.existsSync(path.join(root,match[1])),where+' missing '+match[1]);assetRefs.add(match[1]);}
+ for(const match of markup.matchAll(/href="#([^"]+)"/g))assert(routes.includes(match[1])||['main','committee'].includes(match[1]),where+' broken hash '+match[1]);
+}
+checkMarkup(fs.readFileSync(path.join(root,'index.html'),'utf8'),'index.html');
+for(const l of ['sv','en','de']){
+ for(const r of routes){
+  vm.runInContext(`lang='${l}';location.hash='#${r}';route()`,ctx);
+  const h=get('main').innerHTML;
+  assert(h.length>300);
+  checkMarkup(h,`${l}/${r}`);checkMarkup(get('nav').innerHTML,`${l}/nav`);
+  const photos=(h.match(/src="assets\/images\/klaipeda-2026-[^"]+"/g)||[]).length; const credits=(h.match(/© Klaipėda University/g)||[]).length; assert(credits>=photos,`Missing credit: ${l}/${r}`);
+  assert(!/Gesamtmetall|Amazon Future Engineer|Vernier Science Education|NI Space/.test(h),`${l}/${r} sponsor name`);
+  if(r==='home'||r==='partners') assert(h.includes('https://www.science-on-stage.eu/supporters'));
+  if(r==='resources')assert(h.includes('https://creativecommons.org/licenses/by-sa/4.0/'));
+  if(r==='home') assert.equal(photos,4);
+  if(r==='about') assert.equal(photos,1);
+  if(r==='registration'){
+   assert(h.includes('id="load-registration"'));
+   assert(!h.includes('<iframe'));
+   assert(h.includes('id=38145269c67e&amp;AspxAutoDetectCookieSupport=1'));
+   assert(h.includes('target="_blank"'));
+  }else assert(!h.includes('registration-frame'));
+  if(r==='home'||r==='festivals'||r==='join')assert(h.includes('href="#registration"'));
+  if(r==='news') assert.equal((h.match(/class="indexcard"/g)||[]).length,11);
+  if(r==='resources')assert.equal((h.match(/class="indexcard"/g)||[]).length,8);
+  if(r==='about'){assert.equal((h.match(/class="nsc-bio"/g)||[]).length,3); assert(h.includes('id="reviewheading"'));} if(r==='news') assert.equal((h.match(/class="source-link"/g)||[]).length,11); if(r==='home') assert.equal((h.match(/class="source-link"/g)||[]).length,4);
+  assert(get('nav').innerHTML.includes(`href="#${r==='registration'?'festivals':r}" aria-current="page"`));
+ }
+ for(const i of [0,1,2,3,4,5,6,7,8,9,10]){
+  vm.runInContext(`openDetail('news',${i})`,ctx);assert(get('detaildialog').open);checkMarkup(get('detailbody').innerHTML,`${l}/news-detail-${i}`);
+ }
+ for(const i of [1,2,3]){vm.runInContext(`openDetail('project',${i})`,ctx);checkMarkup(get('detailbody').innerHTML,`${l}/project-detail-${i}`)}
+ console.log('OK: '+l+', 9 views, 11 news dialogs, project details, navigation and assets');
+}
+vm.runInContext("lang='sv';location.hash='#registration';route()",ctx);
+get('main').listeners.click({target:{closest(selector){return selector==='#load-registration'?{}:null}}});
+const frame=get('registration-embed').child;assert.equal(frame.tagName,'IFRAME');assert.equal(frame.id,'registration-frame');assert(frame.src.startsWith('https://esmaker.net/a/Survey?id=38145269c67e'));assert.equal(frame.referrerPolicy,'no-referrer');
+console.log('Explicit ESmaker load action and origin URL verified (no real submission).');
+console.log('Asset references verified:',assetRefs.size);
