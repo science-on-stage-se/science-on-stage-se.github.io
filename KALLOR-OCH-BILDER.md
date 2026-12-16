@@ -1,6 +1,6 @@
 # Källor, bildrättigheter och redaktionell granskning
 
-Publik granskningsversion v0.34. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+Publik granskningsversion v0.35. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
 
 ## Tillstånd och villkor från Science on Stage Europe
 
@@ -88,3 +88,12 @@ Anders Blomqvist bekräftade 16 december 2026 att han är fotograf till `festiva
 ## Tillgänglighetsstöd
 
 Lokalt visningsstöd och uppläsning via webbläsarens Web Speech API med lokalt tillgängliga röster. Inga externa hjälpskript eller AI-genererade bilder. Funktionen är ett komplement till skärmläsare, inte en fullständig tillgänglighetscertifiering. Uppläsningens tillgänglighet beror på språk och installerade röster. Kontrollera med verklig hjälpmedelsanvändning före lansering.
+
+## Läroplansbaserad sökguide (v0.35)
+
+Kontrollerat 2026-12-16. Svenska sökteman är redaktionellt sammanfattade, inte ordagranna styrdokument eller en officiell klassificering av SonS-material. Sökord skickas till den publika sökfunktionen hos Science on Stage Europe först när besökaren väljer att öppna sökningen. Inga materialtexter eller PDF-filer har kopierats till detta index.
+
+- [Lgr22, gällande kursplaner](https://www.skolverket.se/undervisning/grundskolan/laroplan-lgr22-for-grundskolan-samt-for-forskoleklassen-och-fritidshemmet/curriculums/LGR22). Kursplaner för biologi (GRGRBIO01), fysik (GRGRFYS01), kemi (GRGRKEM01), matematik (GRGRMAT01) och teknik (GRGRTEK01). Åk 1–3 har gemensamt NO-innehåll, förskoleklass tematiska områden.
+- [Lpfö 18, reviderad 2025](https://www.skolverket.se/undervisning/forskolan/guide-till-andringar-i-forskolans-laroplan) – förskolans mål, främst analoga lärverktyg.
+- [Gymnasieskolans program och ämnen, Gy25/Gy11](https://www.skolverket.se/undervisning/gymnasieskolan/program-och-amnen-i-gymnasieskolan) – breda teman, inte specifik nivå- eller kursmappning.
+- [SonS Europe Teaching Materials](https://www.science-on-stage.eu/teachingmaterials) – externa sökparametrar inspekterade från den publika sökblanketten: `materialfilter_search_string`, `education_level`, `school_subject[]`, `language[]`. En sökning på electricity gav 23 resultat i den europeiska databasen vid kontrollen. EU:s filter beskriver inte svenskt centralt innehåll; träffarna kan behöva ålders- och språkgranskas. Sökord och koder finns i curriculum.js.

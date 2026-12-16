@@ -3,7 +3,7 @@ const root=path.resolve(__dirname,'..'),els=new Map();
 const get=id=>{if(!els.has(id))els.set(id,{innerHTML:'',textContent:'',setAttribute(){},listeners:{},addEventListener(type,fn){this.listeners[type]=fn},replaceChildren(node){this.child=node},classList:{remove(){},toggle(){return false}},showModal(){this.open=true},close(){this.open=false}});return els.get(id)};
 const ctx=vm.createContext({document:{getElementById:get,createElement:tag=>({tagName:tag.toUpperCase()}),documentElement:{},title:''},location:{hash:''},window:{addEventListener(){},scrollTo(){}},console});
 const content=fs.readFileSync(path.join(root,'assets/js/content.js'),'utf8'),site=fs.readFileSync(path.join(root,'assets/js/site.js'),'utf8');
-vm.runInContext(content,ctx);vm.runInContext(site,ctx);
+vm.runInContext(content,ctx);vm.runInContext(fs.readFileSync(path.join(root,'assets/js/curriculum.js'),'utf8'),ctx);vm.runInContext(site,ctx);
 const routes=['home','news','join','festivals','projects','resources','partners','about','registration'];
 const assetRefs=new Set();
 function checkMarkup(markup,where){
@@ -48,7 +48,7 @@ for(const l of ['sv','en','de']){
   }else assert(!h.includes('registration-frame'));
   if(r==='home'||r==='festivals'||r==='join')assert(h.includes('href="#registration"'));
   if(r==='news') {assert.equal((h.match(/class="indexcard news-card"/g)||[]).length,4); assert.equal(photos,3); assert(h.includes('person-emma person-card')); assert(!h.includes('person-dan person-card'));assert(!h.includes('data-detail='));}
-  if(r==='resources'){assert.equal((h.match(/class="indexcard"/g)||[]).length,6);assert.equal(photos,6);assert(h.includes('class="resource-search"'));assert(h.includes('videos-material-monday'));}
+  if(r==='resources'){assert.equal((h.match(/class="indexcard"/g)||[]).length,6);assert.equal(photos,6);assert(h.includes('class="resource-search curriculum-search"'));assert(h.includes('videos-material-monday'));}
   if(r==='about'){assert.equal((h.match(/class="nsc-bio"/g)||[]).length,3);assert(h.includes('id="reviewheading"'));assert(h.includes('class="about-duties"'));assert(h.includes('class="paper-evidence"'));} if(r==='news') assert.equal((h.match(/class="source-link"/g)||[]).length,4); if(r==='home') assert.equal((h.match(/class="source-link"/g)||[]).length,3);
   assert(!/ESERO|astronaut|vetenskapenshus\.se\/science-on-stage\/|Dialog och oberoende|An initial contact does not constitute/i.test(h),r+' excluded content');
   if(r==='about')assert(h.includes('ws26275_SonSEU_PositionPaper%20FIN3.pdf'),r+' missing direct paper link');else assert(!h.includes('ws26275_SonSEU_PositionPaper%20FIN3.pdf'));

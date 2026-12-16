@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.34
+# Science on Stage Sweden | v0.35
 
 **Av lärare, för lärare.**
 
@@ -24,6 +24,7 @@ index.html               Sidans grundstruktur, metadata och lokala skript
 assets/
   css/site.css            Grafisk profil, responsiv layout och komponenter
   js/content.js           Nyheter, översättningar, NSC, källänkar och formulärlänk
+  js/curriculum.js        Läroplansbaserad sökguide till SonS Europes aktuella databas
   js/site.js              Sidrendering, meny, språkväxling och detaljvyer
   js/access.js            Lokalt tillgänglighetsstöd och uppläsning
   images/                 Webboptimerade officiellt tillhandahållna festivalfoton och identitetslogotyper
@@ -47,6 +48,8 @@ För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `pyt
 - Lägg till minst en ytterligare individuellt inloggad organisationsägare och tilldela övriga NSC-medlemmar lämpliga behörigheter. Stäm av gemensam kontaktmejl och eventuella verksamhetsspecifika avtal.
 
 ## Granskningsstatus
+
+V0.35: Läroplansbaserad sökning på Material. 73 grupperade arbetsområden, sex stadier, ämnes- och språkfilter, engelska sökord samt bredare sökning. Lgr22 (gällande version), Lpfö 18 rev. 2025 och gymnasiets Gy25/Gy11 som tematiska ingångar. Sökningen länkar till den aktuella europeiska databasen i en ny flik, utan API-nyckel, lokal kopia eller spårning från den svenska sidan. Gymnasiet har tematiska ämnesområden, inte fullständig nivå-/kursplansmappning. EU:s primary/secondary-kategorier motsvarar inte svenska stadier exakt; förskolan saknar direkt EU-stadiefilter och därför används inget. Sökbegreppen är redaktionella förslag att granska, inte Skolverkets officiella rekommendationer. Underhåll ämneskoder, sökparametrar och teman i assets/js/curriculum.js samt kör node tests/curriculum.cjs vid ändringar.
 
 V0.34: Redaktionell konsolidering. Startsidan leder från nästa nationella festival till ett litet aktuellt urval, projekt och material. Festivalhistoriken och filmen samlas på Festivaler, resebidrag där också, undervisningsmaterial och Material Monday på Material, position paper och kommitténs uppdrag på Om oss. Partnerskap prioriterar svenska sponsorer. Källor, språkversioner, tillgänglighetsstöd, fotokrediter och regional anmälan bevaras. Gemensam sidfot ersätter repetitiva kontaktband.
 
