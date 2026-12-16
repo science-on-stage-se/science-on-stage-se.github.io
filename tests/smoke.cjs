@@ -24,7 +24,7 @@ function checkMarkup(markup,where){
 
  assert(!/<(?:img|script|iframe)\b[^>]*\bsrc="https?:/i.test(markup),where+' unexpected external media');
  for(const match of markup.matchAll(/(?:src|href)="(assets\/[^"]+)"/g)){assert(fs.existsSync(path.join(root,match[1])),where+' missing '+match[1]);assetRefs.add(match[1]);}
- for(const match of markup.matchAll(/href="#([^"]+)"/g))assert(routes.includes(match[1])||['main','committee'].includes(match[1]),where+' broken hash '+match[1]);
+ for(const match of markup.matchAll(/href="#([^"]+)"/g))assert(routes.includes(match[1])||['main','committee','review'].includes(match[1]),where+' broken hash '+match[1]);
 }
 checkMarkup(fs.readFileSync(path.join(root,'index.html'),'utf8'),'index.html');
 for(const l of ['sv','en','de']){
@@ -35,10 +35,11 @@ for(const l of ['sv','en','de']){
   checkMarkup(h,`${l}/${r}`);checkMarkup(get('nav').innerHTML,`${l}/nav`);
   const photos=(h.match(/src="assets\/images\/klaipeda-2026-[^"]+"/g)||[]).length; const credits=(h.match(/© Klaipėda University/g)||[]).length; assert(credits>=photos,`Missing credit: ${l}/${r}`);
   assert(!/Gesamtmetall|Amazon Future Engineer|Vernier Science Education|NI Space/.test(h),`${l}/${r} sponsor name`);
-  if(r==='home'||r==='partners') assert(h.includes('https://www.science-on-stage.eu/supporters'));
+  if(r==='partners') assert(h.includes('https://www.science-on-stage.eu/supporters'));else assert(!h.includes('https://www.science-on-stage.eu/supporters'));
   if(r==='resources')assert(h.includes('https://creativecommons.org/licenses/by-sa/4.0/'));
-  if(r==='home'){assert.equal(photos,4);assert(h.includes('assets/images/festival-protein-model.webp'));assert(h.includes('© Anders Blomqvist'));}
-  if(r==='about') {assert.equal(photos,0); assert(h.includes('class="about-policy"'));assert.equal((h.match(/id="about-policy-title"/g)||[]).length,1);const section=h.match(/<section class="about-policy"[\s\S]*?<\/section>/)[0];assert.equal((section.match(/<li>/g)||[]).length,7);assert(!section.includes('<img'));assert(!h.includes('class="policyblock"'));for(const id of ['anders','emma','dan']) assert(h.includes('person-'+id+' person-profile'));}
+  if(r==='home'){assert.equal(photos,4);assert(h.includes('class="wrap section home-news'));assert(h.includes('class="pale home-paths"'));assert(!h.includes('class="policy-spotlight"'));assert(h.includes('assets/images/festival-protein-model.webp'));assert(h.includes('© Anders Blomqvist'));}
+  if(r==='partners'){assert(!h.includes('class="policy-spotlight"'));assert(!h.includes('ws26275_SonSEU_PositionPaper%20FIN3.pdf'));const actions=h.match(/<div class="actions partner-contact-actions">([\s\S]*?)<\/div>/)[1];assert(actions.includes('href="mailto:sons@vetenskapenshus.se"'));assert(actions.includes('href="https://www.science-on-stage.eu/supporters"'));assert.equal((h.match(/href="https:\/\/www.science-on-stage.eu\/supporters"/g)||[]).length,1);assert(h.indexOf('class="sweden-contact')<h.indexOf('class="partner-europe"') || h.indexOf('sweden-contact"')<h.indexOf('class="partner-europe"'));}
+  if(r==='about') {assert(!h.includes('class="innerhead"'));assert(h.includes('class="aboutintro"><div class="textblock"><h1>'));assert.equal(photos,0); assert(h.includes('class="about-policy"'));assert.equal((h.match(/id="about-policy-title"/g)||[]).length,1);const section=h.match(/<section class="about-policy"[\s\S]*?<\/section>/)[0];assert.equal((section.match(/<li>/g)||[]).length,7);assert(!section.includes('<img'));assert(!h.includes('class="policyblock"'));for(const id of ['anders','emma','dan']) assert(h.includes('person-'+id+' person-profile'));}
   if(r==='registration'){
    assert(h.includes('id="load-registration"'));
    assert(!h.includes('<iframe'));
@@ -46,13 +47,13 @@ for(const l of ['sv','en','de']){
    assert(h.includes('target="_blank"'));
   }else assert(!h.includes('registration-frame'));
   if(r==='home'||r==='festivals'||r==='join')assert(h.includes('href="#registration"'));
-  if(r==='news') {assert.equal((h.match(/class="indexcard"/g)||[]).length,11); assert.equal(photos,9); assert(h.includes('person-emma person-card')); assert(h.includes('person-dan person-card'));}
-  if(r==='resources'){assert.equal((h.match(/class="indexcard"/g)||[]).length,8); assert.equal(photos,8);}
-  if(r==='about'){assert.equal((h.match(/class="nsc-bio"/g)||[]).length,3); assert(h.includes('id="reviewheading"'));} if(r==='news') assert.equal((h.match(/class="source-link"/g)||[]).length,11); if(r==='home') assert.equal((h.match(/class="source-link"/g)||[]).length,4);
+  if(r==='news') {assert.equal((h.match(/class="indexcard news-card"/g)||[]).length,4); assert.equal(photos,3); assert(h.includes('person-emma person-card')); assert(!h.includes('person-dan person-card'));assert(!h.includes('data-detail='));}
+  if(r==='resources'){assert.equal((h.match(/class="indexcard"/g)||[]).length,6);assert.equal(photos,6);assert(h.includes('class="resource-search"'));assert(h.includes('videos-material-monday'));}
+  if(r==='about'){assert.equal((h.match(/class="nsc-bio"/g)||[]).length,3);assert(h.includes('id="reviewheading"'));assert(h.includes('class="about-duties"'));assert(h.includes('class="paper-evidence"'));} if(r==='news') assert.equal((h.match(/class="source-link"/g)||[]).length,4); if(r==='home') assert.equal((h.match(/class="source-link"/g)||[]).length,3);
   assert(!/ESERO|astronaut|vetenskapenshus\.se\/science-on-stage\/|Dialog och oberoende|An initial contact does not constitute/i.test(h),r+' excluded content');
-  if(['home','partners','about'].includes(r))assert(h.includes('ws26275_SonSEU_PositionPaper%20FIN3.pdf'),r+' missing direct paper link');
-  if(['home','partners'].includes(r))assert(h.includes('class="policy-spotlight"'),r+' missing visible position paper');
-  if(r==='festivals'||r==='join'){assert(h.indexOf('class="nationaldetail"')<h.indexOf('class="festival-participation"'));assert(h.indexOf('class="festival-participation"')<h.indexOf('class="indexgrid festivalgrid"'));assert(h.includes('teacher-exchange-and-joint-projects'));assert(h.includes({sv:'Festivaler och aktiviteter',en:'Festivals and activities',de:'Festivals und Aktivitäten'}[l]+'</h2>'));assert.equal(photos,3); assert.equal((h.match(/class="card-photo"/g)||[]).length,3);assert(!h.includes('data-detail='));for(const id of ['4471595833108315','4473140936287138','4473390599595505','4474265302841368','4475496839384881'])assert(h.includes(id));}
+  if(r==='about')assert(h.includes('ws26275_SonSEU_PositionPaper%20FIN3.pdf'),r+' missing direct paper link');else assert(!h.includes('ws26275_SonSEU_PositionPaper%20FIN3.pdf'));
+  assert(!h.includes('class="band"'),r+' repetitive generic contact band');
+  if(r==='festivals'||r==='join'){assert(h.indexOf('class="nationaldetail"')<h.indexOf('class="festival-participation"'));assert(h.indexOf('class="festival-participation"')<h.indexOf('class="festival-archive"'));assert(h.includes('teacher-exchange-and-joint-projects'));assert(h.includes({sv:'Festivaler och aktiviteter',en:'Festivals and activities',de:'Festivals und Aktivitäten'}[l]+'</h2>'));assert.equal(photos,1);assert(h.includes('person-dan person-detail'));assert(h.includes('FEOA9gx0gnU'));assert(h.includes('1Ep1ehhGF6'));assert(!h.includes('data-detail='));for(const id of ['4471595833108315','4473140936287138','4473390599595505','4474265302841368','4475496839384881'])assert(h.includes(id));}
   if(r==='projects'){assert.equal((h.match(/class="indexcard documented-project"/g)||[]).length,10); for(const id of ['4361593537441879','4361602567440976','4361599680774598','4361605420774024','4361692894098610','4363602600574306','4365807287020504','4372057083062191','4372928159641750']) assert(h.includes(id),l+' missing project source '+id);assert(h.includes('Sustainable Snack'));assert(h.includes('4372928159641750'));assert(!h.includes('data-detail='));assert(!h.includes('projectarchive'));assert(!h.includes('Crime Scene Investigation'));}
   assert.equal((get('nav').innerHTML.match(/<a /g)||[]).length,7);assert(!get('nav').innerHTML.includes('href="#join"'));assert(get('nav').innerHTML.includes(`href="#${['registration','join'].includes(r)?'festivals':r}" aria-current="page"`));
  }
@@ -63,6 +64,7 @@ for(const l of ['sv','en','de']){
  
  console.log('OK: '+l+', 8 views and legacy #join alias, news dialogs, documented project links, navigation and assets');
 }
+vm.runInContext("lang='sv';location.hash='#review';route()",ctx);assert(get('main').innerHTML.includes('id="reviewheading"'));
 vm.runInContext("lang='sv';location.hash='#registration';route()",ctx);
 get('main').listeners.click({target:{closest(selector){return selector==='#load-registration'?{}:null}}});
 const frame=get('registration-embed').child;assert.equal(frame.tagName,'IFRAME');assert.equal(frame.id,'registration-frame');assert(frame.src.startsWith('https://esmaker.net/a/Survey?id=38145269c67e'));assert.equal(frame.referrerPolicy,'no-referrer');

@@ -1,6 +1,6 @@
 # Källor, bildrättigheter och redaktionell granskning
 
-Publik granskningsversion v0.32. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+Publik granskningsversion v0.34. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
 
 ## Tillstånd och villkor från Science on Stage Europe
 

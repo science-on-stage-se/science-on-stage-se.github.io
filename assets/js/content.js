@@ -180,11 +180,11 @@ const D = {
     "brand": "Det europeiska nätverket för STEM-lärare",
     "foot": "Science on Stage Sweden drivs i Vetenskapens Hus regi (KTH och Stockholms universitet).",
     "links": "Nätverket",
-    "note": "Granskningsversion v0.26 · Science on Stage Sweden · Redaktionellt utkast.",
+    "note": "Granskningsversion v0.34 · Science on Stage Sweden · Redaktionellt utkast.",
     "pages": {
       "news": [
         "Aktuellt",
-        "Här hittar du vad som händer i Sverige och ett urval av nyheter och undervisningsmaterial från våra europeiska kollegor."
+        "Det som är på gång i Sverige och ett urval nyheter från våra europeiska kollegor."
       ],
       "join": [
         "Delta",
@@ -192,7 +192,7 @@ const D = {
       ],
       "festivals": [
         "Festivaler och deltagande",
-        "På våra festivaler träffas lärare för att visa varandra hur de arbetar, prova experiment och prata om undervisning. Den svenska festivalen är också en möjlighet att gå vidare till den europeiska festivalen."
+        "Möt kollegor, dela det du gör i klassrummet och upptäck nya sätt att undervisa."
       ],
       "projects": [
         "Lärarprojekt",
@@ -204,11 +204,11 @@ const D = {
       ],
       "about": [
         "Om oss",
-        "Vi är en del av ett europeiskt lärarnätverk där vi delar erfarenheter och utvecklar undervisning tillsammans."
+        ""
       ],
       "partners": [
         "Sponsring och samarbeten",
-        "Vill ni bidra till att fler lärare får mötas, utbyta idéer och utveckla sin undervisning? Vi välkomnar företag, stiftelser och organisationer som vill stödja Science on Stage i Sverige och Europa."
+        "Vill ni bidra till att fler svenska lärare får mötas, utbyta idéer och utveckla sin undervisning? Vi välkomnar företag, stiftelser och organisationer som vill stödja Science on Stage Sweden."
       ]
     },
     "jointext": [
@@ -312,9 +312,9 @@ const D = {
       ]
     ],
     "abouttext": [
-      "Science on Stage Sweden är ett nätverk där lärare utvecklar sin undervisning tillsammans. Det kan börja med ett enkelt experiment, en modell, ett nytt sätt att förklara ett svårt begrepp eller ett större ämnesövergripande projekt. Det viktiga är att erfarenheten kan delas med kollegor och komma fler elever till nytta.",
-      "Science on Stage har funnits i Sverige sedan 2005 och drivs i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Den svenska verksamheten är en del av Science on Stage Europe och förbinder svenska lärare med kollegor i över 30 länder.",
-      "Vi utgår från lärarnas erfarenheter. Vi vill ge lärare bättre möjligheter till kollegial fortbildning, praktiska undervisningsmaterial och ämnesövergripande projekt som knyter an till elevernas vardag. Det är också centrala tankar i Science on Stage Europes positionspapper från 2026."
+      "Vi är ett lärarnätverk där erfarenheter från klassrummet blir till gemensam kunskap. Det kan börja med ett experiment, en modell eller en ny idé om undervisning. Vi delar det som fungerar och utvecklar det tillsammans.",
+      "Science on Stage har funnits i Sverige sedan 2005. Vi arbetar i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Genom Science on Stage Europe möter svenska lärare kollegor i över 30 länder.",
+      "Lärarnas erfarenheter är utgångspunkten. Vår uppgift är att ge dem bättre möjligheter att mötas, utveckla undervisningen och dela den med fler."
     ],
     "back": "Till startsidan",
     "menu": "Meny",
@@ -482,11 +482,11 @@ const D = {
     "brand": "The European network for science teachers",
     "foot": "Science on Stage Sweden is organised within Vetenskapens Hus (KTH and Stockholm University).",
     "links": "The network",
-    "note": "Review version v0.26 · Science on Stage Sweden · Editorial draft.",
+    "note": "Review version v0.34 · Science on Stage Sweden · Editorial draft.",
     "pages": {
       "news": [
         "News",
-        "Find out what is happening in Sweden, along with selected news and teaching resources from our European colleagues."
+        "What is happening in Sweden, along with selected news from our European colleagues."
       ],
       "join": [
         "Get involved",
@@ -494,7 +494,7 @@ const D = {
       ],
       "festivals": [
         "Festivals and participation",
-        "At our festivals teachers meet to show one another how they work, try experiments and talk about teaching. The Swedish festival also offers a route to the European festival."
+        "Meet colleagues, share what you do in your classroom and discover new ways to teach."
       ],
       "projects": [
         "Teacher projects",
@@ -506,11 +506,11 @@ const D = {
       ],
       "about": [
         "About us",
-        "We are part of a European network of teachers who share experiences and develop their teaching together."
+        ""
       ],
       "partners": [
         "Sponsorship and partnerships",
-        "Would you like to help more teachers meet, exchange ideas and develop their teaching? We welcome companies, foundations and organisations interested in supporting Science on Stage in Sweden and Europe."
+        "Would you like to help more Swedish teachers meet, exchange ideas and develop their teaching? We welcome companies, foundations and organisations interested in supporting Science on Stage Sweden."
       ]
     },
     "jointext": [
@@ -614,9 +614,9 @@ const D = {
       ]
     ],
     "abouttext": [
-      "Science on Stage Sweden is a network where teachers develop their practice together. It may start with a simple experiment, a model, a new way to explain a difficult concept or a larger interdisciplinary project. What matters is that colleagues can share the experience and more pupils can benefit.",
-      "Science on Stage has been active in Sweden since 2005 and is organised within Vetenskapens Hus, a partnership between KTH Royal Institute of Technology and Stockholm University. The Swedish initiative is part of Science on Stage Europe and connects Swedish teachers with colleagues in more than 30 countries.",
-      "We start with teachers’ classroom experience. We want teachers to have more opportunities for peer learning, practical classroom resources and cross-disciplinary projects connected to pupils’ everyday lives. These are also central ideas in Science on Stage Europe’s 2026 position paper."
+      "We are a network of teachers who turn classroom experience into shared knowledge. It may begin with an experiment, a model or a new teaching idea. We share what works and develop it together.",
+      "Science on Stage has been active in Sweden since 2005. We work within Vetenskapens Hus, a partnership between KTH Royal Institute of Technology and Stockholm University. Through Science on Stage Europe, Swedish teachers meet colleagues in more than 30 countries.",
+      "Teachers’ experience is our starting point. Our role is to help them meet, develop their practice and share it with more colleagues."
     ],
     "back": "Back to home",
     "menu": "Menu",
@@ -779,11 +779,11 @@ const D = {
     "brand": "Das europäische Netzwerk für MINT-Lehrkräfte",
     "foot": "Science on Stage Sweden wird im Rahmen von Vetenskapens Hus (KTH und Universität Stockholm) organisiert.",
     "links": "Das Netzwerk",
-    "note": "Prüffassung v0.26 · Science on Stage Sweden · Redaktioneller Entwurf.",
+    "note": "Prüffassung v0.34 · Science on Stage Sweden · Redaktioneller Entwurf.",
     "pages": {
       "news": [
         "Aktuelles",
-        "Hier finden Sie Aktuelles aus Schweden sowie ausgewählte Nachrichten und Unterrichtsmaterialien unserer europäischen Kolleginnen und Kollegen."
+        "Aktuelles aus Schweden und ausgewählte Nachrichten unserer europäischen Kolleginnen und Kollegen."
       ],
       "join": [
         "Mitmachen",
@@ -791,7 +791,7 @@ const D = {
       ],
       "festivals": [
         "Festivals und Teilnahme",
-        "Auf unseren Festivals zeigen sich Lehrkräfte gegenseitig, wie sie arbeiten, probieren Experimente aus und sprechen über Unterricht. Das schwedische Festival eröffnet auch die Möglichkeit zur Teilnahme am europäischen Festival."
+        "Begegnen Sie anderen Lehrkräften, teilen Sie Ihre Unterrichtsideen und entdecken Sie neue Möglichkeiten für Ihren Unterricht."
       ],
       "projects": [
         "Lehrkräfteprojekte",
@@ -803,11 +803,11 @@ const D = {
       ],
       "about": [
         "Über uns",
-        "Wir gehören zu einem europäischen Netzwerk von Lehrkräften, die Erfahrungen teilen und ihren Unterricht gemeinsam weiterentwickeln."
+        ""
       ],
       "partners": [
         "Förderung und Zusammenarbeit",
-        "Möchten Sie dazu beitragen, dass mehr Lehrkräfte zusammenkommen, Ideen austauschen und ihren Unterricht weiterentwickeln können? Wir freuen uns über Unternehmen, Stiftungen und Organisationen, die Science on Stage in Schweden und Europa unterstützen möchten."
+        "Möchten Sie dazu beitragen, dass mehr Lehrkräfte in Schweden zusammenkommen, Ideen austauschen und ihren Unterricht weiterentwickeln können? Wir freuen uns über Unternehmen, Stiftungen und Organisationen, die Science on Stage Sweden unterstützen möchten."
       ]
     },
     "jointext": [
@@ -911,9 +911,9 @@ const D = {
       ]
     ],
     "abouttext": [
-      "Science on Stage Sweden ist ein Netzwerk, in dem Lehrkräfte ihren Unterricht gemeinsam weiterentwickeln. Ausgangspunkt kann ein einfaches Experiment, ein Modell, eine neue Erklärung für ein schwieriges Konzept oder ein größeres fächerübergreifendes Projekt sein. Entscheidend ist, dass Kolleginnen und Kollegen von der Erfahrung lernen und mehr Schülerinnen und Schüler davon profitieren können.",
-      "Science on Stage ist seit 2005 in Schweden aktiv und bei Vetenskapens Hus angesiedelt, einer Kooperation der KTH und der Universität Stockholm. Die schwedische Initiative ist Teil von Science on Stage Europe und vernetzt Lehrkräfte aus Schweden mit Kolleginnen und Kollegen in über 30 Ländern.",
-      "Wir gehen von den Erfahrungen der Lehrkräfte aus. Wir möchten mehr Möglichkeiten für kollegiale Fortbildung, praxisnahe Materialien und fächerübergreifende Projekte mit Bezug zur Lebenswelt der Lernenden schaffen. Diese Gedanken stehen auch im Positionspapier von Science on Stage Europe aus dem Jahr 2026."
+      "Wir sind ein Netzwerk, in dem Lehrkräfte Erfahrungen aus dem Unterricht zu gemeinsamem Wissen machen. Am Anfang kann ein Experiment, ein Modell oder eine neue Unterrichtsidee stehen. Wir teilen, was sich bewährt, und entwickeln es gemeinsam weiter.",
+      "Science on Stage ist seit 2005 in Schweden aktiv. Wir arbeiten bei Vetenskapens Hus, einer Kooperation der KTH und der Universität Stockholm. Über Science on Stage Europe begegnen schwedische Lehrkräfte Kolleginnen und Kollegen aus über 30 Ländern.",
+      "Die Erfahrungen der Lehrkräfte sind unser Ausgangspunkt. Wir möchten ihnen mehr Möglichkeiten geben, sich auszutauschen, ihren Unterricht weiterzuentwickeln und Ideen zu teilen."
     ],
     "back": "Zur Startseite",
     "menu": "Menü",
@@ -926,9 +926,9 @@ const PC = {
   "sv": {
     "nav": "Partnerskap",
     "title": "Sponsring och samarbeten",
-    "intro": "Vill ni bidra till att fler lärare får mötas, utbyta idéer och utveckla sin undervisning? Vi välkomnar företag, stiftelser och organisationer som vill stödja Science on Stage i Sverige och Europa.",
-    "why": "Vad stödet kan bidra till",
-    "whytext": "Ert stöd kan ge fler lärare möjlighet att delta i festivaler, workshoppar och internationella utbyten. Det kan också bidra till att lärare utvecklar öppna, praktiska undervisningsmaterial som kan användas av kollegor och elever. Genom att ge lärarna tid och utrymme för samarbete kan idéer från ett klassrum få betydelse för många fler.",
+    "intro": "Vill ni bidra till att fler svenska lärare får mötas, utbyta idéer och utveckla sin undervisning? Vi välkomnar företag, stiftelser och organisationer som vill stödja Science on Stage Sweden.",
+    "why": "Vad ert stöd kan betyda i Sverige",
+    "whytext": "Ert stöd kan ge fler svenska lärare möjlighet att delta i festivalen i Växjö, workshoppar och internationella utbyten. Det kan också bidra till att lärare utvecklar öppna, praktiska undervisningsmaterial som kan användas av kollegor och elever. Genom att ge lärarna tid och utrymme för samarbete kan idéer från ett klassrum få betydelse för många fler.",
     "impact": "Lärare i hela Europa",
     "metrics": [
       "Lärare som nätverket når",
@@ -939,7 +939,7 @@ const PC = {
     "source": "Källa: SoNS Europe och deltagarutvärderingen från festivalen 2024.",
     "contacts": "Låt oss prata om möjligheterna",
     "sw": "Sverige",
-    "swt": "Vill ni veta mer om verksamheten i Sverige eller festivalen i Växjö 2027? Hör av er till den svenska kommittén via Vetenskapens Hus.",
+    "swt": "Vi berättar gärna mer om verksamheten i Sverige, festivalen i Växjö 2027 och hur ert stöd kan göra det möjligt för fler lärare att delta. Hör av er till den svenska kommittén via Vetenskapens Hus.",
     "eu": "Europa",
     "eut": "För stöd till europeiska projekt och det internationella nätverket finns mer information hos Science on Stage Europe.",
     "email": "Skicka e-post",
@@ -958,9 +958,9 @@ const PC = {
   "en": {
     "nav": "Partnerships",
     "title": "Sponsorship and partnerships",
-    "intro": "Would you like to help more teachers meet, exchange ideas and develop their teaching? We welcome companies, foundations and organisations interested in supporting Science on Stage in Sweden and Europe.",
-    "why": "What support can help make possible",
-    "whytext": "Your support can help more teachers take part in festivals, workshops and international exchanges. It can also help teachers develop open, practical resources that colleagues and pupils can use. Giving teachers time and space to collaborate helps ideas from one classroom reach many more.",
+    "intro": "Would you like to help more Swedish teachers meet, exchange ideas and develop their teaching? We welcome companies, foundations and organisations interested in supporting Science on Stage Sweden.",
+    "why": "What your support can mean in Sweden",
+    "whytext": "Your support can help more Swedish teachers take part in the festival in Växjö, workshops and international exchanges. It can also help teachers develop open, practical resources that colleagues and pupils can use. Giving teachers time and space to collaborate helps ideas from one classroom reach many more.",
     "impact": "Teachers across Europe",
     "metrics": [
       "Teachers reached by the network",
@@ -971,7 +971,7 @@ const PC = {
     "source": "Source: SoNS Europe and the 2024 festival participant survey.",
     "contacts": "Let’s talk about the possibilities",
     "sw": "Sweden",
-    "swt": "Would you like to know more about our activities in Sweden or the 2027 festival in Växjö? Get in touch with the Swedish committee through Vetenskapens Hus.",
+    "swt": "We would be happy to tell you more about our activities in Sweden, the 2027 festival in Växjö and how your support can help more teachers take part. Get in touch with the Swedish committee through Vetenskapens Hus.",
     "eu": "Europe",
     "eut": "For information about supporting European projects and the international network, visit Science on Stage Europe.",
     "email": "Send an email",
@@ -990,9 +990,9 @@ const PC = {
   "de": {
     "nav": "Partnerschaften",
     "title": "Förderung und Zusammenarbeit",
-    "intro": "Möchten Sie dazu beitragen, dass mehr Lehrkräfte zusammenkommen, Ideen austauschen und ihren Unterricht weiterentwickeln können? Wir freuen uns über Unternehmen, Stiftungen und Organisationen, die Science on Stage in Schweden und Europa unterstützen möchten.",
-    "why": "Was Unterstützung ermöglichen kann",
-    "whytext": "Ihre Unterstützung kann mehr Lehrkräften die Teilnahme an Festivals, Workshops und internationalen Austauschprojekten ermöglichen. Sie kann auch helfen, offene, praxisnahe Materialien für Kolleginnen, Kollegen und Lernende zu entwickeln. Zeit und Raum für Zusammenarbeit lassen Ideen aus einem Klassenzimmer viele weitere erreichen.",
+    "intro": "Möchten Sie dazu beitragen, dass mehr Lehrkräfte in Schweden zusammenkommen, Ideen austauschen und ihren Unterricht weiterentwickeln können? Wir freuen uns über Unternehmen, Stiftungen und Organisationen, die Science on Stage Sweden unterstützen möchten.",
+    "why": "Was Ihre Unterstützung in Schweden ermöglichen kann",
+    "whytext": "Ihre Unterstützung kann mehr Lehrkräften in Schweden die Teilnahme am Festival in Växjö, an Workshops und internationalen Austauschprojekten ermöglichen. Sie kann auch helfen, offene, praxisnahe Materialien für Kolleginnen, Kollegen und Lernende zu entwickeln. Zeit und Raum für Zusammenarbeit lassen Ideen aus einem Klassenzimmer viele weitere erreichen.",
     "impact": "Lehrkräfte in ganz Europa",
     "metrics": [
       "Erreichte Lehrkräfte",
@@ -1003,7 +1003,7 @@ const PC = {
     "source": "Quelle: SoNS Europe und die Teilnehmerbefragung zum Festival 2024.",
     "contacts": "Sprechen wir über die Möglichkeiten",
     "sw": "Schweden",
-    "swt": "Möchten Sie mehr über unsere Aktivitäten in Schweden oder das Festival in Växjö 2027 erfahren? Wenden Sie sich gerne über Vetenskapens Hus an das schwedische Komitee.",
+    "swt": "Gerne erzählen wir Ihnen mehr über unsere Aktivitäten in Schweden, das Festival in Växjö 2027 und wie Ihre Unterstützung mehr Lehrkräften die Teilnahme ermöglichen kann. Wenden Sie sich über Vetenskapens Hus an das schwedische Komitee.",
     "eu": "Europa",
     "eut": "Weitere Informationen zur Unterstützung europäischer Projekte und des internationalen Netzwerks finden Sie bei Science on Stage Europe.",
     "email": "E-Mail schreiben",
@@ -1269,7 +1269,7 @@ const ED = {
     "archive": "Festivalarkiv och bakgrund",
     "resourceTitle": "Utvalt för klassrummet",
     "resourceOther": "Hitta fler resurser",
-    "newsIntro": "Här hittar du vad som händer i Sverige och ett urval av nyheter och undervisningsmaterial från våra europeiska kollegor.",
+    "newsIntro": "Det som är på gång i Sverige och ett urval nyheter från våra europeiska kollegor.",
     "news": [
       [
         "Växjö 2027: nästa nationella festival",
@@ -1436,7 +1436,7 @@ const ED = {
     "archive": "Festival archive and background",
     "resourceTitle": "Selected for the classroom",
     "resourceOther": "Find more resources",
-    "newsIntro": "Find out what is happening in Sweden, along with selected news and teaching resources from our European colleagues.",
+    "newsIntro": "What is happening in Sweden, along with selected news from our European colleagues.",
     "news": [
       [
         "Växjö 2027: next national festival",
@@ -1603,7 +1603,7 @@ const ED = {
     "archive": "Festivalarchiv und Hintergrund",
     "resourceTitle": "Auswahl für den Unterricht",
     "resourceOther": "Weitere Materialien finden",
-    "newsIntro": "Hier finden Sie Aktuelles aus Schweden sowie ausgewählte Nachrichten und Unterrichtsmaterialien unserer europäischen Kolleginnen und Kollegen.",
+    "newsIntro": "Aktuelles aus Schweden und ausgewählte Nachrichten unserer europäischen Kolleginnen und Kollegen.",
     "news": [
       [
         "Växjö 2027: nächstes nationales Festival",
@@ -1780,10 +1780,10 @@ const NSC = {
     "headline": "Av lärare, för lärare.",
     "home": "Ett experiment som du har prövat i ditt klassrum kan bli en idé för en kollega i en annan del av Sverige eller Europa. Vi delar erfarenheter, lär av varandra och tar med oss nya idéer till våra elever.",
     "about": [
-      "Science on Stage Sweden är ett nätverk där lärare utvecklar sin undervisning tillsammans. Det kan börja med ett enkelt experiment, en modell, ett nytt sätt att förklara ett svårt begrepp eller ett större ämnesövergripande projekt. Det viktiga är att erfarenheten kan delas med kollegor och komma fler elever till nytta.",
-      "Science on Stage har funnits i Sverige sedan 2005 och drivs i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Den svenska verksamheten är en del av Science on Stage Europe och förbinder svenska lärare med kollegor i över 30 länder."
+      "Vi är ett lärarnätverk där erfarenheter från klassrummet blir till gemensam kunskap. Det kan börja med ett experiment, en modell eller en ny idé om undervisning. Vi delar det som fungerar och utvecklar det tillsammans.",
+      "Science on Stage har funnits i Sverige sedan 2005. Vi arbetar i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Genom Science on Stage Europe möter svenska lärare kollegor i över 30 länder."
     ],
-    "aboutSubtitle": "Vi är en del av ett europeiskt lärarnätverk där vi delar erfarenheter och utvecklar undervisning tillsammans.",
+    "aboutSubtitle": "",
     "intro": "Vi som arbetar med Science on Stage i Sverige är två lärare och en pedagogisk utvecklare från Vetenskapens Hus. Tillsammans har vi erfarenhet från grundskola, gymnasium, universitet och forskningsanknuten undervisning. Vi utgör den svenska kommittén (National Steering Committee, NSC) och hjälper dig gärna att hitta in i nätverket.",
     "dutiesTitle": "Det vi arbetar med",
     "duties": [
@@ -1858,7 +1858,7 @@ const NSC = {
       "Lär av andra lärare",
       "På festivaler och i nätverket kan du pröva andras experiment, delta i workshoppar och ta med dig konkreta idéer tillbaka till din skola."
     ],
-    "festivalSubtitle": "På våra festivaler träffas lärare för att visa varandra hur de arbetar, prova experiment och prata om undervisning. Den svenska festivalen är också en möjlighet att gå vidare till den europeiska festivalen.",
+    "festivalSubtitle": "Möt kollegor, dela det du gör i klassrummet och upptäck nya sätt att undervisa.",
     "projectsSubtitle": "Här delar vi konkreta projekt som svenska lärare genomfört eller utvecklat tillsammans med kollegor. Följ länkarna till lärarnas egna berättelser och originalkällor.",
     "resourcesSubtitle": "Experiment, lektionsidéer och filmer som kollegor i nätverket har tagit fram och delar med andra lärare. Kanske finns det något du vill prova i din undervisning.",
     "storiesTitle": "När lärare delar sitt arbete",
@@ -1889,10 +1889,10 @@ const NSC = {
     "headline": "From teachers, for teachers.",
     "home": "An experiment you have tried in your classroom may inspire a colleague elsewhere in Sweden or Europe. We share experiences, learn from one another and bring new ideas back to our pupils.",
     "about": [
-      "Science on Stage Sweden is a network where teachers develop their practice together. It may start with a simple experiment, a model, a new way to explain a difficult concept or a larger interdisciplinary project. What matters is that colleagues can share the experience and more pupils can benefit.",
-      "Science on Stage has been active in Sweden since 2005 and is organised within Vetenskapens Hus, a partnership between KTH Royal Institute of Technology and Stockholm University. The Swedish initiative is part of Science on Stage Europe and connects Swedish teachers with colleagues in more than 30 countries."
+      "We are a network of teachers who turn classroom experience into shared knowledge. It may begin with an experiment, a model or a new teaching idea. We share what works and develop it together.",
+      "Science on Stage has been active in Sweden since 2005. We work within Vetenskapens Hus, a partnership between KTH Royal Institute of Technology and Stockholm University. Through Science on Stage Europe, Swedish teachers meet colleagues in more than 30 countries."
     ],
-    "aboutSubtitle": "We are part of a European network of teachers who share experiences and develop their teaching together.",
+    "aboutSubtitle": "",
     "intro": "In Sweden, Science on Stage is organised by two school teachers and an educational developer from Vetenskapens Hus. Together we bring experience from primary and secondary schools, higher education and research-informed teaching. We form the Swedish National Steering Committee (NSC) and are happy to help you find your way into the network.",
     "dutiesTitle": "What we do",
     "duties": [
@@ -1967,7 +1967,7 @@ const NSC = {
       "Learn from other teachers",
       "At festivals and through the network, try colleagues’ experiments, take part in workshops and bring practical ideas back to your school."
     ],
-    "festivalSubtitle": "At our festivals teachers meet to show one another how they work, try experiments and talk about teaching. The Swedish festival also offers a route to the European festival.",
+    "festivalSubtitle": "Meet colleagues, share what you do in your classroom and discover new ways to teach.",
     "projectsSubtitle": "Explore real projects by Swedish teachers, including collaborations with colleagues. Follow the links to the teachers’ own accounts and original sources.",
     "resourcesSubtitle": "Experiments, lesson ideas and videos developed by colleagues in the network and shared with other teachers. You may find something to try in your classroom.",
     "storiesTitle": "When teachers share their work",
@@ -1998,10 +1998,10 @@ const NSC = {
     "headline": "Von Lehrkräften für Lehrkräfte.",
     "home": "Ein Experiment aus Ihrem Unterricht kann eine Anregung für andere Lehrkräfte in Schweden oder Europa sein. Wir teilen Erfahrungen, lernen voneinander und bringen neue Ideen in unsere Klassen zurück.",
     "about": [
-      "Science on Stage Sweden ist ein Netzwerk, in dem Lehrkräfte ihren Unterricht gemeinsam weiterentwickeln. Ausgangspunkt kann ein einfaches Experiment, ein Modell, eine neue Erklärung für ein schwieriges Konzept oder ein größeres fächerübergreifendes Projekt sein. Entscheidend ist, dass Kolleginnen und Kollegen von der Erfahrung lernen und mehr Schülerinnen und Schüler davon profitieren können.",
-      "Science on Stage ist seit 2005 in Schweden aktiv und bei Vetenskapens Hus angesiedelt, einer Kooperation der KTH und der Universität Stockholm. Die schwedische Initiative ist Teil von Science on Stage Europe und vernetzt Lehrkräfte aus Schweden mit Kolleginnen und Kollegen in über 30 Ländern."
+      "Wir sind ein Netzwerk, in dem Lehrkräfte Erfahrungen aus dem Unterricht zu gemeinsamem Wissen machen. Am Anfang kann ein Experiment, ein Modell oder eine neue Unterrichtsidee stehen. Wir teilen, was sich bewährt, und entwickeln es gemeinsam weiter.",
+      "Science on Stage ist seit 2005 in Schweden aktiv. Wir arbeiten bei Vetenskapens Hus, einer Kooperation der KTH und der Universität Stockholm. Über Science on Stage Europe begegnen schwedische Lehrkräfte Kolleginnen und Kollegen aus über 30 Ländern."
     ],
-    "aboutSubtitle": "Wir gehören zu einem europäischen Netzwerk von Lehrkräften, die Erfahrungen teilen und ihren Unterricht gemeinsam weiterentwickeln.",
+    "aboutSubtitle": "",
     "intro": "In Schweden organisieren zwei Lehrkräfte und ein pädagogischer Entwickler von Vetenskapens Hus Science on Stage. Gemeinsam bringen wir Erfahrungen aus Schule, Hochschule und forschungsbezogenem Unterricht mit. Wir bilden das schwedische National Steering Committee (NSC) und helfen Ihnen gerne, das Netzwerk kennenzulernen.",
     "dutiesTitle": "Woran wir arbeiten",
     "duties": [
@@ -2076,7 +2076,7 @@ const NSC = {
       "Von anderen Lehrkräften lernen",
       "Probieren Sie auf Festivals und im Netzwerk Experimente aus, nehmen Sie an Workshops teil und bringen Sie praktische Ideen zurück an Ihre Schule."
     ],
-    "festivalSubtitle": "Auf unseren Festivals zeigen sich Lehrkräfte gegenseitig, wie sie arbeiten, probieren Experimente aus und sprechen über Unterricht. Das schwedische Festival eröffnet auch die Möglichkeit zur Teilnahme am europäischen Festival.",
+    "festivalSubtitle": "Begegnen Sie anderen Lehrkräften, teilen Sie Ihre Unterrichtsideen und entdecken Sie neue Möglichkeiten für Ihren Unterricht.",
     "projectsSubtitle": "Hier stellen wir konkrete Projekte schwedischer Lehrkräfte und ihre Zusammenarbeit mit Kolleginnen und Kollegen vor. Die Links führen zu den Berichten und Originalquellen.",
     "resourcesSubtitle": "Experimente, Unterrichtsideen und Videos, die Lehrkräfte im Netzwerk für andere entwickelt haben. Vielleicht finden Sie etwas, das Sie in Ihrem Unterricht ausprobieren möchten.",
     "storiesTitle": "Wenn Lehrkräfte ihre Arbeit teilen",

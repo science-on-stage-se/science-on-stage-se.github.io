@@ -325,3 +325,79 @@ html[data-reading-contrast] :focus-visible{outline:3px solid #00498c;outline-off
 @media(max-width:850px){.festival-participation .join-ways{gap:15px}.aboutintro{gap:22px}}
 @media(max-width:680px){.aboutintro{grid-template-columns:1fr;gap:22px}.about-policy{padding:16px 18px}.festival-participation .join-ways{grid-template-columns:1fr;gap:12px}}
 html[data-reading-contrast] .about-policy{background:#fff!important;color:#101010!important}
+
+
+/* v0.33: align About and position paper, keep sponsorship centred on Sweden. */
+.about-page{padding-top:22px}
+.about-back{display:inline-block;margin-bottom:18px}
+.aboutintro .textblock h1{margin:0 0 16px}
+.aboutintro .textblock h1+p{margin-top:0}
+.sweden-contact{margin-top:25px;padding:20px 24px;background:var(--sky);border-left:3px solid var(--yellow)}
+.sweden-contact h2{margin-bottom:10px}
+.sweden-contact p{max-width:76ch;margin:0 0 10px}
+.contact-address{display:inline-block;margin:0 0 12px;color:var(--blue2)}
+.partner-contact-actions{display:flex;align-items:stretch;flex-wrap:wrap;gap:12px;margin:0}
+.partner-contact-actions .btn{align-self:stretch;justify-content:center;min-height:42px}
+.partner-europe{margin:28px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.partner-europe>p{margin-top:10px}
+.partner-europe .europe-source{margin-top:12px;font-size:13px}
+html[data-reading-contrast] .sweden-contact{background:#fff!important;color:#101010!important}
+@media(max-width:680px){.about-back{margin-bottom:14px}.sweden-contact{padding:16px 18px}.partner-contact-actions{gap:8px}.partner-contact-actions .btn{white-space:normal}}
+
+
+/* v0.34 — editorial consolidation: fewer surfaces, clear destinations, one purpose per section. */
+.home-news .sectiontitle{align-items:baseline;margin-bottom:20px}
+.home-news .front-news-card .indexbody{gap:6px}
+.front-news-card .source-link,.news-card .source-link{margin-top:auto;padding-top:5px}
+.front-news-card .card-photo figcaption{min-height:2.8em}
+.home-paths .sectiontitle p{max-width:70ch}
+.home-paths .indexcard{background:transparent}
+.home-paths .indexbody{padding:10px 0 16px}
+.home-paths .cardlink{margin-top:auto}
+.home-paths .card-image{aspect-ratio:2.35/1}
+.home-community .community-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.community-grid article{border-top:2px solid var(--yellow);padding-top:15px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.community-grid h2{font-size:clamp(22px,2.4vw,27px);line-height:1.28;margin:0}
+.community-grid p{margin:0 0 4px;max-width:60ch}
+.community-grid a{margin-top:auto}
+.news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px}
+.news-grid .card-image{aspect-ratio:2.35/1}
+.news-grid .indexbody .meta{font-weight:400}
+.resource-search{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px;background:var(--sky);padding:20px 24px;border-left:3px solid var(--yellow);margin:0 0 30px}
+.resource-search h2{font-size:26px;margin:0 0 8px}
+.resource-search p{margin:0}
+.participation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.participation-grid article{border-top:2px solid var(--yellow);padding-top:14px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.participation-grid p{margin:0}
+.participation-grid a{margin-top:auto;padding-top:4px}
+.festival-archive{margin-top:42px}
+.festival-archive>.indextitle{margin:0 0 22px}
+.festival-report{margin:0 0 28px;border-top:0;padding:0}
+.festival-report .reportgrid{margin-top:18px}
+.festival-feature{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start;gap:24px}
+.festival-feature-photo{margin:0}
+.festival-feature-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px;display:block}
+.festival-feature-photo figcaption{font-size:11px;color:var(--blue2);margin-top:6px}
+.festival-feature p{margin:8px 0 12px}
+.editorial-links{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.editorial-links a{font-size:14px;overflow-wrap:anywhere}
+.national-archive{border-top:1px solid var(--line);padding-top:24px;margin-top:24px}
+.national-archive .person-detail{max-width:none;margin:0}
+.festival-more{border-top:1px solid var(--line);padding-top:17px;margin-top:22px;flex-direction:row;flex-wrap:wrap;gap:9px 22px}
+.aboutintro .textblock h2{font-size:24px;margin-top:20px}
+.about-duties{padding-left:20px;margin-top:10px}
+.about-duties li+li{margin-top:5px}
+.about-policy .paper-evidence{margin:14px 0 8px}
+.about-policy .paper-method{font-size:12px;line-height:1.5;color:var(--blue2)}
+.review-info{margin-top:34px;padding-top:22px}
+.review-info h2{font-size:24px}
+.review-info p{max-width:85ch;font-size:14px}
+footer .footgrid{grid-template-columns:1.15fr 1fr .8fr;align-items:start;gap:28px}
+footer .hostfooter{align-items:flex-start;padding:12px 0 0;max-width:185px}
+footer .hostfooter img{width:170px;height:auto;max-height:47px}
+footer .footer-policy .note{border:0;margin:9px 0 0;padding:0;line-height:1.5}
+footer .footgrid h3{margin:0 0 10px}
+footer .footgrid p{margin:0 0 8px}
+@media(max-width:850px){.festival-feature{gap:18px}.home-community .community-grid{gap:20px}.news-grid{gap:20px 16px}footer .footgrid{grid-template-columns:1fr 1fr}.footer-policy{grid-column:1/-1}}
+@media(max-width:680px){.home-community .community-grid,.participation-grid,.festival-feature,.resource-search,footer .footgrid{grid-template-columns:1fr;gap:16px}.news-grid{grid-template-columns:1fr}.home-news .indexgrid{grid-template-columns:1fr}.home-paths .indexgrid[data-card-count="2"]{grid-template-columns:1fr}.home-paths .card-image,.news-grid .card-image{aspect-ratio:16/9}.resource-search{padding:16px 18px}.resource-search .btn{justify-self:start}.festival-more{flex-direction:column}.footer-policy{grid-column:auto}.front-news-card .card-photo figcaption{min-height:0}}
+html[data-reading-contrast] :is(.resource-search,.home-paths,.sweden-contact){background:#fff!important;color:#101010!important}

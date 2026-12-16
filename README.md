@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.32
+# Science on Stage Sweden | v0.34
 
 **Av lärare, för lärare.**
 
@@ -47,6 +47,10 @@ För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `pyt
 - Lägg till minst en ytterligare individuellt inloggad organisationsägare och tilldela övriga NSC-medlemmar lämpliga behörigheter. Stäm av gemensam kontaktmejl och eventuella verksamhetsspecifika avtal.
 
 ## Granskningsstatus
+
+V0.34: Redaktionell konsolidering. Startsidan leder från nästa nationella festival till ett litet aktuellt urval, projekt och material. Festivalhistoriken och filmen samlas på Festivaler, resebidrag där också, undervisningsmaterial och Material Monday på Material, position paper och kommitténs uppdrag på Om oss. Partnerskap prioriterar svenska sponsorer. Källor, språkversioner, tillgänglighetsstöd, fotokrediter och regional anmälan bevaras. Gemensam sidfot ersätter repetitiva kontaktband.
+
+V0.33: Om oss-rubriken och positionspapperet ligger i samma tvåspaltiga introduktion. Partnersidan fokuserar på svenska sponsorer först; e-post och europeisk partnerlänk har gemensam knapprad, europeisk räckvidd visas nedanför. Den upprepade positionspapperssektionen är borttagen från Partnerskap.
 
 V0.32: Delta och Festivaler sammanförs under Festivaler, med Växjö först och deltagandevägar före festivalarkivet. Äldre länkar till #join leder till festivalsidan. Om oss får positionspapperets sju huvudpunkter med källänkar i högerkolumnen i stället för introduktionsbilden. Den utförliga enkätredovisningen finns kvar i nyhetsartikeln.
 
