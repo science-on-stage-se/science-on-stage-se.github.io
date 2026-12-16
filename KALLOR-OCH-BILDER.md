@@ -1,6 +1,6 @@
 # Källor, bildrättigheter och redaktionell granskning
 
-Publik granskningsversion v0.30. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+Publik granskningsversion v0.31. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
 
 ## Tillstånd och villkor från Science on Stage Europe
 
@@ -75,6 +75,8 @@ Anders Blomqvist bekräftade 16 december 2026 att han är fotograf till `festiva
 | `anders-blomqvist.webp` | `MA-fortbildning-241017-EB-13.webp` | Anders Blomqvist vid SonS-montern; NSC-profil. |
 | `emma-lindahl.webp` | `20191102_110614.webp` | Emma Lindahl vid festivalutställning; NSC-profil, Växjönyhet och lärarprojekt. Märks arkivbild utanför profilen, inte som foto från Växjö 2026. |
 | `dan-englundh.webp` | `_K2A0981.webp` | Dan Englundh på scen i Nynäshamn; NSC-profil och artikeln om hans scenmedverkan. |
+
+**Facebookbilder:** Anders Blomqvist bekräftade 16 december 2026 att bilderna i Science on Stage Swedens Facebookgrupp tillhör SonS_SE och får användas på den svenska webbplatsen. Vid användning anges Foto: SonSE tillsammans med rätt källa och motiv.
 
 ## Integritet och AI
 

@@ -298,3 +298,7 @@ html[data-reading-contrast] :focus-visible{outline:3px solid #00498c;outline-off
 .festival-report .reportgrid a{font-size:13px;overflow-wrap:anywhere}
 @media(max-width:850px){.festival-report .reportgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 @media(max-width:620px){.festival-report .reportgrid{grid-template-columns:1fr;gap:20px}.earlier-project .person-story{width:100%;max-width:280px}}
+
+/* v0.31: match head size and headroom in the NSC portraits without altering originals. */
+.person-profile.person-emma .person-crop img{transform:scale(2.12);transform-origin:50% 17.5%}
+.person-profile.person-dan .person-crop img{transform:scale(2.48);transform-origin:71% 50.5%;object-position:center 100%}

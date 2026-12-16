@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.30
+# Science on Stage Sweden | v0.31
 
 **Av lärare, för lärare.**
 
@@ -47,6 +47,8 @@ För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `pyt
 - Lägg till minst en ytterligare individuellt inloggad organisationsägare och tilldela övriga NSC-medlemmar lämpliga behörigheter. Stäm av gemensam kontaktmejl och eventuella verksamhetsspecifika avtal.
 
 ## Granskningsstatus
+
+V0.31: NSC-profilerna för Emma och Dan får individuellt anpassade porträttutsnitt, med Anders porträtt som referens för huvudstorlek. Originalfotografier och övriga bildutsnitt behålls. Anders bekräftade även att bilderna i SoNS Swedens Facebookgrupp tillhör SonS_SE och får användas på webbplatsen.
 
 V0.30: De nio svenska bidragen till Klaipėda 2026 presenteras med källbelagda sammanfattningar, och en återblick på festivalen beskriver delegationens arbete på plats. Samtliga 15 tillhandahållna Facebookinlägg lästes i den offentliga gruppen. Ingen Facebookbild har återpublicerats. Namn anges enligt de mest specifika projektpresentationerna respektive rapporterna från festivalen; kontrollera stavningen med delegaterna före slutlig lansering.
 
