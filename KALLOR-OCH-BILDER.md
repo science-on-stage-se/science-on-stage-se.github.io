@@ -1,6 +1,6 @@
 # Källor, bildrättigheter och redaktionell granskning
 
-Publik granskningsversion v0.25. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+Publik granskningsversion v0.28. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
 
 ## Tillstånd och villkor från Science on Stage Europe
 
@@ -31,7 +31,7 @@ Fullständiga originallänkar finns i `assets/js/content.js` och på webbplatsen
 
 NSC-profilerna bygger på publicerad yrkesrelaterad information, redaktionell bearbetning och verksamhetens underlag. Under varje profil finns specifika källänkar. Respektive person granskar sin presentation. Undervisningsteman utan färdiga projektbeskrivningar presenteras som förslag, medan dokumenterade lärarprojekt har egna länkar. Inga fotografier från Klaipėda påstås visa enskilda svenska projekt eller den kommande festivalen i Växjö utan verifiering.
 
-## Bilder och logotyper i v0.25
+## Bilder och logotyper i v0.27
 
 Samtliga nedanstående festivalfotografier är hämtade från den av SoNS Europe särskilt tillhandahållna samlingen `Copyright_Klaipėda University.zip`. De webboptimerade kopiorna har endast skalats ned och konverterats till WebP. Synlig upphovsrättskredit vid varje användning: **© Klaipėda University**. Originalarkivet sparas separat och ska inte läggas i det publika repositoryt.
 
@@ -64,7 +64,13 @@ Identitetslogotyper är inte sponsorlogotyper:
 | `vetenskapens-hus-monochrome.webp` | Svartvit identitetslogotyp tillhandahållen av verksamheten. |
 | `sons-europe-logo.png` | Europeisk identitetslogotyp från den tillhandahållna grafiska manualen. |
 
-De fyra tidigare svenska festivalfotografierna väntar fortfarande på separat rättighetsbekräftelse. Europeiska sponsorlogotyper ingår inte. Nya bilder utanför det uttryckligen tillhandahållna arkivet kontrolleras av redaktören; dokumentera upphovsperson och kanalrättigheter. Bekräfta även att personuppgiftshantering och kreditering vid offentlig publicering uppfyller verksamhetens krav. Bilder som föreställer enskilda personer har inte namnidentifierats.
+Anders Blomqvist bekräftade 16 december 2026 att han är fotograf till `festival-protein-model.webp` och att fotot får behållas på startsidan. Fotot krediteras © Anders Blomqvist och visar ett svenskt festivalbidrag om proteinmodeller i undervisningen. De tre övriga tidigare svenska festivalfotografierna väntar fortfarande på separat rättighetsbekräftelse. Europeiska sponsorlogotyper ingår inte. Nya bilder utanför det uttryckligen tillhandahållna arkivet kontrolleras av redaktören; dokumentera upphovsperson och kanalrättigheter. Bekräfta även att personuppgiftshantering och kreditering vid offentlig publicering uppfyller verksamhetens krav. Generella festivalbilder från Klaipėda har inte namnidentifierats. Utöver dessa har Anders Blomqvist den 16 december 2026 tillhandahållit och identifierat följande bilder för den svenska webbplatsen, med angiven kredit **Foto: SonSE**. Originalen är oförändrade WebP-filer; bildutsnittet skapas i CSS.
+
+| Webbfil | Tillhandahållet original | Motiv och användning |
+|---|---|---|
+| `anders-blomqvist.webp` | `MA-fortbildning-241017-EB-13.webp` | Anders Blomqvist vid SonS-montern; NSC-profil. |
+| `emma-lindahl.webp` | `20191102_110614.webp` | Emma Lindahl vid festivalutställning; NSC-profil, Växjönyhet och lärarprojekt. Märks arkivbild utanför profilen, inte som foto från Växjö 2026. |
+| `dan-englundh.webp` | `_K2A0981.webp` | Dan Englundh på scen i Nynäshamn; NSC-profil och artikeln om hans scenmedverkan. |
 
 ## Integritet och AI
 

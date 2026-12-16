@@ -252,3 +252,26 @@ html[data-reading-contrast] .band .btn{background:#ffdf00!important;color:#10101
 html[data-reading-contrast] .editorialbanner:after{background:rgba(0,0,0,.92)}
 html[data-reading-contrast] :focus-visible{outline:3px solid #00498c;outline-offset:3px;box-shadow:0 0 0 6px #ffdf00}
 @media(max-width:680px){html[data-reading-size] :is(.indexgrid,.indexgrid[data-card-count="2"],.cards,.nsc-grid,.hero .wrap,.partnerintro,.policy-spotlight,.aboutintro,.split,.compactjoin){grid-template-columns:1fr!important}#access-panel{width:330px}}
+
+/* v0.26: original Swedish festival photograph and continuous pale-blue opening. */
+.hero,.hero+.pale{background:var(--sky)}
+.hero+.pale{border-top:0}
+.herofigure img{object-position:center 49%}
+
+/* v0.27: photographs from the Swedish committee, consistent frames and individual focal points. */
+.person-figure{margin:0;min-width:0}
+.person-crop{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;background:var(--sky);border-radius:2px}
+.person-figure .person-crop img{width:100%;height:100%;display:block;object-fit:cover;padding:0}
+.person-anders .person-crop img{object-position:center 34%;transform:scale(1.13);transform-origin:59% 42%}
+.person-emma .person-crop img{object-position:center;transform:scale(1.28);transform-origin:57% 35%}
+.person-dan .person-crop img{object-position:center 66%;transform:scale(1.32);transform-origin:70% 66%}
+.person-profile figcaption,.person-story figcaption,.person-detail figcaption{font-size:11px;line-height:1.4;color:var(--blue2);margin:6px 0 0;display:flex;flex-wrap:wrap;gap:4px 9px}
+.person-profile{margin-bottom:4px}
+.person-story{float:right;width:43%;max-width:230px;margin:0 0 8px 14px}
+.teacher-stories article{display:flow-root}
+.person-detail{max-width:580px;margin:0 auto 18px}
+.nsc{max-width:none}
+.nsc-grid{gap:20px}
+@media(max-width:680px){.nsc-grid{gap:18px}.person-story{float:none;width:100%;max-width:300px;margin:0 0 12px}}
+
+/* v0.28: heading clarification; layout unchanged. */

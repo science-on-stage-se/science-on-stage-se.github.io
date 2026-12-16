@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.25
+# Science on Stage Sweden | v0.28
 
 **Av lärare, för lärare.**
 
@@ -48,10 +48,12 @@ För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `pyt
 
 ## Granskningsstatus
 
-Sajten bygger vidare på v0.24:s luftiga grafiska profil och disposition. V0.25 jämnar ut bildkort, tar bort externa aktiviteter som inte är SonS, lyfter positionspapperet och lägger till lokalt läs- och visningsstöd. Femton fotografier ur det av SoNS Europe särskilt tillhandahållna festivalarkivet används på relevanta ytor. Alla krediteras © Klaipėda University och märks Klaipėda 2026. De tidigare svenska fotografierna återinförs inte före separat verifiering. Inga sponsorlogotyper eller enskilda europeiska sponsornamn publiceras; vi länkar direkt till den officiella partnerlistan. Artiklar från SoNS Europe förses med originalkällor och licensen CC BY-SA 4.0 för europeiskt undervisningsmaterial anges. Direktlänkar till andra länders webbsidor görs utan att längre sammanfattningar återpubliceras. Detaljerade NSC-profiler är fortfarande märkta som redaktionella utkast. Källor och AI-användning beskrivs under Om oss. Inga externa webbtypsnitt eller egna analys-/spårningsskript laddas.
+V0.28 justerar avsnittsrubriken till Festivaler och aktiviteter, så att den även omfattar kommande festivaler. V0.27 lägger till de av Anders Blomqvist tillhandahållna fotografierna av den svenska kommittén, krediterade Foto: SonSE. Bilderna används i personpresentationerna och på relevanta artiklar, med individuellt anpassade bildutsnitt. Versionen behåller v0.26:s startsida, ljusblå fält och externa länkar i nya flikar eller fönster. Femton fotografier ur det av SoNS Europe särskilt tillhandahållna festivalarkivet används på relevanta ytor. Alla krediteras © Klaipėda University och märks Klaipėda 2026. Anders Blomqvist har bekräftat upphovsrätten till startsidesfotot och medgett att det används. De tre övriga tidigare svenska fotografierna återinförs inte före separat verifiering. Inga sponsorlogotyper eller enskilda europeiska sponsornamn publiceras; vi länkar direkt till den officiella partnerlistan. Artiklar från SoNS Europe förses med originalkällor och licensen CC BY-SA 4.0 för europeiskt undervisningsmaterial anges. Direktlänkar till andra länders webbsidor görs utan att längre sammanfattningar återpubliceras. Detaljerade NSC-profiler är fortfarande märkta som redaktionella utkast. Källor och AI-användning beskrivs under Om oss. Inga externa webbtypsnitt eller egna analys-/spårningsskript laddas.
 
 Automatiska JavaScript- och markupkontroller har körts för samtliga språk och sidvyer. Bildutsnitten har inspekterats. Tillgänglighetsstödets logik har provats med simulerad webbläsare och talsyntes; faktisk visuell kontroll, test med lokala röster och hjälpmedel samt liveinbäddning på GitHub Pages återstår. Inga GitHub-, DNS- eller ESmaker-inställningar har ändrats av leveransen.
 
 ## Läs- och visningsstöd
 
 Besökaren kan ändra textstorlek, radavstånd, kontrast och länkunderstrykning, samt läsa upp sidans synliga text med en lokal röst i webbläsaren om en sådan finns på det valda språket. Ingen tredjepartstjänst laddas. Välj återställ för standardvisning. Testa uppläsning med installerade röster och genomför separat tillgänglighetsgranskning.
+
+Externa HTTP(S)-länkar har `target="_blank"` och `rel="noopener noreferrer"`, inklusive länkar i detaljvyer, källhänvisningar och sidfot. Länkarna annonserar öppning i en ny flik eller ett nytt fönster för skärmläsare. Intern navigation och e-postlänkar behåller sitt vanliga beteende. Länkarnas beteende inne i det externa ESmaker-formuläret styrs av ESmaker.
