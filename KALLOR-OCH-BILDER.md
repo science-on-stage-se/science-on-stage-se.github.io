@@ -1,6 +1,6 @@
 # Källor, bildrättigheter och redaktionell granskning
 
-Publik granskningsversion v0.28. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+Publik granskningsversion v0.29. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
 
 ## Tillstånd och villkor från Science on Stage Europe
 
@@ -29,7 +29,7 @@ Fullständiga originallänkar finns i `assets/js/content.js` och på webbplatsen
 - [Klaipėda 2026](https://www.science-on-stage.eu/news/european-science-stage-festival-2026)
 - [SoNS Europe: lärarutbyte](https://www.science-on-stage.eu/teacher-exchange-and-joint-projects)
 
-NSC-profilerna bygger på publicerad yrkesrelaterad information, redaktionell bearbetning och verksamhetens underlag. Under varje profil finns specifika källänkar. Respektive person granskar sin presentation. Undervisningsteman utan färdiga projektbeskrivningar presenteras som förslag, medan dokumenterade lärarprojekt har egna länkar. Inga fotografier från Klaipėda påstås visa enskilda svenska projekt eller den kommande festivalen i Växjö utan verifiering.
+NSC-profilerna bygger på publicerad yrkesrelaterad information, redaktionell bearbetning och verksamhetens underlag. Under varje profil finns specifika källänkar. Respektive person granskar sin presentation. Endast dokumenterade lärarprojekt visas, med direkta länkar till respektive ursprungskälla. Sustainable Snack bygger på det offentliga [inlägget i SoNS Swedens Facebookgrupp](https://www.facebook.com/groups/scienceonstagesweden/permalink/4372928159641750/) av Anders Blomqvist. Inläggets bilder återpubliceras inte. Inga fotografier från Klaipėda påstås visa enskilda svenska projekt eller den kommande festivalen i Växjö utan verifiering.
 
 ## Bilder och logotyper i v0.27
 

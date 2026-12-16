@@ -275,3 +275,11 @@ html[data-reading-contrast] :focus-visible{outline:3px solid #00498c;outline-off
 @media(max-width:680px){.nsc-grid{gap:18px}.person-story{float:none;width:100%;max-width:300px;margin:0 0 12px}}
 
 /* v0.28: heading clarification; layout unchanged. */
+
+/* v0.29: real source-linked teacher projects, no placeholder detail panels. */
+.documented-projects{margin-top:0}
+.documented-projects .indexgrid{gap:26px 22px}
+.documented-project{border-top:2px solid var(--yellow);padding-top:10px}
+.documented-project .project-by{font-size:13px;color:var(--blue2);line-height:1.55;margin-bottom:4px}
+.documented-project .card-actions{padding-top:14px}
+.documented-project .cardlink{font-weight:500;overflow-wrap:anywhere}

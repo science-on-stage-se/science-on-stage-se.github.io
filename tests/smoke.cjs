@@ -52,16 +52,16 @@ for(const l of ['sv','en','de']){
   assert(!/ESERO|astronaut|vetenskapenshus\.se\/science-on-stage\/|Dialog och oberoende|An initial contact does not constitute/i.test(h),r+' excluded content');
   if(['home','partners','about'].includes(r))assert(h.includes('ws26275_SonSEU_PositionPaper%20FIN3.pdf'),r+' missing direct paper link');
   if(['home','partners'].includes(r))assert(h.includes('class="policy-spotlight"'),r+' missing visible position paper');
-  if(r==='festivals'){assert(h.includes({sv:'Festivaler och aktiviteter',en:'Festivals and activities',de:'Festivals und Aktivitäten'}[l]+'</h2>'));assert.equal(photos,3); assert.equal((h.match(/class="card-photo"/g)||[]).length,3);}
-  if(r==='projects'){assert.equal((h.match(/class="card-photo"/g)||[]).length,3);assert(h.includes('person-emma person-story'));}
+  if(r==='festivals'){assert(h.includes({sv:'Festivaler och aktiviteter',en:'Festivals and activities',de:'Festivals und Aktivitäten'}[l]+'</h2>'));assert.equal(photos,3); assert.equal((h.match(/class="card-photo"/g)||[]).length,3);assert(!h.includes('data-detail='));}
+  if(r==='projects'){assert.equal((h.match(/class="indexcard documented-project"/g)||[]).length,3);assert(h.includes('Sustainable Snack'));assert(h.includes('4372928159641750'));assert(!h.includes('data-detail='));assert(!h.includes('projectarchive'));assert(!h.includes('Crime Scene Investigation'));}
   assert(get('nav').innerHTML.includes(`href="#${r==='registration'?'festivals':r}" aria-current="page"`));
  }
  for(const i of [0,1,2,3,4,5,6,7,8,9,10]){
   vm.runInContext(`openDetail('news',${i})`,ctx);assert(get('detaildialog').open);checkMarkup(get('detailbody').innerHTML,`${l}/news-detail-${i}`);if(i===0||i===6)assert(get('detailbody').innerHTML.includes('person-'+(i===0?'emma':'dan')+' person-detail'));
  }
  for(const i of [0,1,2]){vm.runInContext(`openDetail('festival',${i})`,ctx);assert(get('detaildialog').open);checkMarkup(get('detailbody').innerHTML,`${l}/festival-detail-${i}`)}
- for(const i of [1,2,3]){vm.runInContext(`openDetail('project',${i})`,ctx);checkMarkup(get('detailbody').innerHTML,`${l}/project-detail-${i}`)}
- console.log('OK: '+l+', 9 views, 11 news dialogs, project details, navigation and assets');
+ 
+ console.log('OK: '+l+', 9 views, news dialogs, documented project links, navigation and assets');
 }
 vm.runInContext("lang='sv';location.hash='#registration';route()",ctx);
 get('main').listeners.click({target:{closest(selector){return selector==='#load-registration'?{}:null}}});

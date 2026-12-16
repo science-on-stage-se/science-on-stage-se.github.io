@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.28
+# Science on Stage Sweden | v0.29
 
 **Av lärare, för lärare.**
 
@@ -47,6 +47,8 @@ För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `pyt
 - Lägg till minst en ytterligare individuellt inloggad organisationsägare och tilldela övriga NSC-medlemmar lämpliga behörigheter. Stäm av gemensam kontaktmejl och eventuella verksamhetsspecifika avtal.
 
 ## Granskningsstatus
+
+V0.29: Lärarprojekt innehåller enbart källbelagda projekt med direkta länkar. Sustainable Snack lades till från SoNS Swedens offentliga Facebookgrupp; inga bilder hämtades från inlägget. Tidigare generiska projektkort och tomt projektarkiv togs bort. Nyhets- och festivalkort använder direktlänkar där detaljvyn inte tillför ny information.
 
 V0.28 justerar avsnittsrubriken till Festivaler och aktiviteter, så att den även omfattar kommande festivaler. V0.27 lägger till de av Anders Blomqvist tillhandahållna fotografierna av den svenska kommittén, krediterade Foto: SonSE. Bilderna används i personpresentationerna och på relevanta artiklar, med individuellt anpassade bildutsnitt. Versionen behåller v0.26:s startsida, ljusblå fält och externa länkar i nya flikar eller fönster. Femton fotografier ur det av SoNS Europe särskilt tillhandahållna festivalarkivet används på relevanta ytor. Alla krediteras © Klaipėda University och märks Klaipėda 2026. Anders Blomqvist har bekräftat upphovsrätten till startsidesfotot och medgett att det används. De tre övriga tidigare svenska fotografierna återinförs inte före separat verifiering. Inga sponsorlogotyper eller enskilda europeiska sponsornamn publiceras; vi länkar direkt till den officiella partnerlistan. Artiklar från SoNS Europe förses med originalkällor och licensen CC BY-SA 4.0 för europeiskt undervisningsmaterial anges. Direktlänkar till andra länders webbsidor görs utan att längre sammanfattningar återpubliceras. Detaljerade NSC-profiler är fortfarande märkta som redaktionella utkast. Källor och AI-användning beskrivs under Om oss. Inga externa webbtypsnitt eller egna analys-/spårningsskript laddas.
 

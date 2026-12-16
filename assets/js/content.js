@@ -197,7 +197,7 @@ const D = {
       ],
       "projects": [
         "Lärarprojekt",
-        "Här finns exempel på vad lärare gör tillsammans med sina elever, och undervisningsidéer som du kan utveckla vidare i ditt eget klassrum."
+        "Här delar vi konkreta projekt som svenska lärare genomfört eller utvecklat tillsammans med kollegor. Följ länkarna till lärarnas egna berättelser och originalkällor."
       ],
       "resources": [
         "Undervisningsmaterial",
@@ -500,7 +500,7 @@ const D = {
       ],
       "projects": [
         "Teacher projects",
-        "Find examples of what teachers do with their pupils, alongside ideas you can develop in your own classroom."
+        "Explore real projects by Swedish teachers, including collaborations with colleagues. Follow the links to the teachers’ own accounts and original sources."
       ],
       "resources": [
         "Teaching materials",
@@ -798,7 +798,7 @@ const D = {
       ],
       "projects": [
         "Lehrkräfteprojekte",
-        "Hier finden Sie Beispiele aus der Arbeit von Lehrkräften mit ihren Schülerinnen und Schülern sowie Ideen für Ihren eigenen Unterricht."
+        "Hier stellen wir konkrete Projekte schwedischer Lehrkräfte und ihre Zusammenarbeit mit Kolleginnen und Kollegen vor. Die Links führen zu den Berichten und Originalquellen."
       ],
       "resources": [
         "Unterrichtsmaterialien",
@@ -1862,7 +1862,7 @@ const NSC = {
       "På festivaler och i nätverket kan du pröva andras experiment, delta i workshoppar och ta med dig konkreta idéer tillbaka till din skola."
     ],
     "festivalSubtitle": "På våra festivaler träffas lärare för att visa varandra hur de arbetar, prova experiment och prata om undervisning. Den svenska festivalen är också en möjlighet att gå vidare till den europeiska festivalen.",
-    "projectsSubtitle": "Här finns exempel på vad lärare gör tillsammans med sina elever, och undervisningsidéer som du kan utveckla vidare i ditt eget klassrum.",
+    "projectsSubtitle": "Här delar vi konkreta projekt som svenska lärare genomfört eller utvecklat tillsammans med kollegor. Följ länkarna till lärarnas egna berättelser och originalkällor.",
     "resourcesSubtitle": "Experiment, lektionsidéer och filmer som kollegor i nätverket har tagit fram och delar med andra lärare. Kanske finns det något du vill prova i din undervisning.",
     "storiesTitle": "När lärare delar sitt arbete",
     "stories": [
@@ -1971,7 +1971,7 @@ const NSC = {
       "At festivals and through the network, try colleagues’ experiments, take part in workshops and bring practical ideas back to your school."
     ],
     "festivalSubtitle": "At our festivals teachers meet to show one another how they work, try experiments and talk about teaching. The Swedish festival also offers a route to the European festival.",
-    "projectsSubtitle": "Find examples of what teachers do with their pupils, alongside ideas you can develop in your own classroom.",
+    "projectsSubtitle": "Explore real projects by Swedish teachers, including collaborations with colleagues. Follow the links to the teachers’ own accounts and original sources.",
     "resourcesSubtitle": "Experiments, lesson ideas and videos developed by colleagues in the network and shared with other teachers. You may find something to try in your classroom.",
     "storiesTitle": "When teachers share their work",
     "stories": [
@@ -2080,7 +2080,7 @@ const NSC = {
       "Probieren Sie auf Festivals und im Netzwerk Experimente aus, nehmen Sie an Workshops teil und bringen Sie praktische Ideen zurück an Ihre Schule."
     ],
     "festivalSubtitle": "Auf unseren Festivals zeigen sich Lehrkräfte gegenseitig, wie sie arbeiten, probieren Experimente aus und sprechen über Unterricht. Das schwedische Festival eröffnet auch die Möglichkeit zur Teilnahme am europäischen Festival.",
-    "projectsSubtitle": "Hier finden Sie Beispiele aus der Arbeit von Lehrkräften mit ihren Schülerinnen und Schülern sowie Ideen für Ihren eigenen Unterricht.",
+    "projectsSubtitle": "Hier stellen wir konkrete Projekte schwedischer Lehrkräfte und ihre Zusammenarbeit mit Kolleginnen und Kollegen vor. Die Links führen zu den Berichten und Originalquellen.",
     "resourcesSubtitle": "Experimente, Unterrichtsideen und Videos, die Lehrkräfte im Netzwerk für andere entwickelt haben. Vielleicht finden Sie etwas, das Sie in Ihrem Unterricht ausprobieren möchten.",
     "storiesTitle": "Wenn Lehrkräfte ihre Arbeit teilen",
     "stories": [
