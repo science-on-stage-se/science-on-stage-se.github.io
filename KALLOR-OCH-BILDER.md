@@ -1,6 +1,6 @@
 # Källor, bildrättigheter och redaktionell granskning
 
-Publik granskningsversion v0.35. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+Publik granskningsversion v0.37. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
 
 ## Tillstånd och villkor från Science on Stage Europe
 
@@ -97,3 +97,9 @@ Kontrollerat 2026-12-16. Svenska sökteman är redaktionellt sammanfattade, inte
 - [Lpfö 18, reviderad 2025](https://www.skolverket.se/undervisning/forskolan/guide-till-andringar-i-forskolans-laroplan) – förskolans mål, främst analoga lärverktyg.
 - [Gymnasieskolans program och ämnen, Gy25/Gy11](https://www.skolverket.se/undervisning/gymnasieskolan/program-och-amnen-i-gymnasieskolan) – breda teman, inte specifik nivå- eller kursmappning.
 - [SonS Europe Teaching Materials](https://www.science-on-stage.eu/teachingmaterials) – externa sökparametrar inspekterade från den publika sökblanketten: `materialfilter_search_string`, `education_level`, `school_subject[]`, `language[]`. En sökning på electricity gav 23 resultat i den europeiska databasen vid kontrollen. EU:s filter beskriver inte svenskt centralt innehåll; träffarna kan behöva ålders- och språkgranskas. Sökord och koder finns i curriculum.js.
+
+## Klaipėda 2026: delegatprojekt (v0.36)
+Källa: https://sons2026.eu/programme/festival-projects, läst 16 december 2026. De nio originalpostrarna hämtades och verifierades mot delegaternas namn och projekt. Innehållet är redaktionellt sammanfattat på svenska, engelska och tyska, med direktlänkar till de ursprungliga PDF-filerna. Själva filerna och ordagranna abstracts återpubliceras inte i denna version i väntan på klarlagt medgivande. Samarbetsprojekten krediteras utifrån festivalens katalog och postrar; medlemsuppgifter från andra källor kan avvika.
+
+## v0.37 · 18 december 2026
+Svensk språkgranskning och samordning av startsida, nyheter, deltagande, projekt, material, partnerskap och kommittépresentationer. Projekten länkar direkt till festivalens PDF-filer. Facebookgruppen är en frivillig kanal i sidfoten.

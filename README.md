@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.35
+# Science on Stage Sweden | v0.37
 
 **Av lärare, för lärare.**
 
@@ -72,3 +72,8 @@ Automatiska JavaScript- och markupkontroller har körts för samtliga språk och
 Besökaren kan ändra textstorlek, radavstånd, kontrast och länkunderstrykning, samt läsa upp sidans synliga text med en lokal röst i webbläsaren om en sådan finns på det valda språket. Ingen tredjepartstjänst laddas. Välj återställ för standardvisning. Testa uppläsning med installerade röster och genomför separat tillgänglighetsgranskning.
 
 Externa HTTP(S)-länkar har `target="_blank"` och `rel="noopener noreferrer"`, inklusive länkar i detaljvyer, källhänvisningar och sidfot. Länkarna annonserar öppning i en ny flik eller ett nytt fönster för skärmläsare. Intern navigation och e-postlänkar behåller sitt vanliga beteende. Länkarnas beteende inne i det externa ESmaker-formuläret styrs av ESmaker.
+
+V0.36: Nio delegatprojekt från Klaipėda 2026 presenteras med fördjupade, flerspråkiga redaktionella sammanfattningar, ämne, upphovspersoner och direktlänk till originalpostern i PDF-format. Den officiella projektkatalogen och de nio postrarna har granskats. Ingen Facebookinloggning behövs för att läsa projekten.
+
+## v0.37 · 18 december 2026
+Svensk språkgranskning och samordning av startsida, nyheter, deltagande, projekt, material, partnerskap och kommittépresentationer. Projekten länkar direkt till festivalens PDF-filer. Facebookgruppen är en frivillig kanal i sidfoten.

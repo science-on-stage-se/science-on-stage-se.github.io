@@ -59,28 +59,28 @@ const D = {
     "newsp": "Det som är på gång för lärare i Sverige.",
     "newsitems": [
       [
-        "Inför Växjö 2027",
-        "Vid Linnéuniversitetets lärardag visade Emma Lindahl och Berit Svensson praktiska undervisningsidéer från nätverket och höll en workshop om den kommande festivalen.",
+        "Lärare fick prova festivalidéer i Växjö",
+        "På Linnéuniversitetets lärardag fick besökarna prova aktiviteter att ta med till klassrummet. Emma Lindahl och Berit Svensson visade exempel från europeiska festivaler och berättade om festivalen i Växjö 2027.",
         "https://www.science-on-stage.eu/news/sweden-promotes-next-national-festival",
         "25 november 2026"
       ],
       [
         "Nynäshamn 2025",
-        "Den 8 april 2025 arrangerade SoNS Sweden och Nynäshamns kommun en festival med närmare 80 utställande lärare, från förskola till gymnasium, och omkring 600 besökare. Ämnena sträckte sig från AI och rymden till miljö, matematik och kemi. Två franska lärare deltog genom Erasmusutbyte.",
+        "Den 8 april 2025 arrangerade Science on Stage Sweden och Nynäshamns kommun en festival med närmare 80 utställande lärare, från förskola till gymnasium, och omkring 600 besökare. Ämnena sträckte sig från AI och rymden till miljö, matematik och kemi. Två franska lärare deltog genom Erasmusutbyte.",
         "https://www.science-on-stage.eu/news/science-stage-sweden-hosts-national-festival-nynashamn",
         "18 december 2025"
       ],
       [
         "Lärarnas röst i STEM-politiken",
-        "SoNS Europe för klassrummets perspektiv in i den europeiska utbildningspolitiken. Positionspapperet från 2026 bygger på 165 enkätsvar från 33 länder.",
+        "Science on Stage Europe för klassrummets perspektiv in i den europeiska utbildningspolitiken. Positionspapperet från 2026 bygger på 165 enkätsvar från 33 länder.",
         "https://www.science-on-stage.eu/news/survey-results-position-paper"
       ],
       [
-        "Julens STEM-experiment",
-        "I adventskalenderns andra del visar Paul två experiment med julgranskulor. SoNS Europe har också samlat julinspirerade experiment med instruktioner för klassrummet.",
+        "Åtta experiment inför jul",
+        "Vad händer när en ballong kommer nära små frigolitkulor? Låt eleverna först förutsäga vad som händer och sedan förklara vad de ser. David Featonby och Urszula Rybałtowska har samlat åtta experiment i en kostnadsfri presentation.",
         "https://www.science-on-stage.eu/news/what-happens-next-festive-stem-experiments-curious-minds",
-        "7 december 2026",
-        "7 DEC",
+        "12 november 2026",
+        "12 NOV",
         "Material",
         "Läs om julens experiment"
       ],
@@ -121,13 +121,13 @@ const D = {
         "Festivalinformation"
       ],
       [
-        "Kvantdatorteknik i klassrummet",
-        "Nya digitala material för gymnasiet gör kvantmekanik och kvantberäkningar mer tillgängliga.",
+        "Så använder lärare materialet om kvantdatorer",
+        "Ett halvår efter lanseringen berättar Science on Stage Europe hur lärare har arbetat med kvantberäkningar på workshoppar och konferenser.",
         "https://www.science-on-stage.eu/news/quantum-computing-stem-education-six-months",
         "4 december 2026",
         "Kvant",
         "Nytt material",
-        "Läs nyheten hos SoNS Europe"
+        "Läs nyheten hos Science on Stage Europe"
       ],
       [
         "Lärarutbyten och Joint Projects",
@@ -140,7 +140,7 @@ const D = {
       ],
       [
         "Engineering for our Life",
-        "Europeiska lärare utvecklar undervisning där elever löser vardagsproblem med teknik. Material planeras till slutet av 2027.",
+        "Hur löser man ett vardagsproblem med teknik? Lärare från flera länder tar fram och prövar uppgifter där eleverna får utveckla och testa egna lösningar.",
         "https://www.science-on-stage.eu/project/engineering-our-life",
         "Pågående projekt 2026–2027",
         "2027",
@@ -168,7 +168,7 @@ const D = {
         "https://scienceonstage.ie/resources/"
       ],
       [
-        "Kalender för SoNS Europe",
+        "Kalender för Science on Stage Europe",
         "https://www.science-on-stage.eu/events"
       ]
     ],
@@ -180,11 +180,11 @@ const D = {
     "brand": "Det europeiska nätverket för STEM-lärare",
     "foot": "Science on Stage Sweden drivs i Vetenskapens Hus regi (KTH och Stockholms universitet).",
     "links": "Nätverket",
-    "note": "Granskningsversion v0.35 · Science on Stage Sweden · Redaktionellt utkast.",
+    "note": "Granskningsversion v0.37 · Science on Stage Sweden · Redaktionellt utkast.",
     "pages": {
       "news": [
         "Aktuellt",
-        "Det som är på gång i Sverige och ett urval nyheter från våra europeiska kollegor."
+        "Här hittar du nyheter från Sverige och ett urval från det europeiska lärarnätverket."
       ],
       "join": [
         "Delta",
@@ -192,15 +192,15 @@ const D = {
       ],
       "festivals": [
         "Festivaler och deltagande",
-        "Möt kollegor, dela det du gör i klassrummet och upptäck nya sätt att undervisa."
+        "Vill du visa något du har provat med dina elever? På festivalen kan du både dela egna erfarenheter och pröva kollegors idéer."
       ],
       "projects": [
         "Lärarprojekt",
-        "Här delar vi konkreta projekt som svenska lärare genomfört eller utvecklat tillsammans med kollegor. Följ länkarna till lärarnas egna berättelser och originalkällor."
+        "Hur kan en vattendroppe bli ett laboratorium? Vad kan ett parti tre i rad berätta om algoritmer? Här visar lärare hur de har arbetat med sina elever."
       ],
       "resources": [
         "Undervisningsmaterial",
-        "Experiment, lektionsidéer och filmer som kollegor i nätverket har tagit fram och delar med andra lärare. Kanske finns det något du vill prova i din undervisning."
+        "Sök efter ett arbetsområde eller välj bland lektionsförslagen och filmerna längre ned på sidan."
       ],
       "about": [
         "Om oss",
@@ -208,7 +208,7 @@ const D = {
       ],
       "partners": [
         "Sponsring och samarbeten",
-        "Vill ni bidra till att fler svenska lärare får mötas, utbyta idéer och utveckla sin undervisning? Vi välkomnar företag, stiftelser och organisationer som vill stödja Science on Stage Sweden."
+        "Vi välkomnar företag, stiftelser och organisationer som vill ge fler lärare i Sverige möjlighet att mötas och utveckla sin undervisning tillsammans."
       ]
     },
     "jointext": [
@@ -218,7 +218,7 @@ const D = {
       ],
       [
         "Resebidrag och gemensamma projekt",
-        "Har du träffat en europeisk kollega via Science on Stage? Ni kan söka resebidrag på upp till 400 euro för att utveckla ett gemensamt projekt, om ni uppfyller villkoren."
+        "Har du träffat en lärare från ett annat land på en festival, konferens eller workshop? Ni kan söka upp till 400 euro i resebidrag för att utveckla ett projekt tillsammans. Minst en av er ska ha deltagit som delegat på en europeisk Science on Stage-festival."
       ],
       [
         "Lär av andra lärare",
@@ -248,43 +248,43 @@ const D = {
     "res": [
       [
         "AI i STEM-undervisningen",
-        "Välj en aktivitet efter ålder, ämne och tid. Introducera AI genom data, bildklassificering eller programmering. Engelska och tyska.",
+        "Låt eleverna undersöka hur en dator sorterar bilder. Välj aktivitet efter ålder, ämne och hur mycket tid ni har. På engelska och tyska.",
         "https://www.science-on-stage.eu/material/quick-guide-ai-stem-teaching-materials",
         "6–18 år",
         "AI",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Teaching Ideas från Irland",
-        "Kostnadsfria PDF-häften med utvalda festivalidéer från 2000 till 2024. Praktiska uppslag för grundskola och gymnasium.",
+        "Ladda ner kostnadsfria häften med undervisningsidéer från festivalerna 2000–2024.",
         "https://www.science-on-stage.eu/material/resources-science-stage-ireland",
-        "Grundskola · Gymnasium",
+        "Grundskola och gymnasium",
         "PDF",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Kvantdatorteknik",
-        "Experiment, arbetsblad och flexibla undervisningsvägar för fysik, matematik och programmering. Engelska och tyska.",
+        "Välj bland experiment och arbetsblad om kvantberäkningar för lektioner i fysik, matematik eller programmering. På engelska och tyska.",
         "https://www.science-on-stage.eu/material/pathways-through-quantum-computing-teaching-material",
         "16–18 år",
         "Kvant",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
-        "STEM för yngre elever",
-        "Praktiska aktiviteter, programmering och experiment för grundskolans yngre år. En samlad ingång till nätverkets resurser.",
+        "Programmering och experiment",
+        "Här finns praktiska övningar för dig som undervisar i grundskolans tidiga år.",
         "https://www.science-on-stage.eu/primary-school",
         "Yngre elever",
         "STEM",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Material från festivalerna",
-        "Undervisningsidéer som utvecklats av kollegor och delats vid de europeiska festivalerna.",
+        "Utforska lektionsförslag som lärare från olika länder har visat på de europeiska festivalerna.",
         "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
         "Alla skolstadier",
         "Festival",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Europeisk materialdatabas",
@@ -292,7 +292,7 @@ const D = {
         "https://www.science-on-stage.eu/teachingmaterials",
         "Alla skolstadier",
         "Sök",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Science on Stage Ireland",
@@ -300,7 +300,7 @@ const D = {
         "https://scienceonstage.ie/resources/",
         "Extern webbplats",
         "Irland",
-        "SoNS Ireland"
+        "Science on Stage Ireland"
       ],
       [
         "Svenska lärarprojekt",
@@ -308,13 +308,12 @@ const D = {
         "#projects",
         "Sverige",
         "Projekt",
-        "SoNS Sweden"
+        "Science on Stage Sweden"
       ]
     ],
     "abouttext": [
-      "Vi är ett lärarnätverk där erfarenheter från klassrummet blir till gemensam kunskap. Det kan börja med ett experiment, en modell eller en ny idé om undervisning. Vi delar det som fungerar och utvecklar det tillsammans.",
-      "Science on Stage har funnits i Sverige sedan 2005. Vi arbetar i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Genom Science on Stage Europe möter svenska lärare kollegor i över 30 länder.",
-      "Lärarnas erfarenheter är utgångspunkten. Vår uppgift är att ge dem bättre möjligheter att mötas, utveckla undervisningen och dela den med fler."
+      "Science on Stage är ett europeiskt nätverk för lärare i naturvetenskap, teknik och matematik. Vi delar det vi har prövat med våra elever och utvecklar nya idéer tillsammans med kollegor i över 30 länder.",
+      "Den svenska verksamheten startade 2005 och drivs i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet."
     ],
     "back": "Till startsidan",
     "menu": "Meny",
@@ -368,21 +367,21 @@ const D = {
       ],
       [
         "Nynäshamn 2025",
-        "On 8 April 2025, SoNS Sweden and Nynäshamn municipality hosted a festival with nearly 80 exhibiting teachers, from preschool to upper secondary level, and around 600 visitors. Topics ranged from AI and space to environmental science, mathematics and chemistry. Two French teachers joined through an Erasmus exchange.",
+        "On 8 April 2025, Science on Stage Sweden and Nynäshamn municipality hosted a festival with nearly 80 exhibiting teachers, from preschool to upper secondary level, and around 600 visitors. Topics ranged from AI and space to environmental science, mathematics and chemistry. Two French teachers joined through an Erasmus exchange.",
         "https://www.science-on-stage.eu/news/science-stage-sweden-hosts-national-festival-nynashamn",
         "18 December 2025"
       ],
       [
         "Teachers’ voices in STEM policy",
-        "SoNS Europe brings classroom perspectives into European education policy. Its 2026 position paper draws on 165 survey responses from 33 countries.",
+        "Science on Stage Europe brings classroom perspectives into European education policy. Its 2026 position paper draws on 165 survey responses from 33 countries.",
         "https://www.science-on-stage.eu/news/survey-results-position-paper"
       ],
       [
-        "Festive STEM experiments",
-        "In the second instalment of the Advent calendar, Paul demonstrates two experiments with Christmas tree baubles. Science on Stage Europe also offers a collection of festive experiments with classroom instructions.",
+        "Eight experiments for Christmas",
+        "What happens when a balloon comes close to polystyrene beads? David Featonby and Urszula Rybałtowska share eight experiments in a free presentation that invites pupils to predict, observe and explain.",
         "https://www.science-on-stage.eu/news/what-happens-next-festive-stem-experiments-curious-minds",
-        "7 December 2026",
-        "7 DEC",
+        "12 November 2026",
+        "12 NOV",
         "Teaching resources",
         "Explore festive experiments"
       ],
@@ -429,7 +428,7 @@ const D = {
         "4 December 2026",
         "Quantum",
         "New resources",
-        "Read the SoNS Europe news"
+        "Read the Science on Stage Europe news"
       ],
       [
         "Teacher exchanges and joint projects",
@@ -470,7 +469,7 @@ const D = {
         "https://scienceonstage.ie/resources/"
       ],
       [
-        "SoNS Europe events calendar",
+        "Science on Stage Europe events calendar",
         "https://www.science-on-stage.eu/events"
       ]
     ],
@@ -482,7 +481,7 @@ const D = {
     "brand": "The European network for science teachers",
     "foot": "Science on Stage Sweden is organised within Vetenskapens Hus (KTH and Stockholm University).",
     "links": "The network",
-    "note": "Review version v0.35 · Science on Stage Sweden · Editorial draft.",
+    "note": "Review version v0.37 · Science on Stage Sweden · Editorial draft.",
     "pages": {
       "news": [
         "News",
@@ -498,7 +497,7 @@ const D = {
       ],
       "projects": [
         "Teacher projects",
-        "Explore real projects by Swedish teachers, including collaborations with colleagues. Follow the links to the teachers’ own accounts and original sources."
+        "How can a drop of water become a laboratory? What can tic-tac-toe teach us about algorithms? Explore classroom projects by Swedish teachers and their colleagues."
       ],
       "resources": [
         "Teaching materials",
@@ -520,7 +519,7 @@ const D = {
       ],
       [
         "Travel support and joint projects",
-        "Have you met a European colleague through Science on Stage? You can apply for up to €400 in travel support to develop a shared project if you meet the criteria."
+        "Teachers from different countries who met at a festival, conference or workshop can apply for up to €400 towards travel for a joint project. At least one must have attended a European Science on Stage festival as a delegate."
       ],
       [
         "Learn from other teachers",
@@ -554,7 +553,7 @@ const D = {
         "https://www.science-on-stage.eu/material/quick-guide-ai-stem-teaching-materials",
         "Ages 6–18",
         "AI",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Teaching Ideas from Ireland",
@@ -562,7 +561,7 @@ const D = {
         "https://www.science-on-stage.eu/material/resources-science-stage-ireland",
         "Primary · Secondary",
         "PDF",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Quantum computing",
@@ -570,7 +569,7 @@ const D = {
         "https://www.science-on-stage.eu/material/pathways-through-quantum-computing-teaching-material",
         "Ages 16–18",
         "Quantum",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "STEM for younger learners",
@@ -578,7 +577,7 @@ const D = {
         "https://www.science-on-stage.eu/primary-school",
         "Younger learners",
         "STEM",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Festival materials",
@@ -586,7 +585,7 @@ const D = {
         "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
         "All school levels",
         "Festival",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "European resource database",
@@ -594,7 +593,7 @@ const D = {
         "https://www.science-on-stage.eu/teachingmaterials",
         "All school levels",
         "Search",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Science on Stage Ireland",
@@ -602,7 +601,7 @@ const D = {
         "https://scienceonstage.ie/resources/",
         "External website",
         "Ireland",
-        "SoNS Ireland"
+        "Science on Stage Ireland"
       ],
       [
         "Swedish teacher projects",
@@ -610,7 +609,7 @@ const D = {
         "#projects",
         "Sweden",
         "Projects",
-        "SoNS Sweden"
+        "Science on Stage Sweden"
       ]
     ],
     "abouttext": [
@@ -665,21 +664,21 @@ const D = {
       ],
       [
         "Nynäshamn 2025",
-        "Am 8. April 2025 veranstalteten SoNS Sweden und die Gemeinde Nynäshamn ein Festival mit knapp 80 ausstellenden Lehrkräften vom Vorschulbereich bis zur Sekundarstufe II und rund 600 Gästen. Die Themen reichten von KI und Weltraum bis zu Umwelt, Mathematik und Chemie. Zwei französische Lehrkräfte nahmen im Rahmen eines Erasmus-Austauschs teil.",
+        "Am 8. April 2025 veranstalteten Science on Stage Sweden und die Gemeinde Nynäshamn ein Festival mit knapp 80 ausstellenden Lehrkräften vom Vorschulbereich bis zur Sekundarstufe II und rund 600 Gästen. Die Themen reichten von KI und Weltraum bis zu Umwelt, Mathematik und Chemie. Zwei französische Lehrkräfte nahmen im Rahmen eines Erasmus-Austauschs teil.",
         "https://www.science-on-stage.eu/news/science-stage-sweden-hosts-national-festival-nynashamn",
         "18. Dezember 2025"
       ],
       [
         "Die Stimme der Lehrkräfte in der MINT-Politik",
-        "SoNS Europe bringt die Perspektive aus dem Unterricht in die europäische Bildungspolitik ein. Das Positionspapier von 2026 basiert auf 165 Antworten aus 33 Ländern.",
+        "Science on Stage Europe bringt die Perspektive aus dem Unterricht in die europäische Bildungspolitik ein. Das Positionspapier von 2026 basiert auf 165 Antworten aus 33 Ländern.",
         "https://www.science-on-stage.eu/news/survey-results-position-paper"
       ],
       [
-        "STEM-Experimente zur Weihnachtszeit",
-        "Im zweiten Teil des Adventskalenders zeigt Paul zwei Experimente mit Christbaumkugeln. Science on Stage Europe bietet auch eine Sammlung weihnachtlicher Experimente mit Anleitungen für den Unterricht an.",
+        "Acht Experimente zur Weihnachtszeit",
+        "Was passiert, wenn ein Luftballon kleinen Styroporkügelchen nahekommt? David Featonby und Urszula Rybałtowska stellen acht Experimente vor, bei denen Kinder Vermutungen äußern und ihre Beobachtungen erklären.",
         "https://www.science-on-stage.eu/news/what-happens-next-festive-stem-experiments-curious-minds",
-        "7. Dezember 2026",
-        "7 DEZ",
+        "12. November 2026",
+        "12 NOV",
         "Unterrichtsmaterial",
         "Weihnachtsexperimente entdecken"
       ],
@@ -726,7 +725,7 @@ const D = {
         "4. Dezember 2026",
         "Quanten",
         "Neue Materialien",
-        "Nachricht bei SoNS Europe lesen"
+        "Nachricht bei Science on Stage Europe lesen"
       ],
       [
         "Lehrkräfteaustausch und Joint Projects",
@@ -767,7 +766,7 @@ const D = {
         "https://scienceonstage.ie/resources/"
       ],
       [
-        "Veranstaltungskalender von SoNS Europe",
+        "Veranstaltungskalender von Science on Stage Europe",
         "https://www.science-on-stage.eu/events"
       ]
     ],
@@ -779,7 +778,7 @@ const D = {
     "brand": "Das europäische Netzwerk für MINT-Lehrkräfte",
     "foot": "Science on Stage Sweden wird im Rahmen von Vetenskapens Hus (KTH und Universität Stockholm) organisiert.",
     "links": "Das Netzwerk",
-    "note": "Prüffassung v0.35 · Science on Stage Sweden · Redaktioneller Entwurf.",
+    "note": "Prüffassung v0.37 · Science on Stage Sweden · Redaktioneller Entwurf.",
     "pages": {
       "news": [
         "Aktuelles",
@@ -795,7 +794,7 @@ const D = {
       ],
       "projects": [
         "Lehrkräfteprojekte",
-        "Hier stellen wir konkrete Projekte schwedischer Lehrkräfte und ihre Zusammenarbeit mit Kolleginnen und Kollegen vor. Die Links führen zu den Berichten und Originalquellen."
+        "Wie wird ein Wassertropfen zum Labor? Was hat Drei gewinnt mit Algorithmen zu tun? Hier stellen Lehrkräfte aus Schweden und ihre Partner ihre Projekte vor."
       ],
       "resources": [
         "Unterrichtsmaterialien",
@@ -817,7 +816,7 @@ const D = {
       ],
       [
         "Reisekostenförderung und Joint Projects",
-        "Haben Sie über Science on Stage eine europäische Lehrkraft kennengelernt? Bei Erfüllung der Kriterien können Sie bis zu 400 Euro Reisekostenförderung für ein gemeinsames Projekt beantragen."
+        "Lehrkräfte aus verschiedenen Ländern, die sich bei einem Festival, einer Konferenz oder einem Workshop kennengelernt haben, können für ein gemeinsames Projekt bis zu 400 Euro Reisekostenzuschuss beantragen. Mindestens eine Person muss als Delegierte oder Delegierter an einem europäischen Science on Stage Festival teilgenommen haben."
       ],
       [
         "Von anderen Lehrkräften lernen",
@@ -851,7 +850,7 @@ const D = {
         "https://www.science-on-stage.eu/material/quick-guide-ai-stem-teaching-materials",
         "6–18 Jahre",
         "KI",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Teaching Ideas aus Irland",
@@ -859,7 +858,7 @@ const D = {
         "https://www.science-on-stage.eu/material/resources-science-stage-ireland",
         "Primar · Sekundar",
         "PDF",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Quantencomputing",
@@ -867,7 +866,7 @@ const D = {
         "https://www.science-on-stage.eu/material/pathways-through-quantum-computing-teaching-material",
         "16–18 Jahre",
         "Quanten",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "MINT für jüngere Kinder",
@@ -875,7 +874,7 @@ const D = {
         "https://www.science-on-stage.eu/primary-school",
         "Primarstufe",
         "MINT",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Festivalmaterialien",
@@ -883,7 +882,7 @@ const D = {
         "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
         "Alle Schulstufen",
         "Festival",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Europäische Materialdatenbank",
@@ -891,7 +890,7 @@ const D = {
         "https://www.science-on-stage.eu/teachingmaterials",
         "Alle Schulstufen",
         "Suche",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Science on Stage Ireland",
@@ -899,7 +898,7 @@ const D = {
         "https://scienceonstage.ie/resources/",
         "Externe Website",
         "Irland",
-        "SoNS Ireland"
+        "Science on Stage Ireland"
       ],
       [
         "Schwedische Lehrkräfteprojekte",
@@ -907,7 +906,7 @@ const D = {
         "#projects",
         "Schweden",
         "Projekte",
-        "SoNS Sweden"
+        "Science on Stage Sweden"
       ]
     ],
     "abouttext": [
@@ -926,26 +925,26 @@ const PC = {
   "sv": {
     "nav": "Partnerskap",
     "title": "Sponsring och samarbeten",
-    "intro": "Vill ni bidra till att fler svenska lärare får mötas, utbyta idéer och utveckla sin undervisning? Vi välkomnar företag, stiftelser och organisationer som vill stödja Science on Stage Sweden.",
-    "why": "Vad ert stöd kan betyda i Sverige",
-    "whytext": "Ert stöd kan ge fler svenska lärare möjlighet att delta i festivalen i Växjö, workshoppar och internationella utbyten. Det kan också bidra till att lärare utvecklar öppna, praktiska undervisningsmaterial som kan användas av kollegor och elever. Genom att ge lärarna tid och utrymme för samarbete kan idéer från ett klassrum få betydelse för många fler.",
-    "impact": "Lärare i hela Europa",
+    "intro": "Vi välkomnar företag, stiftelser och organisationer som vill ge fler lärare i Sverige möjlighet att mötas och utveckla sin undervisning tillsammans.",
+    "why": "Vad kan ert stöd göra möjligt?",
+    "whytext": "För en lärare kan kostnaden för resan avgöra om det går att delta i festivalen i Växjö 2027. Ett bidrag kan också ge kollegor tid att pröva en idé i flera klasser och tillsammans skriva en handledning som andra lärare kan använda.",
+    "impact": "Samarbeten i Europa",
     "metrics": [
       "Lärare som nätverket når",
       "Medlemsländer",
       "Deltagare som använt festivalidéer i undervisningen",
       "Deltagare som genomfört minst en fortbildningsaktivitet"
     ],
-    "source": "Källa: SoNS Europe och deltagarutvärderingen från festivalen 2024.",
-    "contacts": "Låt oss prata om möjligheterna",
+    "source": "Så följer Science on Stage Europe upp resultaten",
+    "contacts": "Kontakta oss om sponsring",
     "sw": "Sverige",
-    "swt": "Vi berättar gärna mer om verksamheten i Sverige, festivalen i Växjö 2027 och hur ert stöd kan göra det möjligt för fler lärare att delta. Hör av er till den svenska kommittén via Vetenskapens Hus.",
+    "swt": "Vill ni stödja festivalen i Växjö eller ett mer långsiktigt lärarsamarbete? Skriv gärna till oss i den svenska styrkommittén. Vi berättar vad som behövs och diskuterar hur ni kan bidra.",
     "eu": "Europa",
     "eut": "För stöd till europeiska projekt och det internationella nätverket finns mer information hos Science on Stage Europe.",
     "email": "Skicka e-post",
     "official": "Sponsorer och partner i Europa",
     "support": "Europeiska sponsorer och samarbetspartner",
-    "supporttext": "Hos Science on Stage Europe kan ni läsa mer om de organisationer som stödjer det europeiska nätverket.",
+    "supporttext": "Här kan ni se vilka som stödjer det europeiska nätverket och hur lärare använder idéer från festivalerna.",
     "main": "Huvudsponsor · Europa",
     "other": "Övriga europeiska samarbetspartner",
     "past": "EPCA: projektsamarbete 2025.",
@@ -968,7 +967,7 @@ const PC = {
       "Participants who used festival ideas in class",
       "Participants who conducted at least one teacher training activity"
     ],
-    "source": "Source: SoNS Europe and the 2024 festival participant survey.",
+    "source": "How Science on Stage Europe evaluates its work",
     "contacts": "Let’s talk about the possibilities",
     "sw": "Sweden",
     "swt": "We would be happy to tell you more about our activities in Sweden, the 2027 festival in Växjö and how your support can help more teachers take part. Get in touch with the Swedish committee through Vetenskapens Hus.",
@@ -1000,7 +999,7 @@ const PC = {
       "Teilnehmende, die Festivalideen im Unterricht eingesetzt haben",
       "Teilnehmende, die mindestens eine Fortbildung durchgeführt haben"
     ],
-    "source": "Quelle: SoNS Europe und die Teilnehmerbefragung zum Festival 2024.",
+    "source": "Ergebnisse und Auswertungen von Science on Stage Europe",
     "contacts": "Sprechen wir über die Möglichkeiten",
     "sw": "Schweden",
     "swt": "Gerne erzählen wir Ihnen mehr über unsere Aktivitäten in Schweden, das Festival in Växjö 2027 und wie Ihre Unterstützung mehr Lehrkräften die Teilnahme ermöglichen kann. Wenden Sie sich über Vetenskapens Hus an das schwedische Komitee.",
@@ -1041,31 +1040,31 @@ const POLICY_PDF = "https://www.science-on-stage.eu/sites/sons-eu/files/2026-09/
 const POLICY = "https://www.science-on-stage.eu/news/survey-results-position-paper";
 const PD = {
   "sv": {
-    "heading": "Lärarnas röst i STEM-politiken",
-    "intro": "SoNS Europe för klassrummets perspektiv in i den europeiska utbildningspolitiken. Positionspapperet från 2026 bygger på 165 enkätsvar från 33 länder.",
+    "heading": "Lärarnas inflytande över undervisningen",
+    "intro": "Vad behöver lärare för att utveckla undervisningen? Med stöd av en enkät i 33 länder har Science on Stage Europe formulerat sju förslag till beslutsfattare.",
     "points": [
-      "Sätt lärarna i centrum för STEM-politiken.",
-      "Ge lärare tid för pedagogisk utveckling.",
-      "Investera i lärarledd fortbildning.",
-      "Prioritera praktiska undervisningsresurser.",
-      "Främja ämnesövergripande STEM kopplad till samhällsutmaningar.",
-      "Erkänn kollegialt samarbete som en central del av lärarprofessionen.",
-      "Stöd innovation genom tillit och flexibilitet."
+      "Låt lärare påverka beslut om undervisning i naturvetenskap, teknik och matematik.",
+      "Avsätt arbetstid för att utveckla undervisningen.",
+      "Satsa på fortbildning som lärare leder.",
+      "Ge lärare tillgång till material som går att använda i klassrummet.",
+      "Ge utrymme för ämnesövergripande projekt om aktuella samhällsfrågor.",
+      "Gör samarbetet med kollegor till en självklar del av arbetet.",
+      "Ge lärare förtroende och frihet att pröva nya arbetssätt."
     ],
     "metrics": [
       "Efterfrågar mer ämnesövergripande undervisning och projekttid",
       "Efterfrågar mer finansiering och resurser",
       "Efterfrågar fler fortbildningsmöjligheter"
     ],
-    "method": "Källa: SoNS Europe, enkät maj till juli 2026. 165 svar från nätverket; upp till tre alternativ kunde väljas. Inte en representativ undersökning av alla STEM-lärare.",
+    "method": "Enkäten genomfördes i nätverket mellan maj och juli 2026. De 165 svarande kunde välja upp till tre alternativ. Resultaten gäller dem som svarade och kan inte generaliseras till alla lärare.",
     "link": "Läs positionspapperet och enkätresultaten",
     "summary": "Lärare behöver inflytande över undervisningens utveckling, avsatt arbetstid för samarbete och stöd för kollegial fortbildning. Nätverket efterfrågar öppna undervisningsresurser som fungerar i klassrummet, utrymme att pröva ämnesövergripande projekt och långsiktig finansiering av lärarledda nätverk. Vi vill omsätta de idéerna i möten, material och samarbeten som gör skillnad för lärare och elever.",
-    "pdfLabel": "Läs positionspapperet (PDF, engelska)",
+    "pdfLabel": "Läs förslagen i sin helhet (PDF på engelska)",
     "surveyLabel": "Enkätresultat och bakgrund"
   },
   "en": {
     "heading": "Teachers’ voices in STEM policy",
-    "intro": "SoNS Europe brings classroom perspectives into European education policy. Its 2026 position paper draws on 165 survey responses from 33 countries.",
+    "intro": "Science on Stage Europe brings classroom perspectives into European education policy. Its 2026 position paper draws on 165 survey responses from 33 countries.",
     "points": [
       "Put teachers at the centre of STEM policy.",
       "Give teachers time to innovate.",
@@ -1080,7 +1079,7 @@ const PD = {
       "Call for more funding and resources",
       "Call for more training opportunities"
     ],
-    "method": "Source: SoNS Europe, survey May to July 2026. 165 responses from the network; up to three options could be selected. Not a representative survey of all STEM teachers.",
+    "method": "Source: Science on Stage Europe, survey May to July 2026. 165 responses from the network; up to three options could be selected. Not a representative survey of all STEM teachers.",
     "link": "Read the position paper and survey results",
     "summary": "Teachers need a say in how education develops, dedicated working time for collaboration and support for peer-led professional learning. The paper calls for open classroom-ready resources, room for interdisciplinary projects and long-term funding for teacher-led networks. We seek to put these ideas into practice through meetings, resources and collaborative projects that benefit teachers and pupils.",
     "pdfLabel": "Read the position paper (PDF, English)",
@@ -1088,7 +1087,7 @@ const PD = {
   },
   "de": {
     "heading": "Die Stimme der Lehrkräfte in der MINT-Politik",
-    "intro": "SoNS Europe bringt die Perspektive aus dem Unterricht in die europäische Bildungspolitik ein. Das Positionspapier von 2026 basiert auf 165 Antworten aus 33 Ländern.",
+    "intro": "Science on Stage Europe bringt die Perspektive aus dem Unterricht in die europäische Bildungspolitik ein. Das Positionspapier von 2026 basiert auf 165 Antworten aus 33 Ländern.",
     "points": [
       "Lehrkräfte in den Mittelpunkt der MINT-Politik stellen.",
       "Zeit für pädagogische Innovation schaffen.",
@@ -1103,7 +1102,7 @@ const PD = {
       "Wünschen mehr Finanzierung und Ressourcen",
       "Wünschen mehr Fortbildungsmöglichkeiten"
     ],
-    "method": "Quelle: SoNS Europe, Umfrage Mai bis Juli 2026. 165 Antworten aus dem Netzwerk; bis zu drei Optionen waren möglich. Keine repräsentative Befragung aller MINT-Lehrkräfte.",
+    "method": "Quelle: Science on Stage Europe, Umfrage Mai bis Juli 2026. 165 Antworten aus dem Netzwerk; bis zu drei Optionen waren möglich. Keine repräsentative Befragung aller MINT-Lehrkräfte.",
     "link": "Positionspapier und Umfrageergebnisse lesen",
     "summary": "Lehrkräfte brauchen Mitsprache bei der Entwicklung des Unterrichts, fest eingeplante Arbeitszeit für Zusammenarbeit und Unterstützung für kollegiale Fortbildung. Das Papier fordert offene, praxistaugliche Materialien, Raum für fächerübergreifende Projekte und langfristige Förderung lehrkraftgeleiteter Netzwerke. Mit Begegnungen, Materialien und gemeinsamen Projekten möchten wir diese Ideen für Lehrkräfte und Lernende umsetzen.",
     "pdfLabel": "Positionspapier lesen (PDF, Englisch)",
@@ -1116,14 +1115,14 @@ const LOCAL = {
     "promotion": "Inför Växjö 2027",
     "promotionText": "Vid Linnéuniversitetets lärardag visade Emma Lindahl och Berit Svensson praktiska undervisningsidéer från nätverket och höll en workshop om den kommande festivalen.",
     "nyn": "Nynäshamn 2025",
-    "nynText": "Den 8 april 2025 arrangerade SoNS Sweden och Nynäshamns kommun en festival med närmare 80 utställande lärare, från förskola till gymnasium, och omkring 600 besökare. Ämnena sträckte sig från AI och rymden till miljö, matematik och kemi. Två franska lärare deltog genom Erasmusutbyte.",
+    "nynText": "Den 8 april 2025 arrangerade Science on Stage Sweden och Nynäshamns kommun en festival med närmare 80 utställande lärare, från förskola till gymnasium, och omkring 600 besökare. Ämnena sträckte sig från AI och rymden till miljö, matematik och kemi. Två franska lärare deltog genom Erasmusutbyte.",
     "about": [
       "Science on Stage Sweden grundades 2005 och drivs i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Nätverket ger svenska STEM-lärare möjlighet att dela undervisningsidéer och samarbeta med kollegor i över 30 europeiska länder.",
       "Den svenska nationella styrkommittén (NSC) består av lärare och forskare från Vetenskapens Hus. Internationella lärare är välkomna att presentera sina projekt vid fortbildning i Sverige."
     ],
     "nsc": "Nationella styrkommittén (NSC)",
     "contact": "Gemensam kontakt",
-    "source": "Källa: SoNS Europe",
+    "source": "Källa: Science on Stage Europe",
     "dates": [
       "25 november 2026",
       "18 december 2025"
@@ -1133,14 +1132,14 @@ const LOCAL = {
     "promotion": "Preparing for Växjö 2027",
     "promotionText": "At a teacher event at Linnaeus University, Emma Lindahl and Berit Svensson demonstrated hands-on teaching ideas from the network and ran a workshop about the upcoming festival.",
     "nyn": "Nynäshamn 2025",
-    "nynText": "On 8 April 2025, SoNS Sweden and Nynäshamn municipality hosted a festival with nearly 80 exhibiting teachers, from preschool to upper secondary level, and around 600 visitors. Topics ranged from AI and space to environmental science, mathematics and chemistry. Two French teachers joined through an Erasmus exchange.",
+    "nynText": "On 8 April 2025, Science on Stage Sweden and Nynäshamn municipality hosted a festival with nearly 80 exhibiting teachers, from preschool to upper secondary level, and around 600 visitors. Topics ranged from AI and space to environmental science, mathematics and chemistry. Two French teachers joined through an Erasmus exchange.",
     "about": [
       "Science on Stage Sweden was founded in 2005 and is organised within Vetenskapens Hus, a collaboration between KTH and Stockholm University. The network enables Swedish STEM teachers to share teaching ideas and collaborate with colleagues in more than 30 European countries.",
       "The national steering committee (NSC) includes school teachers and scientists from Vetenskapens Hus. International teachers are welcome to share their projects at professional development events in Sweden."
     ],
     "nsc": "National Steering Committee (NSC)",
     "contact": "Shared contact address",
-    "source": "Source: SoNS Europe",
+    "source": "Source: Science on Stage Europe",
     "dates": [
       "25 November 2026",
       "18 December 2025"
@@ -1150,14 +1149,14 @@ const LOCAL = {
     "promotion": "Auf dem Weg nach Växjö 2027",
     "promotionText": "Bei einer Fortbildungsveranstaltung der Linné-Universität zeigten Emma Lindahl und Berit Svensson praxisnahe Unterrichtsideen aus dem Netzwerk und boten einen Workshop zum kommenden Festival an.",
     "nyn": "Nynäshamn 2025",
-    "nynText": "Am 8. April 2025 veranstalteten SoNS Sweden und die Gemeinde Nynäshamn ein Festival mit knapp 80 ausstellenden Lehrkräften vom Vorschulbereich bis zur Sekundarstufe II und rund 600 Gästen. Die Themen reichten von KI und Weltraum bis zu Umwelt, Mathematik und Chemie. Zwei französische Lehrkräfte nahmen im Rahmen eines Erasmus-Austauschs teil.",
+    "nynText": "Am 8. April 2025 veranstalteten Science on Stage Sweden und die Gemeinde Nynäshamn ein Festival mit knapp 80 ausstellenden Lehrkräften vom Vorschulbereich bis zur Sekundarstufe II und rund 600 Gästen. Die Themen reichten von KI und Weltraum bis zu Umwelt, Mathematik und Chemie. Zwei französische Lehrkräfte nahmen im Rahmen eines Erasmus-Austauschs teil.",
     "about": [
       "Science on Stage Sweden wurde 2005 gegründet und ist bei Vetenskapens Hus angesiedelt, einer Kooperation der KTH und der Universität Stockholm. Das Netzwerk ermöglicht schwedischen MINT-Lehrkräften, Unterrichtsideen zu teilen und mit Kolleginnen und Kollegen in über 30 europäischen Ländern zusammenzuarbeiten.",
       "Dem nationalen Lenkungsausschuss (NSC) gehören Lehrkräfte und Wissenschaftlerinnen und Wissenschaftler von Vetenskapens Hus an. Internationale Lehrkräfte sind eingeladen, ihre Projekte bei Fortbildungen in Schweden vorzustellen."
     ],
     "nsc": "Nationales Lenkungskomitee (NSC)",
     "contact": "Gemeinsame Kontaktadresse",
-    "source": "Quelle: SoNS Europe",
+    "source": "Quelle: Science on Stage Europe",
     "dates": [
       "25. November 2026",
       "18. Dezember 2025"
@@ -1167,10 +1166,10 @@ const LOCAL = {
 const FBNEWS = {
   "sv": [
     [
-      "Julens STEM-experiment",
-      "I adventskalenderns andra del visar Paul två experiment med julgranskulor. SoNS Europe har också samlat julinspirerade experiment med instruktioner för klassrummet.",
-      "7 december 2026",
-      "7 DEC",
+      "Åtta experiment inför jul",
+      "Vad händer när en ballong kommer nära små frigolitkulor? Låt eleverna först förutsäga vad som händer och sedan förklara vad de ser. David Featonby och Urszula Rybałtowska har samlat åtta experiment i en kostnadsfri presentation.",
+      "12 november 2026",
+      "12 NOV",
       "Material",
       "Läs om julens experiment"
     ],
@@ -1193,10 +1192,10 @@ const FBNEWS = {
   ],
   "en": [
     [
-      "Festive STEM experiments",
-      "In the second instalment of the Advent calendar, Paul demonstrates two experiments with Christmas tree baubles. Science on Stage Europe also offers a collection of festive experiments with classroom instructions.",
-      "7 December 2026",
-      "7 DEC",
+      "Eight experiments for Christmas",
+      "What happens when a balloon comes close to polystyrene beads? David Featonby and Urszula Rybałtowska share eight experiments in a free presentation that invites pupils to predict, observe and explain.",
+      "12 November 2026",
+      "12 NOV",
       "Teaching resources",
       "Explore festive experiments"
     ],
@@ -1219,10 +1218,10 @@ const FBNEWS = {
   ],
   "de": [
     [
-      "STEM-Experimente zur Weihnachtszeit",
-      "Im zweiten Teil des Adventskalenders zeigt Paul zwei Experimente mit Christbaumkugeln. Science on Stage Europe bietet auch eine Sammlung weihnachtlicher Experimente mit Anleitungen für den Unterricht an.",
-      "7. Dezember 2026",
-      "7 DEZ",
+      "Acht Experimente zur Weihnachtszeit",
+      "Was passiert, wenn ein Luftballon kleinen Styroporkügelchen nahekommt? David Featonby und Urszula Rybałtowska stellen acht Experimente vor, bei denen Kinder Vermutungen äußern und ihre Beobachtungen erklären.",
+      "12. November 2026",
+      "12 NOV",
       "Unterrichtsmaterial",
       "Weihnachtsexperimente entdecken"
     ],
@@ -1287,7 +1286,7 @@ const ED = {
         "4 december 2026",
         "Kvant",
         "Nytt material",
-        "Läs nyheten hos SoNS Europe"
+        "Läs nyheten hos Science on Stage Europe"
       ],
       [
         "Lärarutbyten och Joint Projects",
@@ -1320,7 +1319,7 @@ const ED = {
         "Undervisningsvägar och material"
       ],
       [
-        "Minst en av de två lärarna ska tidigare ha deltagit som delegat vid en europeisk festival. Ansökan ska lämnas senast en månad före resan. SoNS Europe anger fyra återkommande ansökningsdatum per år; kontrollera aktuella villkor innan ni bokar resan. Gemensamma projekt har en separat ansökningsprocess.",
+        "Minst en av de två lärarna ska tidigare ha deltagit som delegat vid en europeisk festival. Ansökan ska lämnas senast en månad före resan. Science on Stage Europe anger fyra återkommande ansökningsdatum per år; kontrollera aktuella villkor innan ni bokar resan. Gemensamma projekt har en separat ansökningsprocess.",
         "https://www.science-on-stage.eu/teacher-exchange-and-joint-projects",
         "Läs kriterierna och hämta ansökningsblanketten"
       ],
@@ -1337,7 +1336,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/quick-guide-ai-stem-teaching-materials",
         "6–18 år",
         "AI",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Teaching Ideas från Irland",
@@ -1345,7 +1344,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/resources-science-stage-ireland",
         "Grundskola · Gymnasium",
         "PDF",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Kvantdatorteknik",
@@ -1353,7 +1352,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/pathways-through-quantum-computing-teaching-material",
         "16–18 år",
         "Kvant",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Science on Stage Ireland",
@@ -1361,7 +1360,7 @@ const ED = {
         "https://scienceonstage.ie/resources/",
         "Extern webbplats",
         "Irland",
-        "SoNS Ireland"
+        "Science on Stage Ireland"
       ],
       [
         "STEM för yngre elever",
@@ -1369,7 +1368,7 @@ const ED = {
         "https://www.science-on-stage.eu/primary-school",
         "Yngre elever",
         "STEM",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Europeisk materialdatabas",
@@ -1377,7 +1376,7 @@ const ED = {
         "https://www.science-on-stage.eu/teachingmaterials",
         "Alla skolstadier",
         "Sök",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Material från festivalerna",
@@ -1385,7 +1384,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
         "Alla skolstadier",
         "Festival",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Svenska lärarprojekt",
@@ -1393,7 +1392,7 @@ const ED = {
         "#projects",
         "Sverige",
         "Projekt",
-        "SoNS Sweden"
+        "Science on Stage Sweden"
       ]
     ],
     "homeLinks": [
@@ -1414,7 +1413,7 @@ const ED = {
         "https://scienceonstage.ie/resources/"
       ],
       [
-        "Kalender för SoNS Europe",
+        "Kalender för Science on Stage Europe",
         "https://www.science-on-stage.eu/events"
       ]
     ],
@@ -1454,7 +1453,7 @@ const ED = {
         "4 December 2026",
         "Quantum",
         "New resources",
-        "Read the SoNS Europe news"
+        "Read the Science on Stage Europe news"
       ],
       [
         "Teacher exchanges and joint projects",
@@ -1487,7 +1486,7 @@ const ED = {
         "Teaching pathways and resources"
       ],
       [
-        "At least one of the two teachers must previously have attended a European festival as a delegate. Submit the application at least one month before travelling. SoNS Europe lists four recurring deadlines each year; check the current criteria before booking. Joint projects have a separate application process.",
+        "At least one of the two teachers must previously have attended a European festival as a delegate. Submit the application at least one month before travelling. Science on Stage Europe lists four recurring deadlines each year; check the current criteria before booking. Joint projects have a separate application process.",
         "https://www.science-on-stage.eu/teacher-exchange-and-joint-projects",
         "Read criteria and download the application form"
       ],
@@ -1504,7 +1503,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/quick-guide-ai-stem-teaching-materials",
         "Ages 6–18",
         "AI",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Teaching Ideas from Ireland",
@@ -1512,7 +1511,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/resources-science-stage-ireland",
         "Primary · Secondary",
         "PDF",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Quantum computing",
@@ -1520,7 +1519,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/pathways-through-quantum-computing-teaching-material",
         "Ages 16–18",
         "Quantum",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Science on Stage Ireland",
@@ -1528,7 +1527,7 @@ const ED = {
         "https://scienceonstage.ie/resources/",
         "External website",
         "Ireland",
-        "SoNS Ireland"
+        "Science on Stage Ireland"
       ],
       [
         "STEM for younger learners",
@@ -1536,7 +1535,7 @@ const ED = {
         "https://www.science-on-stage.eu/primary-school",
         "Younger learners",
         "STEM",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "European resource database",
@@ -1544,7 +1543,7 @@ const ED = {
         "https://www.science-on-stage.eu/teachingmaterials",
         "All school levels",
         "Search",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Festival materials",
@@ -1552,7 +1551,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
         "All school levels",
         "Festival",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Swedish teacher projects",
@@ -1560,7 +1559,7 @@ const ED = {
         "#projects",
         "Sweden",
         "Projects",
-        "SoNS Sweden"
+        "Science on Stage Sweden"
       ]
     ],
     "homeLinks": [
@@ -1581,7 +1580,7 @@ const ED = {
         "https://scienceonstage.ie/resources/"
       ],
       [
-        "SoNS Europe events calendar",
+        "Science on Stage Europe events calendar",
         "https://www.science-on-stage.eu/events"
       ]
     ],
@@ -1621,7 +1620,7 @@ const ED = {
         "4. Dezember 2026",
         "Quanten",
         "Neue Materialien",
-        "Nachricht bei SoNS Europe lesen"
+        "Nachricht bei Science on Stage Europe lesen"
       ],
       [
         "Lehrkräfteaustausch und Joint Projects",
@@ -1654,7 +1653,7 @@ const ED = {
         "Lernwege und Unterrichtsmaterialien"
       ],
       [
-        "Mindestens eine der beiden Lehrkräfte muss zuvor als Delegierte an einem europäischen Festival teilgenommen haben. Der Antrag ist mindestens einen Monat vor der Reise einzureichen. SoNS Europe nennt vier wiederkehrende Termine im Jahr. Prüfen Sie vor der Buchung die aktuellen Bedingungen. Für Joint Projects gibt es ein separates Bewerbungsverfahren.",
+        "Mindestens eine der beiden Lehrkräfte muss zuvor als Delegierte an einem europäischen Festival teilgenommen haben. Der Antrag ist mindestens einen Monat vor der Reise einzureichen. Science on Stage Europe nennt vier wiederkehrende Termine im Jahr. Prüfen Sie vor der Buchung die aktuellen Bedingungen. Für Joint Projects gibt es ein separates Bewerbungsverfahren.",
         "https://www.science-on-stage.eu/teacher-exchange-and-joint-projects",
         "Kriterien und Antragsformular"
       ],
@@ -1671,7 +1670,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/quick-guide-ai-stem-teaching-materials",
         "6–18 Jahre",
         "KI",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Teaching Ideas aus Irland",
@@ -1679,7 +1678,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/resources-science-stage-ireland",
         "Primar · Sekundar",
         "PDF",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Quantencomputing",
@@ -1687,7 +1686,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/pathways-through-quantum-computing-teaching-material",
         "16–18 Jahre",
         "Quanten",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Science on Stage Ireland",
@@ -1695,7 +1694,7 @@ const ED = {
         "https://scienceonstage.ie/resources/",
         "Externe Website",
         "Irland",
-        "SoNS Ireland"
+        "Science on Stage Ireland"
       ],
       [
         "MINT für jüngere Kinder",
@@ -1703,7 +1702,7 @@ const ED = {
         "https://www.science-on-stage.eu/primary-school",
         "Primarstufe",
         "MINT",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Europäische Materialdatenbank",
@@ -1711,7 +1710,7 @@ const ED = {
         "https://www.science-on-stage.eu/teachingmaterials",
         "Alle Schulstufen",
         "Suche",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Festivalmaterialien",
@@ -1719,7 +1718,7 @@ const ED = {
         "https://www.science-on-stage.eu/material/teaching-materials-science-stage-festivals",
         "Alle Schulstufen",
         "Festival",
-        "SoNS Europe"
+        "Science on Stage Europe"
       ],
       [
         "Schwedische Lehrkräfteprojekte",
@@ -1727,7 +1726,7 @@ const ED = {
         "#projects",
         "Schweden",
         "Projekte",
-        "SoNS Sweden"
+        "Science on Stage Sweden"
       ]
     ],
     "homeLinks": [
@@ -1748,7 +1747,7 @@ const ED = {
         "https://scienceonstage.ie/resources/"
       ],
       [
-        "Veranstaltungskalender von SoNS Europe",
+        "Veranstaltungskalender von Science on Stage Europe",
         "https://www.science-on-stage.eu/events"
       ]
     ],
@@ -1780,31 +1779,31 @@ const NSC = {
     "headline": "Av lärare, för lärare.",
     "home": "Ett experiment som du har prövat i ditt klassrum kan bli en idé för en kollega i en annan del av Sverige eller Europa. Vi delar erfarenheter, lär av varandra och tar med oss nya idéer till våra elever.",
     "about": [
-      "Vi är ett lärarnätverk där erfarenheter från klassrummet blir till gemensam kunskap. Det kan börja med ett experiment, en modell eller en ny idé om undervisning. Vi delar det som fungerar och utvecklar det tillsammans.",
-      "Science on Stage har funnits i Sverige sedan 2005. Vi arbetar i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet. Genom Science on Stage Europe möter svenska lärare kollegor i över 30 länder."
+      "Science on Stage är ett europeiskt nätverk för lärare i naturvetenskap, teknik och matematik. Vi delar det vi har prövat med våra elever och utvecklar nya idéer tillsammans med kollegor i över 30 länder.",
+      "Den svenska verksamheten startade 2005 och drivs i regi av Vetenskapens Hus, ett samarbete mellan KTH och Stockholms universitet."
     ],
     "aboutSubtitle": "",
-    "intro": "Vi som arbetar med Science on Stage i Sverige är två lärare och en pedagogisk utvecklare från Vetenskapens Hus. Tillsammans har vi erfarenhet från grundskola, gymnasium, universitet och forskningsanknuten undervisning. Vi utgör den svenska kommittén (National Steering Committee, NSC) och hjälper dig gärna att hitta in i nätverket.",
-    "dutiesTitle": "Det vi arbetar med",
+    "intro": "Vi är två lärare och en pedagogisk utvecklare som samordnar Science on Stage i Sverige. Hör gärna av dig om du vill diskutera en undervisningsidé, hitta en samarbetspartner eller veta mer om hur du kan delta.",
+    "dutiesTitle": "Det här gör vi i Sverige",
     "duties": [
-      "Skapa mötesplatser där lärare delar undervisningsidéer och praktiska erfarenheter.",
-      "Samordna nationella festivaler och aktiviteter samt den svenska uttagningen till europeiska festivaler.",
-      "Stötta svenska lärare i internationella utbyten och samarbeten.",
-      "Sprida det som utvecklats inom nätverket så att fler lärare och elever kan använda det."
+      "Vi ordnar festivaler där lärare visar och prövar varandras undervisningsidéer.",
+      "Vi samordnar den svenska uttagningen till den europeiska festivalen.",
+      "Vi hjälper lärare att inleda samarbeten med kollegor i andra länder.",
+      "Vi delar lärarnas projekt och undervisningsmaterial så att fler kan använda dem."
     ],
     "profiles": [
       {
         "name": "Anders Blomqvist",
         "place": "Vetenskapens Hus, Stockholm",
         "role": "Pedagogisk utvecklare och vice föreståndare",
-        "body": "Anders har en forskarbakgrund inom medicinsk vetenskap och arbetar med laborativ undervisning och lärarfortbildning inom kemi, bioteknik, genetik och molekylärbiologi. Han har varit engagerad i Science on Stage Sweden sedan 2011 och är projektledare för den svenska verksamheten. Genom sitt uppdrag i Science on Stage Europes styrelse bidrar han till att knyta samman svenska aktiviteter och det europeiska lärarnätverket.",
+        "body": "Anders är doktor i medicinsk vetenskap och arbetar med laborationer och lärarfortbildning inom bland annat kemi, genetik och bioteknik. Han har varit engagerad i Science on Stage Sweden sedan 2011 och leder den svenska verksamheten. Han har också arbetat i styrelsen för Science on Stage Europe.",
         "links": [
           [
             "Anders vid KTH",
             "https://www.kth.se/profile/anblomq/"
           ],
           [
-            "Styrelsen för SonS Europe",
+            "Styrelsen för Science on Stage Europe",
             "https://www.science-on-stage.eu/executive-board"
           ]
         ]
@@ -1813,7 +1812,7 @@ const NSC = {
         "name": "Emma Lindahl",
         "place": "Älghults friskola, Småland",
         "role": "Lärare i grundskolan",
-        "body": "Emma deltog på sin första europeiska festival i Portugal 2019 med ett rymdprojekt från lågstadiet. Där träffade hon fysikläraren Nino Abesadze från Georgien. Deras samarbete lät elever förklara ljus och rymd för varandra med egna modeller. De presenterade gemensamma projekt i Prag 2022 och Åbo 2024. Emma ingår i svenska NSC sedan 2022 och stöttar lärare inför nationella och europeiska festivaler.",
+        "body": "På festivalen i Portugal 2019 visade Emma ett rymdprojekt från lågstadiet. Där träffade hon fysikläraren Nino Abesadze från Georgien. Deras elever byggde modeller och förklarade ljus och rymdfenomen för varandra. Emma och Nino presenterade sina projekt i Prag 2022 och Åbo 2024. Sedan 2022 ingår Emma i den svenska styrkommittén.",
         "links": [
           [
             "Emma och Ninos gemensamma projekt",
@@ -1829,7 +1828,7 @@ const NSC = {
         "name": "Dan Englundh",
         "place": "Martin Koch-gymnasiet, Hedemora",
         "role": "Gymnasielärare i fysik och matematik",
-        "body": "Dan arbetar med elevaktiva experiment och utvecklar ofta egen laborationsutrustning utifrån enkla och återanvända material. År 2022 belönades hans fysikundervisning med Beijerstiftelsens lärarpris till Ingvar Lindqvists minne. Han har representerat Sverige vid europeiska festivaler och ledde den svenska delegationen i Klaipėda 2026. Hans erfarenheter visar hur lärare kan dela praktiska lösningar även när skolornas resurser är olika.",
+        "body": "Dan låter eleverna undersöka fysikaliska fenomen med utrustning som han ofta bygger själv av enkla material. År 2022 fick han Beijerstiftelsens lärarpris till Ingvar Lindqvists minne för sin fysikundervisning. Han har representerat Sverige vid flera europeiska festivaler och ledde den svenska delegationen i Klaipėda 2026.",
         "links": [
           [
             "Dans arbete med fysiklaborationer",
@@ -1866,7 +1865,7 @@ const NSC = {
       [
         "Rymden genom ljuset",
         "Emma Lindahl och Nino Abesadze · Sverige och Georgien",
-        "Elever i Sverige och Georgien byggde modeller av fysikaliska fenomen och undervisade varandra vid digitala möten. Samarbetet visar hur barnens egna förklaringar kan få en verklig mottagare i ett annat land.",
+        "Elever i Sverige och Georgien byggde modeller av fysikaliska fenomen och undervisade varandra vid digitala möten. Med hjälp av modellerna förklarade de för varandra hur ljus beter sig.",
         "https://www.science-on-stage.eu/news/space-through-light-light-through-space",
         "Läs lärarnas berättelse"
       ],
@@ -1913,7 +1912,7 @@ const NSC = {
             "https://www.kth.se/profile/anblomq/"
           ],
           [
-            "SoNS Europe executive board",
+            "Science on Stage Europe executive board",
             "https://www.science-on-stage.eu/executive-board"
           ]
         ]
@@ -1968,7 +1967,7 @@ const NSC = {
       "At festivals and through the network, try colleagues’ experiments, take part in workshops and bring practical ideas back to your school."
     ],
     "festivalSubtitle": "Meet colleagues, share what you do in your classroom and discover new ways to teach.",
-    "projectsSubtitle": "Explore real projects by Swedish teachers, including collaborations with colleagues. Follow the links to the teachers’ own accounts and original sources.",
+    "projectsSubtitle": "How can a drop of water become a laboratory? What can tic-tac-toe teach us about algorithms? Explore classroom projects by Swedish teachers and their colleagues.",
     "resourcesSubtitle": "Experiments, lesson ideas and videos developed by colleagues in the network and shared with other teachers. You may find something to try in your classroom.",
     "storiesTitle": "When teachers share their work",
     "stories": [
@@ -2022,7 +2021,7 @@ const NSC = {
             "https://www.kth.se/profile/anblomq/"
           ],
           [
-            "Vorstand von SoNS Europe",
+            "Vorstand von Science on Stage Europe",
             "https://www.science-on-stage.eu/executive-board"
           ]
         ]
@@ -2077,7 +2076,7 @@ const NSC = {
       "Probieren Sie auf Festivals und im Netzwerk Experimente aus, nehmen Sie an Workshops teil und bringen Sie praktische Ideen zurück an Ihre Schule."
     ],
     "festivalSubtitle": "Begegnen Sie anderen Lehrkräften, teilen Sie Ihre Unterrichtsideen und entdecken Sie neue Möglichkeiten für Ihren Unterricht.",
-    "projectsSubtitle": "Hier stellen wir konkrete Projekte schwedischer Lehrkräfte und ihre Zusammenarbeit mit Kolleginnen und Kollegen vor. Die Links führen zu den Berichten und Originalquellen.",
+    "projectsSubtitle": "Wie wird ein Wassertropfen zum Labor? Was hat Drei gewinnt mit Algorithmen zu tun? Hier stellen Lehrkräfte aus Schweden und ihre Partner ihre Projekte vor.",
     "resourcesSubtitle": "Experimente, Unterrichtsideen und Videos, die Lehrkräfte im Netzwerk für andere entwickelt haben. Vielleicht finden Sie etwas, das Sie in Ihrem Unterricht ausprobieren möchten.",
     "storiesTitle": "Wenn Lehrkräfte ihre Arbeit teilen",
     "stories": [
@@ -2107,14 +2106,14 @@ const NSC = {
 const KRONOBERG_FORM = "https://esmaker.net/a/Survey?id=38145269c67e&AspxAutoDetectCookieSupport=1";
 const REG = {
   "sv": {
-    "title": "Intresseanmälan till Kronoberg 2027",
-    "cta": "Anmäl intresse (Kronoberg)",
+    "title": "Intresseanmälan för Science on Stage Kronoberg",
+    "cta": "Anmäl intresse i Kronoberg",
     "back": "Till festivalen",
-    "lead": "Vill du vara med och dela undervisningsidéer inför festivalen i Växjö den 2 november 2027? Du är välkommen att anmäla ditt intresse, även om du ännu inte har ett färdigt projekt.",
-    "scope": "Här anmäler du intresse via Mot Nya Höjders regionala formulär. Den nationella festivalanmälan och uttagningen till den europeiska festivalen är separata steg.",
-    "data": "Formuläret visas från ESmaker och uppgifterna hanteras i arrangörens formulärtjänst. Science on Stage Swedens webbplats sparar inga formulärsvar.",
-    "help": "Om det inte fungerar att fylla i eller skicka formuläret här kan du i stället öppna det i en egen flik.",
-    "open": "Öppna originalformuläret i en ny flik",
+    "lead": "Berätta kort om en idé från din undervisning. Du kan få stöd att utveckla den inför festivalen i Växjö den 2 november 2027.",
+    "scope": "Anmälan gäller den regionala satsningen i Kronoberg. Om du vill representera Sverige på den europeiska festivalen behöver du också söka till den nationella uttagningen.",
+    "data": "Arrangören tar emot svaren via ESmaker. Vi sparar inga svar på den här webbplatsen.",
+    "help": "Du kan fylla i formuläret här eller öppna det i en egen flik.",
+    "open": "Öppna formuläret i en ny flik",
     "frame": "Intresseanmälan för Science on Stage Kronoberg 2027 (ESmaker)",
     "lang": "Formuläret är på svenska.",
     "join": "Regional intresseanmälan inför Växjö 2027"

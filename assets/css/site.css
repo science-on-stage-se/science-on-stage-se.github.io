@@ -421,3 +421,23 @@ html[data-reading-contrast] :is(.resource-search,.home-paths,.sweden-contact){ba
 @media(max-width:850px){.curriculum-fields{grid-template-columns:1fr 1fr}.curriculum-keyword{grid-template-columns:1fr}.curriculum-keyword .btn{justify-self:start}}
 @media(max-width:480px){.resource-search.curriculum-search{padding:18px 15px}.curriculum-fields{grid-template-columns:1fr}.curriculum-keyword .btn{width:100%}.curriculum-links{flex-direction:column;align-items:flex-start;gap:8px}}
 html[data-reading-contrast] .curriculum-form :is(select,input,button){border:1px solid currentColor;color:#101010;background:#fff}
+
+/* Festival projects: readable summaries, clear original-source action. */
+.documented-projects .festival-project-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;row-gap:26px}
+.festival-project .indexbody{gap:8px;padding-bottom:15px}
+.festival-project .project-subjects{font-size:12px;line-height:1.5;color:var(--blue2);margin:0;font-weight:400}
+.festival-project .project-by{margin:0 0 3px}
+.festival-project .teaser{margin-top:0;font-size:15px}
+.festival-project .poster-button{padding:9px 13px;font-size:14px}
+.project-source{font-size:13px;line-height:1.6;border-top:1px solid var(--line,#d9e1eb);padding-top:12px;margin-top:20px;max-width:85ch}
+@media(max-width:680px){.documented-projects .festival-project-grid{grid-template-columns:1fr;gap:22px}.festival-project .teaser{font-size:15px}}
+/* Editorial consistency across news, resources and projects */
+.news-grid .indexbody h2{font-size:19px;font-weight:500;line-height:1.35}
+.news-grid .indexbody .source-link,.front-news-card .indexbody .source-link{margin-top:auto;padding-top:8px;font-size:14px}
+.partner-contact-actions .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.festival-project-grid .festival-project{display:flex;flex-direction:column}
+.festival-project-grid .festival-project .indexbody{flex:1}
+.festival-project .poster-button{white-space:normal}
+.festival-project-grid .festival-project:last-child:nth-child(odd){grid-column:1/-1}
+.festival-project-grid .festival-project:last-child:nth-child(odd) .indexbody{max-width:76ch}
+@media(max-width:680px){html[data-reading-size] .documented-projects .festival-project-grid{grid-template-columns:1fr!important}}
