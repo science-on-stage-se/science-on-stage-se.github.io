@@ -23,7 +23,7 @@ function checkMarkup(markup,where){
  }
 
  assert(!/<(?:img|script|iframe)\b[^>]*\bsrc="https?:/i.test(markup),where+' unexpected external media');
- for(const match of markup.matchAll(/(?:src|href)="(assets\/[^"]+)"/g)){assert(fs.existsSync(path.join(root,match[1])),where+' missing '+match[1]);assetRefs.add(match[1]);}
+ for(const match of markup.matchAll(/(?:src|href)="(assets\/[^"]+)"/g)){assert(fs.existsSync(path.join(root,match[1].split('?')[0])),where+' missing '+match[1]);assetRefs.add(match[1]);}
  for(const match of markup.matchAll(/href="#([^"]+)"/g))assert(routes.includes(match[1])||['main','committee','review'].includes(match[1]),where+' broken hash '+match[1]);
 }
 checkMarkup(fs.readFileSync(path.join(root,'index.html'),'utf8'),'index.html');
