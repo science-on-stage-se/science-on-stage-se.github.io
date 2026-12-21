@@ -180,7 +180,6 @@ const D = {
     "brand": "Det europeiska nätverket för STEM-lärare",
     "foot": "Science on Stage Sweden drivs i Vetenskapens Hus regi (KTH och Stockholms universitet).",
     "links": "Nätverket",
-    "note": "Granskningsversion v0.38 · Science on Stage Sweden · Redaktionellt utkast.",
     "pages": {
       "news": [
         "Aktuellt",
@@ -481,7 +480,6 @@ const D = {
     "brand": "The European network for science teachers",
     "foot": "Science on Stage Sweden is organised within Vetenskapens Hus (KTH and Stockholm University).",
     "links": "The network",
-    "note": "Review version v0.38 · Science on Stage Sweden · Editorial draft.",
     "pages": {
       "news": [
         "News",
@@ -778,7 +776,6 @@ const D = {
     "brand": "Das europäische Netzwerk für MINT-Lehrkräfte",
     "foot": "Science on Stage Sweden wird im Rahmen von Vetenskapens Hus (KTH und Universität Stockholm) organisiert.",
     "links": "Das Netzwerk",
-    "note": "Prüffassung v0.38 · Science on Stage Sweden · Redaktioneller Entwurf.",
     "pages": {
       "news": [
         "Aktuelles",

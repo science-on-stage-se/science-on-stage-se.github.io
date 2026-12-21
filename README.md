@@ -1,16 +1,16 @@
-# Science on Stage Sweden | v0.38
+# Science on Stage Sweden | v0.39
 
 **Av lärare, för lärare.**
 
-Publik granskningsversion av webbplatsen. Innehållet är ett redaktionellt utkast inför NSC:s granskning och den slutliga lanseringen. Webbplatsen är statisk, har svenska, engelska och tyska språkversioner och kräver ingen byggprocess eller API-nyckel.
+Webbplats för Science on Stage Sweden. Webbplatsen är statisk, har svenska, engelska och tyska språkversioner och kräver ingen byggprocess eller API-nyckel.
 
-## Publicera granskningsversionen
+## Publicera webbplatsen
 
 1. Öppna organisationens repository: https://github.com/science-on-stage-se/science-on-stage-se.github.io . Kontrollera att **Owner** är `science-on-stage-se`, inte Ikonta eller ett annat personligt konto.
 2. Packa upp ZIP-filen lokalt. Ladda upp **innehållet** i den uppackade mappen, inte ZIP-filen eller mappen som omsluter allt. Använd **uploading an existing file** om repositoryt är tomt, annars **Add file → Upload files**. `index.html`, `.nojekyll`, `assets/`, `README.md`, `KALLOR-OCH-BILDER.md` och `tests/` ska ligga på rätt platser i repositoryts rot. Kontrollera särskilt att `.nojekyll` följt med. Om den saknas, skapa en tom fil med det namnet via **Add file → Create new file**.
 3. Välj **Commit changes**. På GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**. Välj `main` och `/(root)` och spara.
 4. Öppna https://science-on-stage-se.github.io när GitHub Pages byggt webbplatsen. Granska alla undersidor och de tre språkversionerna på både dator och telefon.
-5. Dela granskningsadressen med NSC. Behåll `scienceonstage.se` och befintligt publiceringssystem oförändrade under granskningen.
+5. Samordna den officiella domänpekningen med KTHLAN och NSC. Behåll `scienceonstage.se` och det befintliga publiceringssystemet oförändrade tills ompekningen är överenskommen.
 
 **OBS:** Gratis GitHub Pages och det publika repositoryt är åtkomliga för alla. `noindex` ber sökmotorer att inte indexera webbplatsen men är inget åtkomstskydd; repositoryt kan fortfarande hittas och kopieras. Ladda aldrig upp material som inte får publiceras. De foton med oklara publiceringsrättigheter som var med i v0.21 ingår inte. De nya festivalfotografierna tillhandahölls uttryckligen av SoNS Europe för den svenska webbplatsen och har synliga krediter. Ladda endast upp webbpaketet, inte det separata originalbildarkivet.
 
@@ -43,11 +43,11 @@ För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `pyt
 - Låt NSC granska texter och fakta, aktualitet i kalender/material samt personpresentationer och språk. Källor är länkade men mänsklig slutgranskning återstår.
 - Bekräfta användningsrätt för SoNS Sweden-logotypen och den svartvita Vetenskapens Hus-logotypen utifrån verksamhetens tillhandahållna identitet. Bekräfta hanteringen av identifierbara personer och kontrollera att krediterna vid festivalfotona uppfyller KTH:s rutiner. Visa inte europeiska sponsorlogotyper; hänvisa till den officiella partnerlistan.
 - Testa ESmaker på den riktiga GitHub Pages-adressen i vanliga webbläsare. Det är Mot Nya Höjders regionala **intresseanmälan**, inte slutlig nationell uttagning. Ladda formuläret med knappen och testa reservlänken. Skicka inte en provanmälan utan samråd med arrangören. Se över integritetsinformationen med ansvarig verksamhet.
-- Byt granskningsnotisen och avsnittet Om webbplatsen till korrekt slutstatus efter granskning. Dokumentera den AI-assisterade arbetsprocessen. Ta först då bort `noindex` om sidan ska indexeras.
-- Verifiera domänägarskapet hos GitHub, konfigurera **Settings → Pages → Custom domain** och samordna DNS-ändringen med KTHLAN (ärende KTH-INC-5441462). Ingen CNAME-fil har lagts till i granskningsversionen avsiktligt. Ändra inte e-postrelaterade DNS-poster. Aktivera HTTPS när domänen är korrekt konfigurerad. Se [GitHubs domändokumentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+- Publika granskningsnotiser är borttagna i v0.39. Informationen om AI-användning och källor är kvar. Behåll `noindex` på GitHub Pages-adressen tills den officiella domänen är klar. Ta bort `noindex` i samband med officiell lansering om sidan ska indexeras.
+- Verifiera domänägarskapet hos GitHub, konfigurera **Settings → Pages → Custom domain** och samordna DNS-ändringen med KTHLAN (ärende KTH-INC-5441462). Ingen CNAME-fil har lagts till inför den samordnade domänpekningen. Ändra inte e-postrelaterade DNS-poster. Aktivera HTTPS när domänen är korrekt konfigurerad. Se [GitHubs domändokumentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 - Lägg till minst en ytterligare individuellt inloggad organisationsägare och tilldela övriga NSC-medlemmar lämpliga behörigheter. Stäm av gemensam kontaktmejl och eventuella verksamhetsspecifika avtal.
 
-## Granskningsstatus
+## Versionshistorik
 
 V0.35: Läroplansbaserad sökning på Material. 73 grupperade arbetsområden, sex stadier, ämnes- och språkfilter, engelska sökord samt bredare sökning. Lgr22 (gällande version), Lpfö 18 rev. 2025 och gymnasiets Gy25/Gy11 som tematiska ingångar. Sökningen länkar till den aktuella europeiska databasen i en ny flik, utan API-nyckel, lokal kopia eller spårning från den svenska sidan. Gymnasiet har tematiska ämnesområden, inte fullständig nivå-/kursplansmappning. EU:s primary/secondary-kategorier motsvarar inte svenska stadier exakt; förskolan saknar direkt EU-stadiefilter och därför används inget. Sökbegreppen är redaktionella förslag att granska, inte Skolverkets officiella rekommendationer. Underhåll ämneskoder, sökparametrar och teman i assets/js/curriculum.js samt kör node tests/curriculum.cjs vid ändringar.
 
@@ -81,3 +81,7 @@ Svensk språkgranskning och samordning av startsida, nyheter, deltagande, projek
 ## v0.38 · 21 december 2026
 
 Festivalhistoriken har kompletterats med svenska erfarenheter från Åbo 2024, Prag 2022 och Cascais 2019. Under Lärarprojekt finns 26 tidigare svenska projekt, grupperade årsvis, och nio filmer från Science on Stage Europes YouTube-kanal. Projektpostrar länkas i första hand till festivalens original; två kompletterande originalpostrar finns lokalt. Bilder från det svenska festivalbildspelet har valts ut och webboptimerats. Materialfliken har kompletterats med festivalernas projektsamlingar och det irländska nätverkets undervisningshäften (länkar till originalen). Se KALLOR-OCH-BILDER.md för källor och granskningspunkter.
+
+## v0.39 · 21 december 2026
+
+Publika gransknings- och utkastmarkeringar i sidfot, Om webbplatsen och kommittépresentationerna har tagits bort i alla tre språkversioner. Information om AI, källor, bildkrediter, integritet och tillgänglighetsstöd har bevarats. Länken till de nio svenska projekten i Klaipėda ligger under projektintroduktionen. Vetenskapens Hus länkas i Om oss. Domänpekningen är inte ändrad. Marika Philippsens positiva återkoppling avser webbplatsens innehåll och utformning; den ersätter inte kontroll av enskilda bildrättigheter.

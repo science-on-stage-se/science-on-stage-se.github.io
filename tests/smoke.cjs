@@ -27,11 +27,13 @@ function checkMarkup(markup,where){
  for(const match of markup.matchAll(/href="#([^"]+)"/g))assert(routes.includes(match[1])||['main','committee','review'].includes(match[1])||/^projects-(2017|2019|2022|2024)$/.test(match[1]),where+' broken hash '+match[1]);
 }
 checkMarkup(fs.readFileSync(path.join(root,'index.html'),'utf8'),'index.html');
+assert(!fs.readFileSync(path.join(root,'index.html'),'utf8').includes('id="note"'));
 for(const l of ['sv','en','de']){
  for(const r of routes){
   vm.runInContext(`lang='${l}';location.hash='#${r}';route()`,ctx);
   const h=get('main').innerHTML;
   assert(h.length>300);
+  assert(!/granskningsversion|redaktionellt utkast|presentationerna är utkast|review version before official launch|editorial draft|profiles are still drafts|prüffassung|redaktioneller entwurf|profile sind noch entwürfe/i.test(h),l+'/'+r+' public draft notice');
   checkMarkup(h,`${l}/${r}`);checkMarkup(get('nav').innerHTML,`${l}/nav`);
   const photos=(h.match(/src="assets\/images\/klaipeda-2026-[^"]+"/g)||[]).length; const credits=(h.match(/© Klaipėda University/g)||[]).length; assert(credits>=photos,`Missing credit: ${l}/${r}`);
   assert(!/Gesamtmetall|Amazon Future Engineer|Vernier Science Education|NI Space/.test(h),`${l}/${r} sponsor name`);

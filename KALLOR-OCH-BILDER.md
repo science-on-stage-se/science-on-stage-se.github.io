@@ -1,6 +1,6 @@
 # Källor, bildrättigheter och redaktionell granskning
 
-Publik granskningsversion v0.37. Förvaltarnas arbetsdokumentation, inte ett intyg om fullständig rättslig efterlevnad.
+Förvaltarnas arbetsdokumentation, v0.39, inte ett intyg om fullständig rättslig efterlevnad.
 
 ## Tillstånd och villkor från Science on Stage Europe
 
@@ -111,3 +111,6 @@ Svensk språkgranskning och samordning av startsida, nyheter, deltagande, projek
 - Ingela-projektets posterbild är ett litet förhandsvisningsutdrag ur motsvarande originalposter (Klaipėda 2026), krediterat till projektets upphovsperson. Originalposter öppnas via festivalens egen länk.
 - Två lokala PDF-filer kompletterar de ursprungliga länkarna: Dan Englundhs Åbo-poster från den svenska delegationssajten och Emma Lindahls Cascais-poster från det svenska delegationsmaterialet. De har komprimerats för webb, innehåll och upphovspersoner är oförändrade. Lägg till eventuella ytterligare postrar först efter kontroll av upphovsrätt och publiceringsmedgivande.
 - Irländska häften och internationella festivalkataloger länkas till sina ursprungskällor. Inga bilder eller hela kataloger från andra medlemsländers webbplatser har kopierats.
+
+## v0.39 · 21 december 2026
+Granskningsnotiser på själva webbplatsen är borttagna inför lansering. Källhänvisningar, bildkrediter, AI-redovisning och integritetsinformation är oförändrade. Kontrollpunkterna i denna förteckning kvarstår som redaktionella förvaltningsuppgifter. Marika Philippsen, PR-ansvarig för Science on Stage Europe, gav positiv återkoppling på den tidigare versionen och föreslog fler svenska aktivitetsbilder. Den svenska redaktören bedömer att de bildkompletteringar som gjordes i v0.38 är tillräckliga.
