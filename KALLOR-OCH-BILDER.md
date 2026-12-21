@@ -103,3 +103,11 @@ Källa: https://sons2026.eu/programme/festival-projects, läst 16 december 2026.
 
 ## v0.37 · 18 december 2026
 Svensk språkgranskning och samordning av startsida, nyheter, deltagande, projekt, material, partnerskap och kommittépresentationer. Projekten länkar direkt till festivalens PDF-filer. Facebookgruppen är en frivillig kanal i sidfoten.
+
+## v0.38 · 21 december 2026
+- Svenska festivalprojekt 2024: https://sites.google.com/view/swedish-delegation-turku-2024 och https://www.sons2024.eu/festival-projects/. Svenska delegatprojekt 2022: https://www.sons2022.eu/en/programme/fair. 2019: svenska delegationsmaterialet och https://www.science-on-stage.eu/festival2019. Projektbeskrivningarna är korta redaktionella sammanfattningar, inte återpublicerade abstracts. Projektnamn och upphovspersoner uppges enligt festivalprogram och delegationsmaterial.
+- Nio filmer med svenska projekt länkas direkt till Science on Stage Europes YouTube-kanal; inga videofiler bäddas in eller kopieras.
+- Bilderna med filnamn archive-*.webp kommer från det av svenska NSC tillhandahållna bildspelet *Bildspel från festivaler 2019–2026.pptx*. De har beskärts och komprimerats för webb. Bildnumret avser intern extraktionsordning, inte festivalår. Fotograf anges inte i bildspelet; synlig källangivelse används utan att tillskriva en okänd fotograf. Kontrollera de individuella rättigheterna och eventuella fotokrediter inför den officiella lanseringen.
+- Ingela-projektets posterbild är ett litet förhandsvisningsutdrag ur motsvarande originalposter (Klaipėda 2026), krediterat till projektets upphovsperson. Originalposter öppnas via festivalens egen länk.
+- Två lokala PDF-filer kompletterar de ursprungliga länkarna: Dan Englundhs Åbo-poster från den svenska delegationssajten och Emma Lindahls Cascais-poster från det svenska delegationsmaterialet. De har komprimerats för webb, innehåll och upphovspersoner är oförändrade. Lägg till eventuella ytterligare postrar först efter kontroll av upphovsrätt och publiceringsmedgivande.
+- Irländska häften och internationella festivalkataloger länkas till sina ursprungskällor. Inga bilder eller hela kataloger från andra medlemsländers webbplatser har kopierats.

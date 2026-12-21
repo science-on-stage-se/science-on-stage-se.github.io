@@ -441,3 +441,32 @@ html[data-reading-contrast] .curriculum-form :is(select,input,button){border:1px
 .festival-project-grid .festival-project:last-child:nth-child(odd){grid-column:1/-1}
 .festival-project-grid .festival-project:last-child:nth-child(odd) .indexbody{max-width:76ch}
 @media(max-width:680px){html[data-reading-size] .documented-projects .festival-project-grid{grid-template-columns:1fr!important}}
+
+/* v0.38: festival images and project archive */
+.archive-photo .card-image img{object-position:center 30%}
+.archive-photo figcaption{min-height:0;font-size:11px;line-height:1.45}
+.archive-photo .card-image{aspect-ratio:16/9}
+.poster-preview .card-image img{object-fit:contain;object-position:center;background:#edf3f9}
+.poster-preview .card-image a{display:block;width:100%;height:100%}
+.documented-projects .festival-project-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px}
+.festival-project-grid .festival-project:last-child:nth-child(odd){grid-column:auto}
+.festival-project-grid .festival-project:last-child:nth-child(odd) .indexbody{max-width:none}
+.projectarchive{margin-top:42px}
+.projectarchive>p{max-width:76ch}
+.archive-year{border-top:1px solid var(--line,#d9e1eb);padding:0;margin:0}
+.archive-year:last-of-type{border-bottom:1px solid var(--line,#d9e1eb)}
+.archive-year summary{cursor:pointer;list-style-position:inside;padding:16px 12px;color:var(--blue,#052850);background:#edf3f9;font-size:20px;line-height:1.4;margin:0}
+.archive-year summary small{font-size:13px;font-weight:400;margin-left:12px}
+.archive-year summary:focus-visible{outline:2px solid #005c95;outline-offset:3px}
+.archive-project-grid{padding:22px 0 30px}
+.archive-project,.archive-festival-grid .indexcard{display:flex;flex-direction:column;min-width:0}
+.archive-project .indexbody,.archive-festival-grid .indexbody{flex:1}
+.archive-project .card-actions,.archive-festival-grid .card-actions,.festival-project .card-actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 12px}
+.archive-festival-grid{margin:28px 0 20px}
+.archive-resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-top:12px}
+.archive-resource-grid article{border-top:2px solid #f6bc00;padding:16px 0;min-width:0}
+.archive-resource-grid a{display:block;width:fit-content;margin:6px 0}
+.archive-book-links{display:flex;flex-wrap:wrap;gap:4px 15px}
+.archive-year,.archive-photo{scroll-margin-top:24px}
+@media(max-width:850px){.documented-projects .festival-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.documented-projects .festival-project-grid,.archive-project-grid,.archive-resource-grid{grid-template-columns:1fr}.archive-year summary{font-size:18px}}

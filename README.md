@@ -1,4 +1,4 @@
-# Science on Stage Sweden | v0.37
+# Science on Stage Sweden | v0.38
 
 **Av lärare, för lärare.**
 
@@ -77,3 +77,7 @@ V0.36: Nio delegatprojekt från Klaipėda 2026 presenteras med fördjupade, fler
 
 ## v0.37 · 18 december 2026
 Svensk språkgranskning och samordning av startsida, nyheter, deltagande, projekt, material, partnerskap och kommittépresentationer. Projekten länkar direkt till festivalens PDF-filer. Facebookgruppen är en frivillig kanal i sidfoten.
+
+## v0.38 · 21 december 2026
+
+Festivalhistoriken har kompletterats med svenska erfarenheter från Åbo 2024, Prag 2022 och Cascais 2019. Under Lärarprojekt finns 26 tidigare svenska projekt, grupperade årsvis, och nio filmer från Science on Stage Europes YouTube-kanal. Projektpostrar länkas i första hand till festivalens original; två kompletterande originalpostrar finns lokalt. Bilder från det svenska festivalbildspelet har valts ut och webboptimerats. Materialfliken har kompletterats med festivalernas projektsamlingar och det irländska nätverkets undervisningshäften (länkar till originalen). Se KALLOR-OCH-BILDER.md för källor och granskningspunkter.
