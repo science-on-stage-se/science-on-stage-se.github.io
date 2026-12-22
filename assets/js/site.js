@@ -110,7 +110,7 @@ const klaipedaProjects=()=>[
 ];
 
 const archivePlace=y=>({2026:'Klaipėda 2026',2024:T('Åbo 2024','Turku 2024','Turku 2024'),2022:T('Prag 2022','Prague 2022','Prag 2022'),2019:'Cascais 2019',2017:'Debrecen 2017'}[y]);
-const archiveCredit=()=>T('Källa: Science on Stage Swedens festivalbildspel','Source: Science on Stage Sweden festival slideshow','Quelle: Festivalbildersammlung von Science on Stage Sweden');
+const archiveCredit=()=>T('Källa: Science on Stage SE','Source: Science on Stage SE','Quelle: Science on Stage SE');
 const archivePhoto=(n,alt,place='')=>n?`<figure class="archive-photo card-photo"><div class="card-image"><img src="assets/images/archive-${n}.webp" alt="${alt}" loading="lazy" decoding="async" width="950" height="535"></div><figcaption>${place?place+' · ':''}${archiveCredit()}</figcaption></figure>`:'';
 const archiveFilm=(id,label=T('Se filmen','Watch the film','Film ansehen'))=>`<a class="cardlink" href="https://www.youtube.com/watch?v=${id}">${label} ↗</a>`;
 const archivePoster=p=>p.poster?`<a class="cardlink" href="${p.poster}" ${p.poster.startsWith('http')?'':'target="_blank" rel="noopener noreferrer" aria-describedby="external-tab-note"'}>${T('Poster (PDF)','Poster (PDF)','Poster (PDF)')}${p.poster.startsWith('http')?' ↗':' ↗'}</a>`:'';
