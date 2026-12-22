@@ -392,7 +392,7 @@ html[data-reading-contrast] .sweden-contact{background:#fff!important;color:#101
 .review-info{margin-top:34px;padding-top:22px}
 .review-info h2{font-size:24px}
 .review-info p{max-width:85ch;font-size:14px}
-footer .footgrid{grid-template-columns:1.15fr 1fr .8fr;align-items:start;gap:28px}
+footer .footgrid{grid-template-columns:1.15fr 1fr;align-items:start;gap:28px}
 footer .hostfooter{align-items:flex-start;padding:12px 0 0;max-width:185px}
 footer .hostfooter img{width:170px;height:auto;max-height:47px}
 footer .footer-policy .note{border:0;margin:9px 0 0;padding:0;line-height:1.5}

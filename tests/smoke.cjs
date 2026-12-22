@@ -75,3 +75,5 @@ get('main').listeners.click({target:{closest(selector){return selector==='#load-
 const frame=get('registration-embed').child;assert.equal(frame.tagName,'IFRAME');assert.equal(frame.id,'registration-frame');assert(frame.src.startsWith('https://esmaker.net/a/Survey?id=38145269c67e'));assert.equal(frame.referrerPolicy,'no-referrer');
 console.log('Explicit ESmaker load action and origin URL verified (no real submission).');
 console.log('Asset references verified:',assetRefs.size);
+
+assert(!fs.readFileSync(path.join(root,'index.html'),'utf8').includes('id="reviewlink"'));
