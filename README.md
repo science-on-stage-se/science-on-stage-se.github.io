@@ -1,18 +1,12 @@
-# Science on Stage Sweden | v0.39
+# Science on Stage Sweden | v1.0
 
 **Av lärare, för lärare.**
 
 Webbplats för Science on Stage Sweden. Webbplatsen är statisk, har svenska, engelska och tyska språkversioner och kräver ingen byggprocess eller API-nyckel.
 
-## Publicera webbplatsen
+## Publicering och underhåll
 
-1. Öppna organisationens repository: https://github.com/science-on-stage-se/science-on-stage-se.github.io . Kontrollera att **Owner** är `science-on-stage-se`, inte Ikonta eller ett annat personligt konto.
-2. Packa upp ZIP-filen lokalt. Ladda upp **innehållet** i den uppackade mappen, inte ZIP-filen eller mappen som omsluter allt. Använd **uploading an existing file** om repositoryt är tomt, annars **Add file → Upload files**. `index.html`, `.nojekyll`, `assets/`, `README.md`, `KALLOR-OCH-BILDER.md` och `tests/` ska ligga på rätt platser i repositoryts rot. Kontrollera särskilt att `.nojekyll` följt med. Om den saknas, skapa en tom fil med det namnet via **Add file → Create new file**.
-3. Välj **Commit changes**. På GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**. Välj `main` och `/(root)` och spara.
-4. Öppna https://science-on-stage-se.github.io när GitHub Pages byggt webbplatsen. Granska alla undersidor och de tre språkversionerna på både dator och telefon.
-5. Samordna den officiella domänpekningen med KTHLAN och NSC. Behåll `scienceonstage.se` och det befintliga publiceringssystemet oförändrade tills ompekningen är överenskommen.
-
-**OBS:** Gratis GitHub Pages och det publika repositoryt är åtkomliga för alla. `noindex` ber sökmotorer att inte indexera webbplatsen men är inget åtkomstskydd; repositoryt kan fortfarande hittas och kopieras. Ladda aldrig upp material som inte får publiceras. De foton med oklara publiceringsrättigheter som var med i v0.21 ingår inte. De nya festivalfotografierna tillhandahölls uttryckligen av SoNS Europe för den svenska webbplatsen och har synliga krediter. Ladda endast upp webbpaketet, inte det separata originalbildarkivet.
+Officiell adress: https://scienceonstage.se/. GitHub Pages publicerar från main, /(root). CNAME anger scienceonstage.se; HTTPS är aktiverat enligt Pages-inställningarna. Behåll CNAME och ändra inte DNS utan samordning med KTHLAN. Publicera endast material med klarlagda rättigheter; repositoryt är publikt.
 
 GitHubs instruktioner: [Quickstart](https://docs.github.com/en/pages/quickstart) · [Publiceringskälla](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
@@ -38,13 +32,13 @@ README.md                 Denna publiceringsinstruktion
 
 För lokal granskning: öppna `index.html` med mapparna intakta, eller kör `python -m http.server 8000` i roten och öppna `http://localhost:8000`. Ingen extern resurs behövs för att visa själva sidan. Systemtypsnitt används om det lokala Barlow-typsnittet inte finns, vilket kan ge mindre typografiska skillnader. ESmaker-formuläret laddas först när besökaren väljer det. För en enkel automatiserad kontroll, kör `node tests/smoke.cjs` och `node tests/access.cjs` utan externa paket.
 
-## Före den officiella lanseringen
+## Löpande kvalitetskontroll
 
 - Låt NSC granska texter och fakta, aktualitet i kalender/material samt personpresentationer och språk. Källor är länkade men mänsklig slutgranskning återstår.
 - Bekräfta användningsrätt för SoNS Sweden-logotypen och den svartvita Vetenskapens Hus-logotypen utifrån verksamhetens tillhandahållna identitet. Bekräfta hanteringen av identifierbara personer och kontrollera att krediterna vid festivalfotona uppfyller KTH:s rutiner. Visa inte europeiska sponsorlogotyper; hänvisa till den officiella partnerlistan.
 - Testa ESmaker på den riktiga GitHub Pages-adressen i vanliga webbläsare. Det är Mot Nya Höjders regionala **intresseanmälan**, inte slutlig nationell uttagning. Ladda formuläret med knappen och testa reservlänken. Skicka inte en provanmälan utan samråd med arrangören. Se över integritetsinformationen med ansvarig verksamhet.
-- Publika granskningsnotiser är borttagna i v0.39. Informationen om AI-användning och källor är kvar. Behåll `noindex` på GitHub Pages-adressen tills den officiella domänen är klar. Ta bort `noindex` i samband med officiell lansering om sidan ska indexeras.
-- Verifiera domänägarskapet hos GitHub, konfigurera **Settings → Pages → Custom domain** och samordna DNS-ändringen med KTHLAN (ärende KTH-INC-5441462). Ingen CNAME-fil har lagts till inför den samordnade domänpekningen. Ändra inte e-postrelaterade DNS-poster. Aktivera HTTPS när domänen är korrekt konfigurerad. Se [GitHubs domändokumentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+- Publika granskningsnotiser är borttagna. Sökmotorindexering är tillåten från v1.0.
+- Kontrollera separat att domänägarskapet är verifierat på organisationsnivå hos GitHub. Behåll HTTPS och samordna eventuella DNS-ändringar med KTHLAN (KTH-INC-5441462).
 - Lägg till minst en ytterligare individuellt inloggad organisationsägare och tilldela övriga NSC-medlemmar lämpliga behörigheter. Stäm av gemensam kontaktmejl och eventuella verksamhetsspecifika avtal.
 
 ## Versionshistorik
@@ -85,3 +79,7 @@ Festivalhistoriken har kompletterats med svenska erfarenheter från Åbo 2024, P
 ## v0.39 · 21 december 2026
 
 Publika gransknings- och utkastmarkeringar i sidfot, Om webbplatsen och kommittépresentationerna har tagits bort i alla tre språkversioner. Information om AI, källor, bildkrediter, integritet och tillgänglighetsstöd har bevarats. Länken till de nio svenska projekten i Klaipėda ligger under projektintroduktionen. Vetenskapens Hus länkas i Om oss. Domänpekningen är inte ändrad. Marika Philippsens positiva återkoppling avser webbplatsens innehåll och utformning; den ersätter inte kontroll av enskilda bildrättigheter.
+
+## v1.0 · 22 december 2026
+
+Officiell domän, HTTPS enligt Pages-inställningarna, sökmotormetadata, canonical, Open Graph, robots.txt och sitemap.xml. Sitemap omfattar rotadressen eftersom sidvyer och språk använder samma HTML-dokument. Svenska festivalbilder krediteras Science on Stage SE. Visuell utformning oförändrad.
